@@ -1,0 +1,2236 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+  <title>Driving Test Success 2030 - النسخة العربية مع الترجمة والشرح</title>
+  <script>
+    (function() {
+      window.__showAppError = function(err, line) {
+        try {
+          var app = document.getElementById("app");
+          if (!app) return;
+          var msg = (err && err.message) ? err.message : String(err || "Unknown error");
+          var ln = line ? (" (السطر: " + line + ")") : "";
+          app.innerHTML =
+            "<div style=\"max-width:680px;margin:24px auto;padding:20px;border-radius:16px;background:#fef2f2;border:2px solid #dc2626;color:#7f1d1d;font-family:system-ui,sans-serif;direction:rtl;text-align:right;\">" +
+              "<h2 style=\"margin:0 0 8px;font-size:18px;\">تنبيه تقني: تعذّر تشغيل التطبيق</h2>" +
+              "<p style=\"margin:0 0 12px;font-size:14px;direction:ltr;text-align:left;background:#fff;padding:10px;border-radius:8px;border:1px solid #fecaca;word-break:break-word;\">" + msg.replace(/</g, "&lt;") + ln + "</p>" +
+              "<button onclick=\"location.reload()\" style=\"padding:10px 18px;border:none;border-radius:10px;background:#dc2626;color:#fff;font-weight:700;cursor:pointer;\">إعادة تحميل التطبيق</button>" +
+            "</div>";
+        } catch (e) {}
+      };
+      window.onerror = function(msg, src, line) {
+        window.__showAppError(msg, line);
+        return false;
+      };
+      window.addEventListener("unhandledrejection", function(ev) {
+        window.__showAppError(ev && ev.reason ? ev.reason : "Promise rejection");
+      });
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --subtle: #eef2f6;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --brand: #0f172a;
+      --theory: #16a34a;
+      --hazard: #dc2626;
+      --code: #0891b2;
+      --signs: #ea580c;
+      --indigo: #4f46e5;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b0f14;
+      --surface: #141b23;
+      --subtle: #1c2530;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #263140;
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+    body { padding-bottom: 72px; }
+    @media (min-width: 960px) { body { padding-bottom: 0; } }
+    .en { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; direction: ltr; unicode-bidi: isolate; }
+    .hidden { display: none !important; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    a { color: #0891b2; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    input, select, textarea {
+      font-family: inherit; background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; font-size: 14px; outline: none;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--code); box-shadow: 0 0 0 3px rgba(8,145,178,0.16); }
+
+    /* HEADER */
+    .top-header {
+      position: sticky; top: 0; z-index: 40;
+      background: var(--brand); color: #fff;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.22); overflow: hidden;
+    }
+    .header-inner {
+      max-width: 1240px; margin: 0 auto; padding: 8px 14px; min-height: 66px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; position: relative;
+    }
+    .ribbon-2030 {
+      position: absolute; top: 10px; left: -30px; transform: rotate(-42deg);
+      background: linear-gradient(135deg, #f97316, #dc2626); color: #fff;
+      font-size: 10px; font-weight: 800; letter-spacing: 1px; padding: 2px 34px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4); pointer-events: none; z-index: 5;
+    }
+    @media (max-width: 520px) { .ribbon-2030 { display: none; } }
+    .brand-btn { display: flex; align-items: center; gap: 10px; text-align: right; flex-shrink: 0; }
+    .l-badge {
+      width: 42px; height: 42px; border-radius: 11px; background: #fff;
+      display: flex; align-items: center; justify-content: center;
+      color: #C8102E; font-weight: 900; font-size: 26px; line-height: 1;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.25); flex-shrink: 0;
+    }
+    .brand-title { font-weight: 800; font-size: 14px; color: #fff; display: flex; align-items: center; gap: 6px; }
+    .badge-2030-sm { background: #ea580c; color: #fff; font-size: 10px; font-weight: 800; padding: 1px 6px; border-radius: 6px; }
+    @media (min-width: 521px) { .badge-2030-sm { display: none; } }
+    .brand-sub { font-size: 11.5px; color: #cbd5e1; font-weight: 600; }
+    .brand-credit { font-size: 11px; color: #ff4d4d; font-weight: 700; line-height: 1.35; }
+    @media (min-width: 640px) { .brand-title { font-size: 16px; } .brand-credit { font-size: 12.5px; } }
+    .desk-nav {
+      display: none; align-items: center; gap: 4px; background: rgba(255,255,255,0.06);
+      padding: 4px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);
+    }
+    @media (min-width: 960px) { .desk-nav { display: flex; } }
+    .desk-nav button { padding: 6px 12px; border-radius: 8px; font-size: 13px; color: #e2e8f0; }
+    .desk-nav button:hover { background: rgba(255,255,255,0.12); }
+    .desk-nav button.active { background: rgba(255,255,255,0.18); color: #fff; font-weight: 700; }
+    .hdr-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .lang-group {
+      display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 2px;
+      font-size: 11px; font-weight: 700; direction: ltr;
+    }
+    .lang-group button { padding: 4px 7px; border-radius: 6px; color: #cbd5e1; }
+    .lang-group button.active-dual { background: #16a34a; color: #fff; }
+    .lang-group button.active-en { background: #005EB8; color: #fff; }
+    .lang-group button.active-ar { background: #ea580c; color: #fff; }
+    .icon-btn {
+      width: 34px; height: 34px; border-radius: 9px; background: rgba(255,255,255,0.1);
+      color: #fff; display: flex; align-items: center; justify-content: center; font-size: 15px;
+    }
+
+    /* LAYOUT & CARDS */
+    main#app { max-width: 1240px; margin: 0 auto; padding: 18px 14px; min-height: 60vh; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+    .subtle { background: var(--subtle); border-radius: 12px; }
+    .muted { color: var(--muted); }
+    .space-y > * + * { margin-top: 14px; }
+    .row-between { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .sec-title { font-size: 21px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .sec-bar { width: 8px; height: 24px; border-radius: 99px; display: inline-block; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(125deg, #0f172a 0%, #172536 55%, #1e3347 100%);
+      color: #fff; border-radius: 22px; padding: 22px; border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+    .hero-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(22,163,74,0.2); border: 1px solid rgba(74,222,128,0.35);
+      color: #86efac; font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px;
+    }
+    .hero-credit-pill {
+      display: inline-flex; align-items: center;
+      background: rgba(239,68,68,0.14); border: 1px solid rgba(255,77,77,0.42);
+      padding: 6px 14px; border-radius: 999px; color: #ff4d4d; font-weight: 800; font-size: 13.5px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center; }
+    @media (min-width: 860px) { .hero-grid { grid-template-columns: 2fr 1fr; } }
+    .hero h1 { font-size: clamp(22px, 3vw, 32px); font-weight: 800; line-height: 1.25; }
+    .hero-sub-en { color: #34d399; font-size: clamp(14px, 2vw, 20px); font-weight: 700; margin-top: 6px; }
+    .hero p { color: #cbd5e1; font-size: 14px; margin-top: 10px; max-width: 680px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 10px 15px; border-radius: 12px; font-weight: 700; font-size: 13.5px;
+    }
+    .btn-green { background: #16a34a; color: #fff; }
+    .btn-red { background: #C8102E; color: #fff; }
+    .btn-orange { background: #ea580c; color: #fff; }
+    .btn-teal { background: #0891b2; color: #fff; }
+    .btn-slate { background: rgba(255,255,255,0.14); color: #fff; }
+    .btn-outline { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+    .btn-outline.active { background: var(--theory); border-color: var(--theory); color: #fff; }
+
+    .ring-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 18px; padding: 18px; text-align: center; }
+    .ring-wrap { position: relative; width: 126px; height: 126px; margin: 0 auto; }
+    .ring-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+    /* GRIDS */
+    .grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (min-width: 760px) { .grid-4 { grid-template-columns: repeat(4, 1fr); } }
+    .grid-modules { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 640px) { .grid-modules { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .grid-modules { grid-template-columns: repeat(4, 1fr); } }
+    .grid-signs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (min-width: 560px) { .grid-signs { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 820px) { .grid-signs { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 1060px) { .grid-signs { grid-template-columns: repeat(5, 1fr); } }
+    .grid-glossary { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 640px) { .grid-glossary { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .grid-glossary { grid-template-columns: repeat(3, 1fr); } }
+    .grid-clips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    @media (min-width: 860px) { .grid-clips { grid-template-columns: repeat(5, 1fr); } }
+
+    .kpi-card { padding: 14px 16px; }
+    .kpi-val { font-size: 24px; font-weight: 800; line-height: 1.2; }
+    .kpi-lbl { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+
+    .mod-card { border-radius: 18px; padding: 16px; text-align: right; color: #fff; display: flex; flex-direction: column; gap: 5px; box-shadow: 0 8px 22px rgba(0,0,0,0.12); }
+    .mod-theory { background: linear-gradient(135deg, #16a34a, #15803d); }
+    .mod-hazard { background: linear-gradient(135deg, #C8102E, #991b1b); }
+    .mod-code { background: linear-gradient(135deg, #005EB8, #004385); }
+    .mod-signs { background: linear-gradient(135deg, #ea580c, #c2410c); }
+
+    /* PILLS */
+    .pills-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+    .pill {
+      flex-shrink: 0; padding: 7px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+    }
+    .pill.active { background: var(--theory); border-color: var(--theory); color: #fff; }
+    .pill.active-orange { background: var(--signs); border-color: var(--signs); color: #fff; }
+    .pill.active-indigo { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+
+    .speed-strip {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+      padding: 8px 12px; border-radius: 12px; background: var(--subtle);
+      border: 1px solid var(--border); font-size: 12px;
+    }
+    .speed-pill {
+      padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+    }
+    .speed-pill.active { background: var(--theory); border-color: var(--theory); color: #fff; }
+
+    /* OPTIONS & AUTO-ADVANCE */
+    .opt-btn {
+      width: 100%; text-align: right; padding: 12px 14px; border-radius: 14px;
+      border: 2px solid var(--border); background: var(--surface);
+      display: flex; align-items: flex-start; gap: 12px;
+    }
+    .opt-btn.correct { border-color: #16a34a; background: rgba(22,163,74,0.12); }
+    .opt-btn.wrong { border-color: #C8102E; background: rgba(200,16,46,0.1); }
+    .opt-letter {
+      width: 30px; height: 30px; border-radius: 9px; background: var(--subtle);
+      display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0;
+    }
+    .opt-btn.correct .opt-letter { background: #16a34a; color: #fff; }
+    .opt-btn.wrong .opt-letter { background: #C8102E; color: #fff; }
+    .auto-btn { position: relative; overflow: hidden; }
+    .auto-bar { position: absolute; top: 0; bottom: 0; right: 0; background: rgba(255,255,255,0.3); pointer-events: none; width: 0%; }
+    #question-card { scroll-margin-top: 84px; }
+
+    body.mode-en .ar-auto { display: none !important; }
+    body.mode-ar .en-auto { display: none !important; }
+    .force-show { display: block !important; }
+
+    /* SIGN CARDS (GENEROUS POLISHED SPACING) */
+    .sign-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 14px 10px 12px; display: flex; flex-direction: column; align-items: center;
+      text-align: center; gap: 8px; transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .sign-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15,23,42,0.1); }
+    .sign-svg-box {
+      width: 100%; height: 96px; display: flex; align-items: center; justify-content: center;
+    }
+    .sign-svg-box svg, .sign-svg-box img { max-width: 100%; max-height: 92px; object-fit: contain; display: block; }
+    .sign-tag {
+      font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 99px;
+      background: var(--subtle); color: var(--muted);
+    }
+
+    .gov-banner {
+      background: var(--surface); border: 1px solid var(--border); border-right: 4px solid #005EB8;
+      border-radius: 14px; padding: 12px 16px; font-size: 13px;
+    }
+    .gov-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; font-weight: 700; font-size: 12.5px; }
+
+    /* HAZARD */
+    .clip-card { background: var(--surface); border: 2px solid var(--border); border-radius: 14px; overflow: hidden; text-align: right; }
+    .clip-card.active { border-color: #C8102E; box-shadow: 0 0 0 3px rgba(200,16,46,0.18); }
+    .clip-thumb { width: 100%; aspect-ratio: 16/9; display: block; background: #0f172a; }
+    #hazardCanvas { width: 100%; height: auto; aspect-ratio: 16/9; display: block; border-radius: 14px; cursor: crosshair; background: #0f172a; }
+    .timeline-track { position: relative; height: 18px; background: var(--subtle); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+    .timeline-win { position: absolute; top: 0; bottom: 0; background: rgba(22,163,74,0.35); border-inline: 2px solid #16a34a; }
+    .timeline-flag { position: absolute; top: 2px; bottom: 2px; width: 4px; background: #C8102E; border-radius: 2px; transform: translateX(-50%); }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: right; }
+    th { background: var(--subtle); font-weight: 800; }
+
+    .site-footer { max-width: 1240px; margin: 12px auto 24px; padding: 0 14px; }
+    .footer-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px; font-size: 12.5px; color: var(--muted);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .footer-credit { color: #dc2626; font-weight: 800; font-size: 13px; margin-top: 4px; }
+    [data-theme="dark"] .footer-credit { color: #ff5252; }
+
+    .mob-nav {
+      position: fixed; bottom: 0; inset-x: 0; z-index: 40;
+      background: var(--surface); border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(6, 1fr); height: 64px;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+    }
+    @media (min-width: 960px) { .mob-nav { display: none; } }
+    .mob-nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 10px; color: var(--muted); font-weight: 600; }
+    .mob-nav button.active { color: var(--theory); font-weight: 800; }
+
+    .modal-bg { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.68); display: flex; align-items: center; justify-content: center; padding: 14px; }
+    .modal-box { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+    #toast {
+      position: fixed; bottom: 82px; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #fff; padding: 10px 18px; border-radius: 12px;
+      font-size: 13px; font-weight: 700; z-index: 150; border: 1px solid rgba(255,255,255,0.15);
+    }
+    @media (min-width: 960px) { #toast { bottom: 26px; } }
+    #feedbackToast {
+      position: fixed; top: 76px; left: 50%; transform: translateX(-50%);
+      padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 800;
+      z-index: 160; max-width: 94vw; display: none; align-items: center; gap: 10px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+    }
+    #feedbackToast.show { display: flex; }
+    #feedbackToast.ok { background: #16a34a; color: #fff; }
+    #feedbackToast.bad { background: #C8102E; color: #fff; }
+    #feedbackToast button { background: rgba(255,255,255,0.22); color: #fff; padding: 3px 10px; border-radius: 99px; font-size: 11.5px; font-weight: 800; }
+  </style>
+</head>
+<body class="mode-dual">
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="ribbon-2030 en">2030</div>
+      <button class="brand-btn" onclick="navigate('home')">
+        <div class="l-badge en">L</div>
+        <div>
+          <div class="brand-title en">
+            <span>Driving Test Success</span>
+            <span class="badge-2030-sm">2030</span>
+          </div>
+          <div class="brand-sub">النسخة العربية مع الترجمة والشرح</div>
+          <div class="brand-credit">تم تطوير البرنامج في مركز لاباركوه للغات</div>
+        </div>
+      </button>
+
+      <nav class="desk-nav" id="deskNav">
+        <button class="active" data-nav="home" onclick="navigate('home')">الرئيسية</button>
+        <button data-nav="theory" onclick="navigate('theory')">النظري</button>
+        <button data-nav="hazard" onclick="navigate('hazard')">إدراك المخاطر</button>
+        <button data-nav="code" onclick="navigate('code')">قوانين السير</button>
+        <button data-nav="signs" onclick="navigate('signs')">الإشارات</button>
+        <button data-nav="glossary" onclick="navigate('glossary')">القاموس</button>
+      </nav>
+
+      <div class="hdr-controls">
+        <div class="lang-group">
+          <button id="mDual" class="active-dual" onclick="setLangMode('dual')">EN+AR</button>
+          <button id="mEn" onclick="setLangMode('en')">EN</button>
+          <button id="mAr" onclick="setLangMode('ar')">AR</button>
+        </div>
+        <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="الوضع الليلي">🌙</button>
+        <button class="icon-btn" onclick="openSettings()" title="الإعدادات">⚙️</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <div class="card" style="text-align:center;padding:36px;">
+      <strong>جاري تحميل Driving Test Success 2030...</strong>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card">
+      <div>
+        <div><strong style="color:#d97706;">Driving Test Success 2030 — النسخة العربية مع الترجمة والشرح:</strong> محاكٍ تعليمي شامل لاختبار القيادة البريطاني (UK Highway Code &amp; Theory Test) وليس المنتج الرسمي من DVSA.</div>
+        <div class="footer-credit">تم تطوير البرنامج في مركز لاباركوه التشادي للغات</div>
+      </div>
+      <div id="footerCounts" class="en" style="font-weight:800;color:#16a34a;font-size:12px;"></div>
+    </div>
+  </footer>
+
+  <nav class="mob-nav" id="mobNav">
+    <button class="active" data-mnav="home" onclick="navigate('home')"><span>🏠</span><span>الرئيسية</span></button>
+    <button data-mnav="theory" onclick="navigate('theory')"><span>✅</span><span>النظري</span></button>
+    <button data-mnav="hazard" onclick="navigate('hazard')"><span>⚠️</span><span>المخاطر</span></button>
+    <button data-mnav="code" onclick="navigate('code')"><span>📘</span><span>القوانين</span></button>
+    <button data-mnav="signs" onclick="navigate('signs')"><span>🚦</span><span>الإشارات</span></button>
+    <button data-mnav="glossary" onclick="navigate('glossary')"><span>📖</span><span>القاموس</span></button>
+  </nav>
+
+  <div id="modalBg" class="modal-bg hidden" onclick="if(event.target===this) closeModal()">
+    <div id="modalBox" class="modal-box"></div>
+  </div>
+  <div id="toast" class="hidden"></div>
+  <div id="feedbackToast"></div>
+
+<script>
+"use strict";
+
+/* 1. SAFE STORAGE & HELPERS */
+var STORAGE_KEY = "dts2030_labarkoh_state";
+var CUSTOM_IMG_KEY = "dts2030_custom_sign_imgs";
+var memStore = {};
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function hashStr(str) {
+  var h = 2166136261;
+  for (var i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function mulberry32(seed) {
+  var a = seed >>> 0;
+  return function() {
+    a = (a + 1831565813) | 0;
+    var t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function seededShuffle(arr, seed) {
+  var out = arr.slice();
+  var rnd = mulberry32(seed);
+  for (var i = out.length - 1; i > 0; i--) {
+    var j = Math.floor(rnd() * (i + 1));
+    var tmp = out[i]; out[i] = out[j]; out[j] = tmp;
+  }
+  return out;
+}
+
+var DEFAULT_STATE = {
+  theme: "light",
+  langMode: "dual",
+  autoAdvance: true,
+  autoAdvanceDelay: 0,
+  showHints: true,
+  sfxMuted: true,
+  answered: {},
+  bookmarks: [],
+  mistakes: [],
+  streak: 0,
+  mockPassed: 0,
+  hazardScores: {},
+  customQuestions: []
+};
+
+function safeGetStorage(key, fallback) {
+  try {
+    var raw = window.localStorage.getItem(key) || memStore[key];
+    if (!raw) return fallback;
+    return JSON.parse(raw);
+  } catch (e) {
+    return fallback;
+  }
+}
+
+function safeSetStorage(key, obj) {
+  try {
+    var str = JSON.stringify(obj);
+    memStore[key] = str;
+    window.localStorage.setItem(key, str);
+  } catch (e) {}
+}
+
+var state = safeGetStorage(STORAGE_KEY, JSON.parse(JSON.stringify(DEFAULT_STATE)));
+var customSignImgs = safeGetStorage(CUSTOM_IMG_KEY, {});
+function saveState() { safeSetStorage(STORAGE_KEY, state); }
+function saveCustomSignImgs() { safeSetStorage(CUSTOM_IMG_KEY, customSignImgs); }
+
+var toastTimer = null;
+function toast(msg, ms) {
+  try {
+    var el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.remove("hidden");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function() { el.classList.add("hidden"); }, ms || 2200);
+  } catch (e) {}
+}
+
+var fbTimer = null;
+function showFeedbackToast(ok, msg, qId) {
+  try {
+    var el = document.getElementById("feedbackToast");
+    if (!el) return;
+    el.className = "show " + (ok ? "ok" : "bad");
+    el.innerHTML = "<span>" + esc(msg) + "</span>" +
+      (!ok && qId ? "<button onclick=\"jumpToQuestion('" + qId + "')\">عرض الشرح</button>" : "");
+    clearTimeout(fbTimer);
+    fbTimer = setTimeout(function() { el.className = ""; }, ok ? 1400 : 2800);
+  } catch (e) {}
+}
+
+function scrollToQuestionTop() {
+  try {
+    var fn = function() {
+      var card = document.getElementById("question-card");
+      var hdr = document.querySelector(".top-header");
+      var h = hdr ? (hdr.offsetHeight || 72) : 72;
+      if (card) {
+        var top = Math.max(0, card.getBoundingClientRect().top + window.scrollY - h - 12);
+        window.scrollTo(0, top);
+      } else {
+        window.scrollTo(0, 0);
+      }
+    };
+    fn();
+    if (window.requestAnimationFrame) window.requestAnimationFrame(fn);
+  } catch (e) {}
+}
+
+function speakEn(txt) {
+  try {
+    if (!window.speechSynthesis) { toast("النطق غير مدعوم على هذا المتصفح"); return; }
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(txt);
+    u.lang = "en-GB";
+    u.rate = 0.95;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+var audioCtx = null;
+function playBeep(freq, dur) {
+  try {
+    if (state.sfxMuted) return;
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    if (!audioCtx) audioCtx = new AC();
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    osc.frequency.value = freq || 600;
+    gain.gain.value = 0.08;
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    setTimeout(function() { try { osc.stop(); } catch (e) {} }, dur || 100);
+  } catch (e) {}
+}
+
+/* 2. 16 OFFICIAL DVSA TOPICS */
+var TOPICS = [
+  { id: "alertness", en: "Alertness", ar: "اليقظة والانتباه" },
+  { id: "attitude", en: "Attitude", ar: "السلوك والأدب المروري" },
+  { id: "safety_vehicle", en: "Safety and Your Vehicle", ar: "السلامة والمركبة" },
+  { id: "safety_margins", en: "Safety Margins", ar: "هوامش الأمان والطقس" },
+  { id: "hazard_awareness", en: "Hazard Awareness", ar: "الوعي بالمخاطر" },
+  { id: "vulnerable_users", en: "Vulnerable Road Users", ar: "مستخدمو الطريق الأكثر عرضة للخطر" },
+  { id: "other_vehicles", en: "Other Types of Vehicle", ar: "المركبات الأخرى" },
+  { id: "vehicle_handling", en: "Vehicle Handling", ar: "التحكم بالمركبة" },
+  { id: "motorway_rules", en: "Motorway Rules", ar: "قوانين الطرق السريعة" },
+  { id: "rules_road", en: "Rules of the Road", ar: "قوانين الطريق" },
+  { id: "road_signs", en: "Road and Traffic Signs", ar: "إشارات المرور" },
+  { id: "documents", en: "Essential Documents", ar: "الوثائق الإلزامية" },
+  { id: "emergencies", en: "Incidents and Emergencies", ar: "الحوادث والطوارئ" },
+  { id: "loading", en: "Vehicle Loading", ar: "تحميل المركبة" },
+  { id: "markings", en: "Road Markings & Crossings", ar: "خطوط الطريق ومعابر المشاة" },
+  { id: "vocab", en: "Driving Vocabulary & Terms", ar: "مصطلحات القيادة" }
+];
+var TOPIC_MAP = {};
+for (var ti = 0; ti < TOPICS.length; ti++) TOPIC_MAP[TOPICS[ti].id] = TOPICS[ti];
+
+/* 3. REAL UK TSRGD / DfT SILHOUETTE VECTOR DICTIONARY (65+ MULTI-PRIMITIVE ICONS) */
+var ICON_PATHS = {
+  bus: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"24\" y=\"48\" width=\"72\" height=\"24\" rx=\"4\"/>" +
+      "<rect x=\"29\" y=\"52\" width=\"10\" height=\"8\" rx=\"1\" fill=\"#fff\"/>" +
+      "<rect x=\"42\" y=\"52\" width=\"10\" height=\"8\" rx=\"1\" fill=\"#fff\"/>" +
+      "<rect x=\"55\" y=\"52\" width=\"10\" height=\"8\" rx=\"1\" fill=\"#fff\"/>" +
+      "<rect x=\"68\" y=\"52\" width=\"10\" height=\"8\" rx=\"1\" fill=\"#fff\"/>" +
+      "<rect x=\"81\" y=\"52\" width=\"11\" height=\"8\" rx=\"1\" fill=\"#fff\"/>" +
+      "<circle cx=\"40\" cy=\"73\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"40\" cy=\"73\" r=\"3.5\" fill=\""+c+"\"/>" +
+      "<circle cx=\"80\" cy=\"73\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"80\" cy=\"73\" r=\"3.5\" fill=\""+c+"\"/>" +
+    "</g>";
+  },
+  doubleBus: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"28\" y=\"36\" width=\"64\" height=\"38\" rx=\"4\"/>" +
+      "<rect x=\"33\" y=\"40\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#fff\"/><rect x=\"48\" y=\"40\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#fff\"/><rect x=\"63\" y=\"40\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#fff\"/><rect x=\"78\" y=\"40\" width=\"10\" height=\"9\" rx=\"1\" fill=\"#fff\"/>" +
+      "<rect x=\"33\" y=\"53\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#fff\"/><rect x=\"48\" y=\"53\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#fff\"/><rect x=\"63\" y=\"53\" width=\"12\" height=\"9\" rx=\"1\" fill=\"#fff\"/>" +
+      "<circle cx=\"42\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"42\" cy=\"75\" r=\"3\" fill=\""+c+"\"/>" +
+      "<circle cx=\"78\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"78\" cy=\"75\" r=\"3\" fill=\""+c+"\"/></g>";
+  },
+  pedestrian: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<circle cx=\"60\" cy=\"30\" r=\"7.5\"/>" +
+      "<path d=\"M58 40 L48 54 L53 57 L59 48 L59 63 L49 85 L55 88 L62 69 L68 88 L74 85 L66 62 L66 49 L73 59 L78 55 L67 40 Z\"/>" +
+    "</g>";
+  },
+  cycle: function(c) {
+    return "<g stroke=\""+c+"\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\">" +
+      "<circle cx=\"38\" cy=\"69\" r=\"13\"/><circle cx=\"82\" cy=\"69\" r=\"13\"/>" +
+      "<path d=\"M38 69 L53 49 L74 49 L82 69 M53 49 L58 69 L38 69 M74 49 L71 42 L65 42 M51 44 L58 44\"/>" +
+    "</g>";
+  },
+  horseCart: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<path d=\"M24 55 L29 44 L34 45 L33 50 L44 50 L50 56 L50 73 L46 73 L46 61 L42 61 L42 73 L38 73 L38 60 L30 60 L30 73 L26 73 L26 59 Z\"/>" +
+      "<line x1=\"46\" y1=\"56\" x2=\"66\" y2=\"58\" stroke=\""+c+"\" stroke-width=\"3\"/>" +
+      "<path d=\"M62 64 L62 51 Q76 46 92 52 L92 64 Z\"/>" +
+      "<circle cx=\"66\" cy=\"44\" r=\"4\"/><rect x=\"63\" y=\"48\" width=\"7\" height=\"9\" rx=\"2\"/>" +
+      "<circle cx=\"68\" cy=\"69\" r=\"8\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"3.5\"/>" +
+      "<circle cx=\"88\" cy=\"69\" r=\"6.5\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"3.5\"/>" +
+    "</g>";
+  },
+  carSide: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<path d=\"M26 63 L34 50 Q38 47 45 47 L72 47 Q78 47 83 54 L94 56 L94 69 L26 69 Z\"/>" +
+      "<path d=\"M38 51 L55 51 L55 58 L35 58 Z\" fill=\"#fff\"/><path d=\"M59 51 L73 51 L78 58 L59 58 Z\" fill=\"#fff\"/>" +
+      "<circle cx=\"42\" cy=\"70\" r=\"6.5\" fill=\"#fff\"/><circle cx=\"42\" cy=\"70\" r=\"4\" fill=\""+c+"\"/>" +
+      "<circle cx=\"78\" cy=\"70\" r=\"6.5\" fill=\"#fff\"/><circle cx=\"78\" cy=\"70\" r=\"4\" fill=\""+c+"\"/>" +
+    "</g>";
+  },
+  carRear: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"42\" y=\"52\" width=\"36\" height=\"18\" rx=\"4\"/><path d=\"M47 52 L51 42 L69 42 L73 52 Z\"/><rect x=\"46\" y=\"68\" width=\"7\" height=\"7\" rx=\"2\"/><rect x=\"67\" y=\"68\" width=\"7\" height=\"7\" rx=\"2\"/></g>";
+  },
+  carsOvertake: function() {
+    return "<g>" +
+      "<rect x=\"29\" y=\"52\" width=\"26\" height=\"17\" rx=\"3\" fill=\"#C8102E\"/><path d=\"M33 52 L36 43 L48 43 L51 52 Z\" fill=\"#C8102E\"/><rect x=\"32\" y=\"68\" width=\"6\" height=\"6\" rx=\"1.5\" fill=\"#C8102E\"/><rect x=\"46\" y=\"68\" width=\"6\" height=\"6\" rx=\"1.5\" fill=\"#C8102E\"/>" +
+      "<rect x=\"65\" y=\"52\" width=\"26\" height=\"17\" rx=\"3\" fill=\"#111\"/><path d=\"M69 52 L72 43 L84 43 L87 52 Z\" fill=\"#111\"/><rect x=\"68\" y=\"68\" width=\"6\" height=\"6\" rx=\"1.5\" fill=\"#111\"/><rect x=\"82\" y=\"68\" width=\"6\" height=\"6\" rx=\"1.5\" fill=\"#111\"/>" +
+    "</g>";
+  },
+  motorbike: function(c) {
+    return "<g fill=\""+c+"\" stroke=\""+c+"\" stroke-width=\"3\" stroke-linecap=\"round\">" +
+      "<circle cx=\"40\" cy=\"72\" r=\"9\" fill=\"none\"/><circle cx=\"80\" cy=\"72\" r=\"9\" fill=\"none\"/>" +
+      "<path d=\"M40 72 L55 58 L70 58 L80 72 M64 58 L72 48 L78 48\" fill=\"none\"/>" +
+      "<circle cx=\"58\" cy=\"42\" r=\"5\" stroke=\"none\"/><path d=\"M56 47 L49 58 L59 58 L63 48 Z\" stroke=\"none\"/>" +
+    "</g>";
+  },
+  motorVehicles: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"40\" y=\"36\" width=\"40\" height=\"16\" rx=\"4\"/><path d=\"M45 36 L49 27 L71 27 L75 36 Z\"/>" +
+      "<rect x=\"44\" y=\"51\" width=\"7\" height=\"5\" rx=\"1\"/><rect x=\"69\" y=\"51\" width=\"7\" height=\"5\" rx=\"1\"/>" +
+      "<circle cx=\"43\" cy=\"78\" r=\"8\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"3\"/><circle cx=\"77\" cy=\"78\" r=\"8\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"3\"/>" +
+      "<path d=\"M43 78 L58 66 L70 66 L77 78\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"3\"/>" +
+      "<circle cx=\"60\" cy=\"61\" r=\"4\"/>" +
+    "</g>";
+  },
+  lorry: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"25\" y=\"44\" width=\"46\" height=\"26\" rx=\"2\"/>" +
+      "<path d=\"M73 50 L87 50 L93 60 L93 70 L73 70 Z\"/><rect x=\"77\" y=\"53\" width=\"9\" height=\"7\" fill=\"#fff\"/>" +
+      "<circle cx=\"38\" cy=\"72\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"38\" cy=\"72\" r=\"3.5\" fill=\""+c+"\"/>" +
+      "<circle cx=\"60\" cy=\"72\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"60\" cy=\"72\" r=\"3.5\" fill=\""+c+"\"/>" +
+      "<circle cx=\"84\" cy=\"72\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"84\" cy=\"72\" r=\"3.5\" fill=\""+c+"\"/>" +
+    "</g>";
+  },
+  tractor: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"35\" y=\"42\" width=\"24\" height=\"20\" rx=\"2\"/><rect x=\"39\" y=\"46\" width=\"16\" height=\"11\" fill=\"#fff\"/>" +
+      "<rect x=\"59\" y=\"52\" width=\"24\" height=\"13\" rx=\"2\"/><rect x=\"74\" y=\"40\" width=\"3.5\" height=\"12\"/>" +
+      "<circle cx=\"45\" cy=\"68\" r=\"11\" fill=\"#fff\"/><circle cx=\"45\" cy=\"68\" r=\"8\" fill=\""+c+"\"/>" +
+      "<circle cx=\"78\" cy=\"72\" r=\"6.5\" fill=\"#fff\"/><circle cx=\"78\" cy=\"72\" r=\"4.5\" fill=\""+c+"\"/>" +
+    "</g>";
+  },
+  caravan: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"22\" y=\"47\" width=\"34\" height=\"20\" rx=\"5\"/><rect x=\"28\" y=\"51\" width=\"12\" height=\"7\" fill=\"#fff\"/>" +
+      "<line x1=\"56\" y1=\"63\" x2=\"64\" y2=\"63\" stroke=\""+c+"\" stroke-width=\"3\"/>" +
+      "<path d=\"M64 56 L72 49 L89 49 L95 57 L95 67 L64 67 Z\"/>" +
+      "<circle cx=\"39\" cy=\"69\" r=\"5\" fill=\"#fff\"/><circle cx=\"39\" cy=\"69\" r=\"3\" fill=\""+c+"\"/>" +
+      "<circle cx=\"72\" cy=\"69\" r=\"4.5\" fill=\"#fff\"/><circle cx=\"72\" cy=\"69\" r=\"2.5\" fill=\""+c+"\"/>" +
+      "<circle cx=\"89\" cy=\"69\" r=\"4.5\" fill=\"#fff\"/><circle cx=\"89\" cy=\"69\" r=\"2.5\" fill=\""+c+"\"/>" +
+    "</g>";
+  },
+  carExplosive: function(c) {
+    return ICON_PATHS.carSide(c) + "<polygon points=\"60,23 64,33 74,30 67,38 74,45 64,43 60,51 56,43 46,45 53,38 46,30 56,33\" fill=\"#ea580c\"/>";
+  },
+  tank: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"34\" y=\"63\" width=\"52\" height=\"12\" rx=\"6\"/>" +
+      "<rect x=\"42\" y=\"54\" width=\"36\" height=\"10\" rx=\"2\"/>" +
+      "<rect x=\"50\" y=\"46\" width=\"20\" height=\"9\" rx=\"3\"/>" +
+      "<rect x=\"68\" y=\"49\" width=\"20\" height=\"3.5\"/>" +
+    "</g>";
+  },
+  lorryHill: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<polygon points=\"28,78 90,78 90,52\" opacity=\"0.9\"/>" +
+      "<g transform=\"translate(56,52) rotate(-23)\"><rect x=\"-18\" y=\"-16\" width=\"26\" height=\"14\" rx=\"2\"/><rect x=\"9\" y=\"-12\" width=\"10\" height=\"10\" rx=\"1\"/></g>" +
+    "</g>";
+  },
+  carQueue: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"50\" y=\"34\" width=\"20\" height=\"10\" rx=\"2\"/><path d=\"M52 34 L54 28 L66 28 L68 34 Z\"/>" +
+      "<rect x=\"44\" y=\"48\" width=\"32\" height=\"14\" rx=\"3\"/><path d=\"M47 48 L50 40 L70 40 L73 48 Z\"/>" +
+      "<rect x=\"36\" y=\"66\" width=\"48\" height=\"17\" rx=\"4\"/><path d=\"M41 66 L45 57 L75 57 L79 66 Z\"/>" +
+    "</g>";
+  },
+  carSkid: function(c) {
+    return "<g><path d=\"M42 54 L47 42 L73 42 L78 54 L84 56 L84 68 L36 68 L36 56 Z\" fill=\""+c+"\"/>" +
+      "<path d=\"M44 68 Q40 75 46 82 Q50 87 44 92 M76 68 Q72 75 78 82 Q82 87 76 92\" stroke=\""+c+"\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>";
+  },
+  plane: function(c) {
+    return "<path d=\"M60 28 L66 49 L92 60 L92 66 L66 60 L66 74 L74 80 L74 84 L60 80 L46 84 L46 80 L54 74 L54 60 L28 66 L28 60 L54 49 Z\" fill=\""+c+"\"/>";
+  },
+  helicopter: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<rect x=\"34\" y=\"40\" width=\"52\" height=\"3.5\"/><rect x=\"58\" y=\"42\" width=\"4\" height=\"9\"/>" +
+      "<ellipse cx=\"56\" cy=\"61\" rx=\"16\" ry=\"10\"/><rect x=\"68\" y=\"58\" width=\"24\" height=\"5\"/>" +
+      "<rect x=\"89\" y=\"50\" width=\"3.5\" height=\"16\"/><line x1=\"40\" y1=\"76\" x2=\"72\" y2=\"76\" stroke=\""+c+"\" stroke-width=\"3.5\"/>" +
+    "</g>";
+  },
+  train: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"32\" y=\"53\" width=\"54\" height=\"16\" rx=\"3\"/><rect x=\"64\" y=\"40\" width=\"20\" height=\"15\" rx=\"2\"/><rect x=\"36\" y=\"42\" width=\"8\" height=\"12\"/><circle cx=\"42\" cy=\"72\" r=\"5\"/><circle cx=\"56\" cy=\"72\" r=\"5\"/><circle cx=\"74\" cy=\"72\" r=\"5\"/></g>";
+  },
+  tram: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"42\" y=\"38\" width=\"36\" height=\"36\" rx=\"5\"/><rect x=\"47\" y=\"44\" width=\"26\" height=\"12\" rx=\"2\" fill=\"#fff\"/><line x1=\"46\" y1=\"78\" x2=\"74\" y2=\"78\" stroke=\""+c+"\" stroke-width=\"4\"/><line x1=\"60\" y1=\"38\" x2=\"60\" y2=\"28\" stroke=\""+c+"\" stroke-width=\"3\"/><line x1=\"50\" y1=\"28\" x2=\"70\" y2=\"28\" stroke=\""+c+"\" stroke-width=\"3\"/></g>";
+  },
+  schoolChildren: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<circle cx=\"48\" cy=\"42\" r=\"5.5\"/><path d=\"M46 49 L38 66 L42 68 L47 58 L46 78 L50 78 L52 62 L57 78 L61 76 L54 49 Z\"/>" +
+      "<circle cx=\"71\" cy=\"47\" r=\"5\"/><path d=\"M69 53 L62 66 L66 68 L70 60 L69 78 L73 78 L74 65 L79 78 L83 76 L76 53 Z\"/>" +
+      "<line x1=\"54\" y1=\"56\" x2=\"64\" y2=\"58\" stroke=\""+c+"\" stroke-width=\"3\"/>" +
+    "</g>";
+  },
+  frailPeople: function(c) {
+    return "<g fill=\""+c+"\">" +
+      "<circle cx=\"46\" cy=\"42\" r=\"5\"/><path d=\"M44 49 L39 76 L44 76 L48 61 L52 76 L56 76 L52 54 L49 49 Z\"/>" +
+      "<circle cx=\"66\" cy=\"45\" r=\"4.8\"/><path d=\"M65 51 L60 76 L64 76 L67 62 L71 76 L75 76 L71 55 Z\"/>" +
+      "<line x1=\"77\" y1=\"56\" x2=\"80\" y2=\"78\" stroke=\""+c+"\" stroke-width=\"3\" stroke-linecap=\"round\"/>" +
+    "</g>";
+  },
+  zebraWalk: function(c) {
+    return "<g fill=\""+c+"\"><circle cx=\"60\" cy=\"33\" r=\"5.5\"/><path d=\"M58 40 L51 54 L55 56 L59 48 L59 61 L51 74 L56 76 L61 63 L66 76 L70 74 L65 60 L65 48 L72 56 L76 53 L66 40 Z\"/>" +
+      "<rect x=\"30\" y=\"76\" width=\"10\" height=\"6\"/><rect x=\"44\" y=\"76\" width=\"10\" height=\"6\"/><rect x=\"58\" y=\"76\" width=\"10\" height=\"6\"/><rect x=\"72\" y=\"76\" width=\"10\" height=\"6\"/></g>";
+  },
+  roadworksMan: function(c) {
+    return "<g fill=\""+c+"\"><circle cx=\"53\" cy=\"36\" r=\"5.5\"/><path d=\"M50 43 L44 63 L49 65 L52 55 L52 78 L56 78 L57 62 L63 78 L67 76 L60 46 Z\"/><line x1=\"44\" y1=\"52\" x2=\"76\" y2=\"70\" stroke=\""+c+"\" stroke-width=\"3.5\"/><path d=\"M66 78 L78 66 L90 78 Z\"/></g>";
+  },
+  deer: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M38 66 L44 52 L64 49 L70 36 L76 34 L73 41 L69 44 L73 56 L79 74 L75 76 L69 60 L54 61 L48 76 L44 75 L46 62 L38 68 Z\"/>" +
+      "<path d=\"M70 36 L68 25 M70 32 L64 28 M73 35 L78 24 M75 30 L81 28\" stroke=\""+c+"\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g>";
+  },
+  cattle: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M34 54 L36 47 L43 50 L72 50 L80 43 L86 48 L82 54 L82 74 L77 74 L77 61 L69 61 L69 74 L65 74 L65 61 L44 61 L44 74 L40 74 L40 60 L34 60 Z\"/></g>";
+  },
+  sheep: function(c) {
+    return "<g fill=\""+c+"\"><ellipse cx=\"58\" cy=\"58\" rx=\"18\" ry=\"12\"/><ellipse cx=\"77\" cy=\"52\" rx=\"7\" ry=\"5\"/><rect x=\"45\" y=\"66\" width=\"4\" height=\"11\"/><rect x=\"54\" y=\"67\" width=\"4\" height=\"10\"/><rect x=\"64\" y=\"67\" width=\"4\" height=\"10\"/><rect x=\"71\" y=\"66\" width=\"4\" height=\"11\"/></g>";
+  },
+  horseRider: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M34 62 L40 50 L62 50 L72 40 L78 44 L74 52 L75 64 L80 76 L76 78 L69 64 L48 64 L43 78 L39 76 L41 64 Z\"/><circle cx=\"56\" cy=\"35\" r=\"4.5\"/><path d=\"M53 41 L49 52 L60 52 L62 43 Z\"/></g>";
+  },
+  wildHorse: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M34 64 L40 52 L62 50 L72 39 L80 43 L75 51 L75 63 L81 76 L77 78 L69 64 L48 64 L43 78 L39 76 L42 64 Z\"/></g>";
+  },
+  hedgehog: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M36 68 Q40 46 66 50 L82 62 L76 68 Z\"/><path d=\"M42 52 L39 45 M49 48 L48 41 M56 47 L57 40 M63 49 L66 43\" stroke=\""+c+"\" stroke-width=\"3\"/></g>";
+  },
+  duck: function(c) {
+    return "<g fill=\""+c+"\"><ellipse cx=\"58\" cy=\"64\" rx=\"16\" ry=\"10\"/><circle cx=\"45\" cy=\"51\" r=\"7\"/><polygon points=\"38,51 28,53 38,56\"/><path d=\"M68 62 L84 56 L72 68 Z\"/></g>";
+  },
+  toad: function(c) {
+    return "<g fill=\""+c+"\"><ellipse cx=\"60\" cy=\"62\" rx=\"14\" ry=\"10\"/><circle cx=\"52\" cy=\"51\" r=\"4\"/><circle cx=\"68\" cy=\"51\" r=\"4\"/><path d=\"M47 64 L36 74 L44 77 L51 70 M73 64 L84 74 L76 77 L69 70\"/></g>";
+  },
+  uTurnArrow: function(c) {
+    return "<path d=\"M42 84 L42 48 A18 18 0 0 1 78 48 L78 72\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"11\" stroke-linecap=\"butt\"/><polygon points=\"66,68 90,68 78,86\" fill=\""+c+"\"/>";
+  },
+  leftTurnArrow: function(c) {
+    return "<path d=\"M72 86 L72 56 Q72 44 60 44 L44 44\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"11\"/><polygon points=\"48,32 48,56 28,44\" fill=\""+c+"\"/>";
+  },
+  rightTurnArrow: function(c) {
+    return "<path d=\"M48 86 L48 56 Q48 44 60 44 L76 44\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"11\"/><polygon points=\"72,32 72,56 92,44\" fill=\""+c+"\"/>";
+  },
+  aheadArrow: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"53\" y=\"48\" width=\"14\" height=\"42\"/><polygon points=\"60,22 36,52 84,52\"/></g>";
+  },
+  keepLeftArrow: function(c) {
+    return "<g transform=\"rotate(-135 60 60)\">" + ICON_PATHS.aheadArrow(c) + "</g>";
+  },
+  keepRightArrow: function(c) {
+    return "<g transform=\"rotate(135 60 60)\">" + ICON_PATHS.aheadArrow(c) + "</g>";
+  },
+  turnLeftMandatory: function(c) {
+    return "<g transform=\"rotate(-90 60 60)\">" + ICON_PATHS.aheadArrow(c) + "</g>";
+  },
+  turnRightMandatory: function(c) {
+    return "<g transform=\"rotate(90 60 60)\">" + ICON_PATHS.aheadArrow(c) + "</g>";
+  },
+  aheadOrLeft: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"64\" y=\"44\" width=\"11\" height=\"44\"/><polygon points=\"69.5,24 53,46 86,46\"/><rect x=\"42\" y=\"57\" width=\"24\" height=\"10\"/><polygon points=\"26,62 46,48 46,76\"/></g>";
+  },
+  aheadOrRight: function(c) {
+    return "<g transform=\"translate(120,0) scale(-1,1)\">" + ICON_PATHS.aheadOrLeft(c) + "</g>";
+  },
+  miniRoundabout: function(c) {
+    return "<g fill=\"none\" stroke=\""+c+"\" stroke-width=\"8\" stroke-linecap=\"round\">" +
+      "<path d=\"M60 32 A28 28 0 0 1 85 48\"/><path d=\"M86 68 A28 28 0 0 1 56 88\"/><path d=\"M36 74 A28 28 0 0 1 46 36\"/></g>" +
+      "<polygon points=\"88,40 87,56 73,49\" fill=\""+c+"\"/><polygon points=\"62,92 48,88 57,76\" fill=\""+c+"\"/><polygon points=\"32,79 34,64 47,72\" fill=\""+c+"\"/>";
+  },
+  passEitherSide: function(c) {
+    return "<g fill=\""+c+"\"><polygon points=\"34,76 34,54 50,70\"/><line x1=\"39\" y1=\"69\" x2=\"55\" y2=\"44\" stroke=\""+c+"\" stroke-width=\"8\"/><polygon points=\"86,76 86,54 70,70\"/><line x1=\"81\" y1=\"69\" x2=\"65\" y2=\"44\" stroke=\""+c+"\" stroke-width=\"8\"/></g>";
+  },
+  crossroads: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"54\" y=\"34\" width=\"12\" height=\"48\"/><rect x=\"36\" y=\"52\" width=\"48\" height=\"12\"/></g>";
+  },
+  tJunction: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"34\" y=\"48\" width=\"52\" height=\"12\"/><rect x=\"54\" y=\"56\" width=\"12\" height=\"26\"/></g>";
+  },
+  sideRoadR: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"50\" y=\"34\" width=\"12\" height=\"48\"/><rect x=\"60\" y=\"54\" width=\"24\" height=\"10\"/></g>";
+  },
+  sideRoadL: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"58\" y=\"34\" width=\"12\" height=\"48\"/><rect x=\"36\" y=\"54\" width=\"24\" height=\"10\"/></g>";
+  },
+  staggeredR: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"54\" y=\"34\" width=\"12\" height=\"48\"/><rect x=\"36\" y=\"46\" width=\"20\" height=\"9\"/><rect x=\"64\" y=\"60\" width=\"20\" height=\"9\"/></g>";
+  },
+  mergeLeft: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"58\" y=\"34\" width=\"12\" height=\"48\"/><polygon points=\"40,78 58,52 64,56 46,82\"/></g>";
+  },
+  mergeRight: function(c) {
+    return "<g transform=\"translate(120,0) scale(-1,1)\">" + ICON_PATHS.mergeLeft(c) + "</g>";
+  },
+  roundaboutTri: function(c) {
+    return "<g transform=\"translate(12,18) scale(0.8)\">" + ICON_PATHS.miniRoundabout(c) + "</g>";
+  },
+  bendRight: function(c) {
+    return "<path d=\"M48 80 L48 58 Q48 44 64 44 L76 44\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"11\" stroke-linecap=\"round\"/>";
+  },
+  bendLeft: function(c) {
+    return "<g transform=\"translate(120,0) scale(-1,1)\">" + ICON_PATHS.bendRight(c) + "</g>";
+  },
+  doubleBendL: function(c) {
+    return "<path d=\"M50 82 L50 66 Q50 58 60 58 Q70 58 70 50 L70 36\" fill=\"none\" stroke=\""+c+"\" stroke-width=\"10\" stroke-linecap=\"round\"/>";
+  },
+  doubleBendR: function(c) {
+    return "<g transform=\"translate(120,0) scale(-1,1)\">" + ICON_PATHS.doubleBendL(c) + "</g>";
+  },
+  junctionBendR: function(c) {
+    return ICON_PATHS.bendRight(c) + "<rect x=\"43\" y=\"52\" width=\"10\" height=\"28\" fill=\""+c+"\" opacity=\"0.85\"/>";
+  },
+  narrowsBoth: function(c) {
+    return "<g stroke=\""+c+"\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M42 80 L42 62 L52 46 L52 34\"/><path d=\"M78 80 L78 62 L68 46 L68 34\"/></g>";
+  },
+  narrowsRight: function(c) {
+    return "<g stroke=\""+c+"\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"><line x1=\"44\" y1=\"80\" x2=\"44\" y2=\"34\"/><path d=\"M78 80 L78 62 L64 46 L64 34\"/></g>";
+  },
+  narrowsLeft: function(c) {
+    return "<g transform=\"translate(120,0) scale(-1,1)\">" + ICON_PATHS.narrowsRight(c) + "</g>";
+  },
+  twoWay: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"44\" y=\"48\" width=\"8\" height=\"30\"/><polygon points=\"48,34 38,50 58,50\"/><rect x=\"68\" y=\"38\" width=\"8\" height=\"30\"/><polygon points=\"72,82 62,66 82,66\"/></g>";
+  },
+  dualEnds: function(c) {
+    return ICON_PATHS.twoWay(c) + "<path d=\"M56 34 Q60 50 60 58 Q60 50 64 34 Z\" fill=\""+c+"\"/>";
+  },
+  trafficLights: function() {
+    return "<g><rect x=\"47\" y=\"28\" width=\"26\" height=\"52\" rx=\"5\" fill=\"#111\"/><circle cx=\"60\" cy=\"41\" r=\"6.5\" fill=\"#C8102E\"/><circle cx=\"60\" cy=\"54\" r=\"6.5\" fill=\"#FFD200\"/><circle cx=\"60\" cy=\"67\" r=\"6.5\" fill=\"#00A859\"/></g>";
+  },
+  snowflake: function(c) {
+    return "<g stroke=\""+c+"\" stroke-width=\"4\" stroke-linecap=\"round\">" +
+      "<line x1=\"60\" y1=\"34\" x2=\"60\" y2=\"78\"/><line x1=\"41\" y1=\"45\" x2=\"79\" y2=\"67\"/><line x1=\"79\" y1=\"45\" x2=\"41\" y2=\"67\"/>" +
+      "<circle cx=\"60\" cy=\"56\" r=\"5\" fill=\""+c+"\"/></g>";
+  },
+  fallingRocks: function(c) {
+    return "<g fill=\""+c+"\"><polygon points=\"32,80 62,36 62,80\"/><circle cx=\"70\" cy=\"52\" r=\"4\"/><circle cx=\"76\" cy=\"64\" r=\"5\"/><circle cx=\"69\" cy=\"72\" r=\"3.5\"/><circle cx=\"83\" cy=\"75\" r=\"4.5\"/></g>";
+  },
+  exclamation: function(c) {
+    return "<g fill=\""+c+"\"><polygon points=\"54,32 66,32 64,62 56,62\"/><circle cx=\"60\" cy=\"73\" r=\"6\"/></g>";
+  },
+  hump: function(c) {
+    return "<path d=\"M28 74 L42 74 Q60 50 78 74 L92 74 Z\" fill=\""+c+"\"/>";
+  },
+  doubleHump: function(c) {
+    return "<path d=\"M26 74 L34 74 Q46 54 58 74 L62 74 Q74 54 86 74 L94 74 Z\" fill=\""+c+"\"/>";
+  },
+  dip: function(c) {
+    return "<path d=\"M26 60 L40 60 Q60 80 80 60 L94 60 L94 76 L26 76 Z\" fill=\""+c+"\"/>";
+  },
+  humpBridge: function(c) {
+    return "<path d=\"M28 72 L42 72 Q60 44 78 72 L92 72 L92 80 L28 80 Z\" fill=\""+c+"\"/>";
+  },
+  openingBridge: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"28\" y=\"68\" width=\"24\" height=\"6\"/><rect x=\"68\" y=\"68\" width=\"24\" height=\"6\"/><polygon points=\"46,68 70,46 74,50 50,72\"/></g>";
+  },
+  crosswind: function(c) {
+    return "<g><line x1=\"40\" y1=\"34\" x2=\"40\" y2=\"82\" stroke=\""+c+"\" stroke-width=\"4\"/><polygon points=\"42,38 82,44 82,53 42,57\" fill=\""+c+"\"/><polygon points=\"52,39.5 60,41 60,55 52,56\" fill=\"#fff\"/><polygon points=\"68,42 75,43 75,53.5 68,54.5\" fill=\"#fff\"/></g>";
+  },
+  tunnel: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M30 78 L30 48 L90 48 L90 78 L72 78 L72 64 A12 12 0 0 0 48 64 L48 78 Z\"/></g>";
+  },
+  quayside: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"28\" y=\"66\" width=\"36\" height=\"12\"/><path d=\"M64 78 Q72 72 80 78 Q88 72 94 78\" stroke=\""+c+"\" stroke-width=\"3\" fill=\"none\"/>" +
+      "<g transform=\"translate(56,52) rotate(22) scale(0.45)\"><rect x=\"-30\" y=\"-16\" width=\"60\" height=\"24\" rx=\"4\" fill=\""+c+"\"/></g></g>";
+  },
+  overheadCable: function(c) {
+    return "<polygon points=\"64,30 46,60 58,60 52,82 74,52 61,52\" fill=\""+c+"\"/>";
+  },
+  levelCrossBarrier: function(c) {
+    return "<g stroke=\""+c+"\" stroke-width=\"4\" fill=\"none\"><rect x=\"32\" y=\"52\" width=\"56\" height=\"18\"/><line x1=\"42\" y1=\"52\" x2=\"42\" y2=\"70\"/><line x1=\"54\" y1=\"52\" x2=\"54\" y2=\"70\"/><line x1=\"66\" y1=\"52\" x2=\"66\" y2=\"70\"/><line x1=\"78\" y1=\"52\" x2=\"78\" y2=\"70\"/></g>";
+  },
+  hillSlope: function(c, pct) {
+    return "<g fill=\""+c+"\"><polygon points=\"28,78 90,78 90,48\"/><text x=\"58\" y=\"73\" fill=\"#fff\" font-size=\"13\" font-weight=\"900\" text-anchor=\"middle\">" + esc(pct || "10%") + "</text></g>";
+  },
+  hillDownSlope: function(c, pct) {
+    return "<g fill=\""+c+"\"><polygon points=\"28,48 28,78 90,78\"/><text x=\"58\" y=\"73\" fill=\"#fff\" font-size=\"13\" font-weight=\"900\" text-anchor=\"middle\">" + esc(pct || "10%") + "</text></g>";
+  },
+  heightArrows: function(c, txt) {
+    return "<g fill=\""+c+"\"><polygon points=\"60,18 49,30 71,30\"/><polygon points=\"60,102 49,90 71,90\"/><text x=\"60\" y=\"68\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"900\">" + esc(txt) + "</text></g>";
+  },
+  widthArrows: function(c, txt) {
+    return "<g fill=\""+c+"\"><polygon points=\"18,60 30,49 30,71\"/><polygon points=\"102,60 90,49 90,71\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\">" + esc(txt) + "</text></g>";
+  },
+  busCycleLane: function(c) {
+    return "<g fill=\""+c+"\"><g transform=\"translate(18,-14) scale(0.7)\">" + ICON_PATHS.bus(c) + "</g><g transform=\"translate(18,22) scale(0.7)\">" + ICON_PATHS.cycle(c) + "</g></g>";
+  },
+  pedCycle: function(c) {
+    return "<g fill=\""+c+"\"><g transform=\"translate(-12,-14) scale(0.75)\">" + ICON_PATHS.pedestrian(c) + "</g><g transform=\"translate(22,22) scale(0.68)\">" + ICON_PATHS.cycle(c) + "</g></g>";
+  },
+  disabled: function(c) {
+    return "<g fill=\""+c+"\" stroke=\""+c+"\" stroke-width=\"4\" stroke-linecap=\"round\"><circle cx=\"56\" cy=\"32\" r=\"6\" stroke=\"none\"/><path d=\"M56 42 L56 64 L74 64 L80 80\" fill=\"none\"/><path d=\"M50 56 A15 15 0 1 0 68 78\" fill=\"none\"/></g>";
+  },
+  camera: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"34\" y=\"40\" width=\"42\" height=\"26\" rx=\"4\"/><circle cx=\"50\" cy=\"53\" r=\"8\" fill=\"#fff\"/><circle cx=\"50\" cy=\"53\" r=\"5\" fill=\""+c+"\"/><rect x=\"76\" y=\"46\" width=\"10\" height=\"14\"/><rect x=\"50\" y=\"66\" width=\"10\" height=\"20\"/></g>";
+  },
+  fuel: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"38\" y=\"34\" width=\"30\" height=\"52\" rx=\"4\"/><rect x=\"44\" y=\"40\" width=\"18\" height=\"14\" fill=\"#fff\"/><path d=\"M68 48 L78 56 L78 76 Q78 82 72 82\" stroke=\""+c+"\" stroke-width=\"4\" fill=\"none\"/></g>";
+  },
+  deadEnd: function(c) {
+    return "<g><rect x=\"51\" y=\"44\" width=\"18\" height=\"56\" fill=\""+c+"\"/><rect x=\"28\" y=\"26\" width=\"64\" height=\"20\" rx=\"2\" fill=\"#C8102E\"/></g>";
+  },
+  motorwayChopstick: function(c) {
+    return "<g fill=\""+c+"\"><polygon points=\"24,96 42,26 52,26 42,96\"/><polygon points=\"96,96 78,26 68,26 78,96\"/><rect x=\"18\" y=\"52\" width=\"84\" height=\"10\"/></g>";
+  },
+  castle: function(c) {
+    return "<g fill=\""+c+"\"><rect x=\"30\" y=\"52\" width=\"60\" height=\"34\"/><rect x=\"30\" y=\"42\" width=\"12\" height=\"12\"/><rect x=\"54\" y=\"42\" width=\"12\" height=\"12\"/><rect x=\"78\" y=\"42\" width=\"12\" height=\"12\"/><rect x=\"52\" y=\"66\" width=\"16\" height=\"20\" rx=\"8\" fill=\"#7a4b2a\"/></g>";
+  },
+  phone: function(c) {
+    return "<path d=\"M38 34 L50 34 L54 48 L46 54 Q52 68 66 74 L72 66 L86 70 L86 82 Q86 88 78 88 Q32 82 32 42 Q32 34 38 34 Z\" fill=\""+c+"\"/>";
+  },
+  chevronRight: function(c) {
+    return "<g><polygon points=\"20,24 44,24 66,60 44,96 20,96 42,60\" fill=\""+c+"\"/><polygon points=\"58,24 82,24 104,60 82,96 58,96 80,60\" fill=\""+c+"\"/></g>";
+  },
+  horn: function(c) {
+    return "<g fill=\""+c+"\"><path d=\"M30 58 L54 50 L74 36 L74 78 L54 64 L30 62 Z\"/><path d=\"M80 46 Q88 57 80 68\" stroke=\""+c+"\" stroke-width=\"4\" fill=\"none\"/></g>";
+  }
+};
+
+/* 4. OFFICIAL UK TSRGD / DfT SIGN RENDERER */
+function renderSignSVG(s) {
+  var custom = customSignImgs && customSignImgs[s.id];
+  if (custom) {
+    return "<img src=\"" + esc(custom) + "\" alt=\"" + esc(s.en) + "\" onerror=\"this.style.display='none';this.nextElementSibling.style.display='block';\" /><span style=\"display:none;width:100%;height:100%;\">" + buildVectorSVG(s) + "</span>";
+  }
+  return buildVectorSVG(s);
+}
+
+function buildVectorSVG(s) {
+  var UK_RED = "#C8102E";
+  var UK_BLUE = "#005EB8";
+  var UK_MW = "#0070B8";
+  var UK_GREEN = "#006847";
+  var UK_YELLOW = "#FFD200";
+  var BLACK = "#111111";
+
+  var plateText = s.plate || "";
+  var plateLines = plateText ? plateText.split("|") : [];
+  var isTallPlate = (s.shape === "fireBox");
+  var vbH = isTallPlate ? 174 : (plateLines.length ? 156 : 120);
+
+  var plateSVG = "";
+  if (isTallPlate) {
+    plateSVG = "<rect x=\"14\" y=\"100\" width=\"92\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"4\"/>" +
+      "<text x=\"60\" y=\"114\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"900\" fill=\"#111\">FIRE STATION</text>" +
+      "<rect x=\"24\" y=\"119\" width=\"72\" height=\"24\" rx=\"3\" fill=\"#111\"/>" +
+      "<circle cx=\"38\" cy=\"131\" r=\"6\" fill=\""+UK_RED+"\"/><circle cx=\"60\" cy=\"131\" r=\"6\" fill=\""+UK_YELLOW+"\"/><circle cx=\"82\" cy=\"131\" r=\"6\" fill=\""+UK_RED+"\"/>" +
+      "<text x=\"60\" y=\"156\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"900\" fill=\"#111\">STOP when</text>" +
+      "<text x=\"60\" y=\"164\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#111\">lights show</text>";
+  } else if (plateLines.length === 1) {
+    plateSVG = "<rect x=\"10\" y=\"110\" width=\"100\" height=\"32\" rx=\"7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"4\"/>" +
+      "<text x=\"60\" y=\"131\" text-anchor=\"middle\" font-size=\"" + (plateLines[0].length > 14 ? "10.5" : "12.5") + "\" font-weight=\"900\" fill=\"#111\">" + esc(plateLines[0]) + "</text>";
+  } else if (plateLines.length >= 2) {
+    plateSVG = "<rect x=\"8\" y=\"108\" width=\"104\" height=\"42\" rx=\"7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"4\"/>" +
+      "<text x=\"60\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#111\">" + esc(plateLines[0]) + "</text>" +
+      "<text x=\"60\" y=\"141\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"900\" fill=\"#111\">" + esc(plateLines[1]) + "</text>";
+  }
+
+  var iconFn = ICON_PATHS[s.icon];
+  var body = "";
+
+  if (s.shape === "stop") {
+    body = "<polygon points=\"36,8 84,8 112,36 112,84 84,112 36,112 8,84 8,36\" fill=\""+UK_RED+"\" stroke=\"#fff\" stroke-width=\"5\"/>" +
+      "<text x=\"60\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"900\" font-size=\"28\">STOP</text>";
+  } else if (s.shape === "giveway") {
+    body = "<polygon points=\"60,108 10,16 110,16\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"11\" stroke-linejoin=\"round\"/>" +
+      "<text x=\"60\" y=\"48\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"900\" font-size=\"16\">GIVE</text>" +
+      "<text x=\"60\" y=\"67\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"900\" font-size=\"16\">WAY</text>";
+  } else if (s.shape === "invTriEmpty") {
+    body = "<polygon points=\"60,102 14,14 106,14\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"10\" stroke-linejoin=\"round\"/>";
+  } else if (s.shape === "noentry") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"52\" fill=\""+UK_RED+"\"/><rect x=\"18\" y=\"49\" width=\"84\" height=\"22\" rx=\"3\" fill=\"#fff\"/>";
+  } else if (s.shape === "nsl") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"51\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"4\"/><line x1=\"22\" y1=\"98\" x2=\"98\" y2=\"22\" stroke=\"#111\" stroke-width=\"22\"/>";
+  } else if (s.shape === "nowait") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\""+UK_BLUE+"\" stroke=\""+UK_RED+"\" stroke-width=\"12\"/><line x1=\"26\" y1=\"26\" x2=\"94\" y2=\"94\" stroke=\""+UK_RED+"\" stroke-width=\"10\"/>";
+  } else if (s.shape === "nostop") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\""+UK_BLUE+"\" stroke=\""+UK_RED+"\" stroke-width=\"12\"/><line x1=\"26\" y1=\"26\" x2=\"94\" y2=\"94\" stroke=\""+UK_RED+"\" stroke-width=\"10\"/><line x1=\"94\" y1=\"26\" x2=\"26\" y2=\"94\" stroke=\""+UK_RED+"\" stroke-width=\"10\"/>";
+  } else if (s.shape === "speed") {
+    var txt = esc(s.txt || "");
+    var fs = txt.length > 4 ? 24 : txt.length > 2 ? 32 : 44;
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"12\"/>" +
+      (txt ? "<text x=\"60\" y=\"" + (60 + fs * 0.34) + "\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"900\" font-size=\"" + fs + "\">" + txt + "</text>" : "");
+  } else if (s.shape === "endSpeed") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"10\"/>" +
+      "<text x=\"60\" y=\"73\" text-anchor=\"middle\" fill=\"#64748b\" font-weight=\"900\" font-size=\"38\">" + esc(s.txt || "") + "</text>" +
+      "<line x1=\"26\" y1=\"94\" x2=\"94\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"9\"/>";
+  } else if (s.shape === "prohibitNoSlash") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"12\"/>" +
+      (iconFn ? iconFn(BLACK) : ICON_PATHS.exclamation(BLACK));
+  } else if (s.shape === "prohibitSlashL") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"12\"/>" +
+      (iconFn ? iconFn(BLACK) : "") +
+      "<line x1=\"26\" y1=\"26\" x2=\"94\" y2=\"94\" stroke=\""+UK_RED+"\" stroke-width=\"10\" stroke-linecap=\"round\"/>";
+  } else if (s.shape === "prohibitSlashR") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"48\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"12\"/>" +
+      (iconFn ? iconFn(BLACK) : "") +
+      "<line x1=\"26\" y1=\"94\" x2=\"94\" y2=\"26\" stroke=\""+UK_RED+"\" stroke-width=\"10\" stroke-linecap=\"round\"/>";
+  } else if (s.shape === "mandatory") {
+    body = "<circle cx=\"60\" cy=\"60\" r=\"52\" fill=\""+UK_BLUE+"\"/>" +
+      (iconFn ? iconFn("#fff") : "<text x=\"60\" y=\"73\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"900\" font-size=\"36\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "warn" || s.shape === "fireBox") {
+    var ty = isTallPlate ? -4 : 0;
+    body = "<g transform=\"translate(0,"+ty+")\"><polygon points=\"60,12 10,100 110,100\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"10\" stroke-linejoin=\"round\"/>" +
+      (iconFn ? iconFn(BLACK, s.txt) : ICON_PATHS.exclamation(BLACK)) + "</g>";
+  } else if (s.shape === "schoolLights") {
+    body = "<rect x=\"42\" y=\"12\" width=\"36\" height=\"96\" rx=\"18\" fill=\"#111\"/><circle cx=\"60\" cy=\"32\" r=\"10\" fill=\""+UK_YELLOW+"\"/><circle cx=\"60\" cy=\"88\" r=\"10\" fill=\""+UK_YELLOW+"\"/>";
+  } else if (s.shape === "animalDisease") {
+    body = "<rect x=\"6\" y=\"16\" width=\"108\" height=\"88\" rx=\"8\" fill=\""+UK_RED+"\" stroke=\"#fff\" stroke-width=\"3\"/>" +
+      "<text x=\"60\" y=\"38\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"10.5\" font-weight=\"900\">ANIMAL DISEASE</text>" +
+      "<text x=\"60\" y=\"54\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\" font-weight=\"900\">RABIES</text>" +
+      "<text x=\"60\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9.5\" font-weight=\"800\">INFECTED AREA</text>" +
+      "<text x=\"60\" y=\"88\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"10\" font-weight=\"900\">AHEAD</text>";
+  } else if (s.shape === "infoB") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\""+UK_BLUE+"\" stroke=\"#fff\" stroke-width=\"3\"/>" +
+      (iconFn ? iconFn("#fff") : "<text x=\"60\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"900\" font-size=\"" + (String(s.txt||"").length>4?22:42) + "\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "infoMW") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\""+UK_MW+"\" stroke=\"#fff\" stroke-width=\"3\"/>" +
+      (iconFn ? iconFn("#fff") : "<text x=\"60\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"900\" font-size=\"" + (String(s.txt||"").length>4?24:36) + "\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "infoG") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\""+UK_GREEN+"\" stroke=\"#fff\" stroke-width=\"3\"/>" +
+      (iconFn ? iconFn("#fff") : "<text x=\"60\" y=\"69\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"900\" font-size=\"" + (String(s.txt||"").length>4?22:34) + "\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "infoY") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\""+UK_YELLOW+"\" stroke=\"#111\" stroke-width=\"4\"/>" +
+      (iconFn ? iconFn("#111") : "<text x=\"60\" y=\"68\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"900\" font-size=\"" + (String(s.txt||"").length>4?20:32) + "\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "infoW") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"4\"/>" +
+      (iconFn ? iconFn("#111") : "<text x=\"60\" y=\"68\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"900\" font-size=\"" + (String(s.txt||"").length>5?18:28) + "\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "tourist") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\"#7a4b2a\" stroke=\"#fff\" stroke-width=\"3\"/>" +
+      (iconFn ? iconFn("#fff") : "<text x=\"60\" y=\"68\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"900\" font-size=\"28\">" + esc(s.txt || "") + "</text>");
+  } else if (s.shape === "redX") {
+    body = "<rect x=\"8\" y=\"14\" width=\"104\" height=\"92\" rx=\"10\" fill=\"#111827\" stroke=\"#374151\" stroke-width=\"4\"/>" +
+      (s.txt === "X" ? "<line x1=\"32\" y1=\"34\" x2=\"88\" y2=\"86\" stroke=\"#ef4444\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"34\" x2=\"32\" y2=\"86\" stroke=\"#ef4444\" stroke-width=\"14\" stroke-linecap=\"round\"/>"
+       : "<text x=\"60\" y=\"72\" text-anchor=\"middle\" fill=\"#FFD200\" font-weight=\"900\" font-size=\"38\">" + esc(s.txt || "50") + "</text>");
+  } else {
+    body = "<polygon points=\"60,12 10,100 110,100\" fill=\"#fff\" stroke=\""+UK_RED+"\" stroke-width=\"10\"/>" + ICON_PATHS.exclamation(BLACK);
+  }
+
+  return "<svg viewBox=\"0 0 120 " + vbH + "\" width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">" + body + plateSVG + "</svg>";
+}
+
+/* 5. SIGNS_DATA — 200 AUTHENTIC UK HIGHWAY CODE ROAD SIGNS */
+// Format: [cat, shape, icon, txt, plate, en, ar, descAr]
+var SIGNS_RAW = [
+  // REGULATORY (42)
+  ["R","stop","","STOP","","STOP","قف تماماً","توقف كلياً عند الخط حتى لو كان الطريق خالياً."],
+  ["R","giveway","","GIVE WAY","","Give Way","أعطِ الأفضلية","خفف السرعة وأعطِ الأولوية للطريق الرئيسي."],
+  ["R","noentry","","","","No Entry","ممنوع الدخول","يُمنع دخول المركبات في هذا الاتجاه."],
+  ["R","prohibitNoSlash","motorVehicles","","","No Motor Vehicles","ممنوع المركبات الآلية","ممنوع السيارات والدراجات النارية (بدون خط مائل)."],
+  ["R","prohibitNoSlash","carsOvertake","","","No Overtaking","ممنوع التجاوز","يُمنع تجاوز المركبات في هذا الجزء (سيارة حمراء وسوداء)."],
+  ["R","speed","","20","","20 mph Limit","السرعة القصوى 20 mph","مناطق سكنية أو قرب المدارس."],
+  ["R","speed","","30","","30 mph Limit","السرعة القصوى 30 mph","الحد القياسي داخل المدن المضاءة."],
+  ["R","speed","","40","","40 mph Limit","السرعة القصوى 40 mph","الحد الأقصى 40 ميلاً/ساعة."],
+  ["R","speed","","50","","50 mph Limit","السرعة القصوى 50 mph","الحد الأقصى 50 ميلاً/ساعة."],
+  ["R","speed","","60","","60 mph Limit","السرعة القصوى 60 mph","الحد الأقصى 60 ميلاً/ساعة."],
+  ["R","speed","","70","","70 mph Limit","السرعة القصوى 70 mph","الحد الأقصى 70 ميلاً/ساعة."],
+  ["R","nsl","","","","National Speed Limit","السرعة الوطنية المسموحة","60 مفرد و70 مزدوج وسريع للسيارات."],
+  ["R","prohibitSlashR","rightTurnArrow","","","No Right Turn","ممنوع الانعطاف يميناً","سهم أسود متجه لليمين مع خط أحمر مائل."],
+  ["R","prohibitSlashL","leftTurnArrow","","","No Left Turn","ممنوع الانعطاف يساراً","سهم أسود متجه لليسار مع خط أحمر مائل."],
+  ["R","prohibitSlashL","uTurnArrow","","","No U-Turns","ممنوع الدوران للخلف","سهم التفاف أسود مع خط أحمر مائل."],
+  ["R","nowait","","","","No Waiting","ممنوع الانتظار","ممنوع انتظار السيارة في أوقات التقييد."],
+  ["R","nostop","","","","No Stopping (Clearway)","ممنوع التوقف نهائياً","واصل السير ولا تتوقف إلا للطوارئ."],
+  ["R","prohibitNoSlash","bus","","","No Buses","ممنوع الحافلات","رسم حافلة سوداء داخل دائرة حمراء (بدون خط مائل)."],
+  ["R","prohibitNoSlash","cycle","","","No Cycling","ممنوع الدراجات الهوائية","رسم دراجة هوائية سوداء داخل دائرة حمراء."],
+  ["R","prohibitNoSlash","pedestrian","","","No Pedestrians","ممنوع المشاة","رسم شخص يمشي داخل دائرة حمراء (Diagram 625.1)."],
+  ["R","prohibitNoSlash","horseCart","","","No Horse-Drawn Vehicles","ممنوع عربات الخيول","رسم حصان وعربة سوداء داخل دائرة حمراء."],
+  ["R","prohibitNoSlash","lorry","","","No Goods Vehicles","ممنوع الشاحنات","رسم شاحنة سوداء داخل دائرة حمراء."],
+  ["R","prohibitNoSlash","carSide","","","No Cars","ممنوع السيارات","يُمنع دخول السيارات الخاصة."],
+  ["R","prohibitNoSlash","motorbike","","","No Motorcycles","ممنوع الدراجات النارية","غير مسموح بالدراجات النارية هنا."],
+  ["R","prohibitNoSlash","tractor","","","No Tractors","ممنوع الجرارات الزراعية","غير مسموح للآليات الزراعية."],
+  ["R","prohibitNoSlash","caravan","","","No Towed Caravans","ممنوع سحب الكرفانات","غير مسموح بالمقطورات السياحية."],
+  ["R","prohibitNoSlash","carExplosive","","","No Explosives","ممنوع المواد المتفجرة","للسلامة العامة."],
+  ["R","prohibitNoSlash","horn","","","No Horns","ممنوع استخدام البوق","إلا لتجنب خطر وشيك."],
+  ["R","prohibitNoSlash","heightArrows","4.4m","","Height Limit 4.4m","أقصى ارتفاع 4.4 متر","تحقق من ارتفاع مركبتك قبل الجسر."],
+  ["R","prohibitNoSlash","widthArrows","2.0m","","Width Limit 2.0m","أقصى عرض 2.0 متر","انتبه لضيق المسار."],
+  ["R","speed","","7.5t","","Weight Limit 7.5t","أقصى وزن 7.5 طن","ممنوع شاحنات فوق 7.5 طن."],
+  ["R","speed","","18t","","Weight Limit 18t","أقصى وزن 18 طن","تحقق من الوزن الإجمالي."],
+  ["R","speed","","3t","","Weight Limit 3t","أقصى وزن 3 طن","جسر بقدرة تحمل محدودة."],
+  ["R","speed","","10m","","Length Limit 10m","أقصى طول 10 متر","تأكد من طول المركبة."],
+  ["R","speed","","","","No Vehicles","ممنوع جميع المركبات","دائرة بيضاء بإطار أحمر فارغة تماماً."],
+  ["R","endSpeed","","20","","End of 20 Zone","نهاية منطقة 20 mph","عد إلى الحد العام للطريق."],
+  ["R","speed","","5","","5 mph Limit","السرعة القصوى 5 mph","سرعة منخفضة جداً للمواقف."],
+  ["R","speed","","10","","10 mph Limit","السرعة القصوى 10 mph","خفف السرعة إلى 10 mph."],
+  ["R","speed","","15","","15 mph Limit","السرعة القصوى 15 mph","التزم بحد 15 mph."],
+  ["R","nostop","","","","Red Route Clearway","مسار أحمر ممنوع التوقف","تُفرض غرامة فورية بالكاميرا."],
+  ["R","prohibitNoSlash","heightArrows","3.8m","","Height Limit 3.8m","أقصى ارتفاع 3.8 متر","جسر منخفض الارتفاع."],
+  ["R","infoW","","NO LOAD","","No Loading","ممنوع التحميل والتنزيل","راجع أوقات التقييد على اللوحة."],
+  // MANDATORY (30)
+  ["M","mandatory","aheadArrow","","","Ahead Only","اتجه للأمام فقط","واصل السير للأمام دون انعطاف."],
+  ["M","mandatory","turnLeftMandatory","","","Turn Left Ahead","انعطف يساراً أماماً","إجباري الانعطاف يساراً."],
+  ["M","mandatory","turnRightMandatory","","","Turn Right Ahead","انعطف يميناً أماماً","إجباري الانعطاف يميناً."],
+  ["M","mandatory","turnLeftMandatory","","","Turn Left","انعطف يساراً إلزامي","لا تتجه للأمام أو اليمين."],
+  ["M","mandatory","turnRightMandatory","","","Turn Right","انعطف يميناً إلزامي","لا تتجه للأمام أو اليسار."],
+  ["M","mandatory","keepLeftArrow","","","Keep Left","الزم اليسار","مرّ يسار الجزيرة أو العائق."],
+  ["M","mandatory","keepRightArrow","","","Keep Right","الزم اليمين","مرّ يمين الجزيرة أو العائق."],
+  ["M","mandatory","passEitherSide","","","Pass Either Side","المرور من أي جانب","اختر المسار الأكثر أماناً."],
+  ["M","mandatory","miniRoundabout","","","Mini-Roundabout","دوار صغير إلزامي","الأولوية للقادمين من اليمين."],
+  ["M","mandatory","","30","","Minimum Speed 30","السرعة الدنيا 30 mph","لا تبطئ دون 30 إذا كان آمناً."],
+  ["M","mandatory","","20","","Minimum Speed 20","السرعة الدنيا 20 mph","حافظ على تدفق السير."],
+  ["M","mandatory","","40","","Minimum Speed 40","السرعة الدنيا 40 mph","حافظ على وتيرة السير."],
+  ["M","mandatory","","50","","Minimum Speed 50","السرعة الدنيا 50 mph","للطرق السريعة والأنفاق."],
+  ["M","endSpeed","","30","","End of Min Speed","نهاية السرعة الدنيا","اضبط سرعتك حسب الطريق."],
+  ["M","mandatory","cycle","","","Cycles Only","مسار للدراجات فقط","ممنوع دخول السيارات."],
+  ["M","mandatory","pedCycle","","","Shared Ped & Cycle","مسار مشترك مشاة ودراجات","احترم مساحة الطرفين."],
+  ["M","mandatory","bus","","","Buses Only","للحافلات فقط","ممنوع دخول السيارات العادية."],
+  ["M","mandatory","busCycleLane","","","Buses & Cycles Only","للحافلات والدراجات فقط","تجنب الدخول بسيارة عادية."],
+  ["M","mandatory","pedestrian","","","Pedestrians Only","للمشاة فقط","ممنوع دخول المركبات."],
+  ["M","mandatory","tram","","","Trams Only","للترام فقط","ابتعد عن سكة الترام."],
+  ["M","mandatory","horseRider","","","Bridleway / Horses","مسار للخيول والفرسان","خفف السرعة قربهم."],
+  ["M","mandatory","aheadOrLeft","","","Ahead or Left","للأمام أو اليسار فقط","لا تنعطف يميناً."],
+  ["M","mandatory","aheadOrRight","","","Ahead or Right","للأمام أو اليمين فقط","لا تنعطف يساراً."],
+  ["M","infoB","aheadArrow","","","One-Way Traffic","شارع باتجاه واحد","ممنوع السير عكس الاتجاه."],
+  ["M","infoB","bus","","","With-Flow Bus Lane","مسار حافلات باتجاه السير","راجع أوقات التشغيل."],
+  ["M","infoB","doubleBus","","","Contra-Flow Bus Lane","مسار حافلات عكسي","انتبه للحافلات القادمة مقابلاً."],
+  ["M","infoB","twoWay","","","Priority Over Oncoming","الأولوية لك بالممر الضيق","لديك الأفضلية."],
+  ["M","mandatory","snowflake","","","Snow Chains Required","سلاسل الثلج إلزامية","لا تتابع بدون سلاسل."],
+  ["M","mandatory","doubleBus","","","High Occupancy Bus","حافلات الركاب فقط","تجنب الدخول."],
+  ["M","endSpeed","","BIKE","","End of Cycle Route","نهاية مسار الدراجات","راقب اندماج الدراجين."],
+  // WARNING (58) — ALL DfT PDF SIGNS INCLUDED!
+  ["W","invTriEmpty","","","STOP|100 yds","STOP 100 yds Ahead","قف على بعد 100 ياردة","استعد للتوقف الكامل."],
+  ["W","invTriEmpty","","","GIVE WAY|50 yds","GIVE WAY 50 yds Ahead","أعطِ الأفضلية بعد 50 ياردة","خفف السرعة تدريجياً."],
+  ["W","warn","trafficLights","","","Traffic Signals Ahead","إشارات ضوئية أمامك","استعد للتوقف عند الأحمر."],
+  ["W","warn","trafficLights","","Part time|signals","Part-Time Signals","إشارات تعمل بأوقات محددة","انتبه لحالة الإشارة."],
+  ["W","warn","crossroads","","","Crossroads","تقاطع رباعي أمامك","خفف السرعة وراقب الجانبين."],
+  ["W","warn","tJunction","","","T-Junction","تقاطع حرف T","استعد لإعطاء الأولوية."],
+  ["W","warn","sideRoadR","","","Side Road Right","طريق فرعي يميناً","راقب الخارجين من اليمين."],
+  ["W","warn","sideRoadL","","","Side Road Left","طريق فرعي يساراً","راقب الخارجين من اليسار."],
+  ["W","warn","staggeredR","","","Staggered Junction","تقاطع متدرج","طريقان فرعيان غير متوازيين."],
+  ["W","warn","mergeLeft","","","Traffic Merges Left","اندماج من اليسار","اضبط سرعتك لدمج سلس."],
+  ["W","warn","mergeRight","","","Traffic Merges Right","اندماج من اليمين","افسح المجال للدمج."],
+  ["W","warn","roundaboutTri","","","Roundabout Ahead","دوار أمامك","أعطِ الأفضلية لليمين."],
+  ["W","warn","bendRight","","","Bend to Right","منعطف حاد لليمين","خفف السرعة قبل المنعطف."],
+  ["W","warn","bendLeft","","","Bend to Left","منعطف حاد لليسار","خفف السرعة قبل المنعطف."],
+  ["W","warn","doubleBendL","","","Double Bend (Left)","منعطف مزدوج يبدأ يساراً","لا تتجاوز وخفف السرعة."],
+  ["W","warn","doubleBendR","","","Double Bend (Right)","منعطف مزدوج يبدأ يميناً","لا تتجاوز وخفف السرعة."],
+  ["W","warn","junctionBendR","","","Junction on a Bend","تقاطع على منعطف","كن مستعداً للفرملة."],
+  ["W","warn","bendRight","","Adverse|camber","Adverse Camber","ميلان عكسي للطريق","خفف السرعة في المنعطف."],
+  ["W","warn","plane","","","Low-Flying Aircraft","طائرات منخفضة","لا تفزع من الضوضاء المفاجئة."],
+  ["W","warn","plane","","Gliders","Gliders Likely","طائرات شراعية محتملة","راقب السماء دون تشتيت."],
+  ["W","warn","helicopter","","","Low-Flying Helicopters","مروحيات منخفضة","قد يظهر ضوضاء مفاجئة."],
+  ["W","warn","fallingRocks","","","Falling Rocks","تساقط صخور","راقب سطح الطريق أمامك."],
+  ["W","warn","carQueue","","Queues|likely","Queues Likely Ahead","ازدحام محتمل أمامك","استعد للتوقف."],
+  ["W","warn","tank","","","Military Vehicles","مركبات عسكرية بطيئة","تحلَّ بالصبر واترك مسافة."],
+  ["W","warn","lorryHill","","Slow lorries|for 2 miles","Slow Lorries","شاحنات بطيئة على المرتفع","لا تتجاوز بمكان غير آمن."],
+  ["W","warn","snowflake","","Ice","Risk of Ice","خطر جليد وصقيع","تضاعف مسافة التوقف ×10."],
+  ["W","fireBox","exclamation","","","Fire Station Signals","إشارة محطة إطفاء","توقف فوراً عند وميض الأحمر."],
+  ["W","warn","exclamation","","Hidden dip","Hidden Dip","منخفض مخفي","قد تختفي سيارة داخله."],
+  ["W","warn","zebraWalk","","","Zebra Crossing Ahead","معبر زيبرا أمامك","استعد للتوقف للمشاة."],
+  ["W","warn","schoolChildren","","No footway|for 400 yds","Pedestrians in Road","مشاة في الطريق","لا يوجد رصيف، قد ببطء."],
+  ["W","warn","frailPeople","","","Frail Pedestrians","مشاة كبار السن","تحلَّ بالصبر وأعطهم الوقت."],
+  ["W","warn","frailPeople","","Disabled|people","Disabled People Crossing","معبر ذوي الإعاقة","أعطِ الأولوية الكاملة."],
+  ["W","warn","schoolChildren","","School","School Ahead","أطفال / مدرسة أمامك","اخفض سرعتك كثيراً."],
+  ["W","warn","schoolChildren","","Patrol","School Patrol Ahead","مراقب عبور مدارس","توقف عند إشارته."],
+  ["W","warn","schoolChildren","","Playground","Playground Ahead","ملعب أطفال","انتبه لركض الأطفال."],
+  ["W","schoolLights","","","","School Warning Lights","أضواء تحذير المدارس","وميض أصفر يعني عبور أطفال."],
+  ["W","warn","exclamation","","Pedestrians crossing|200 yards","Pedestrians Crossing","مشاة يعبرون طريقاً سريعاً","خفف السرعة وكن مستعداً."],
+  ["W","warn","horseCart","","","Horse-Drawn Vehicles","عربات خيول بالطريق","تجاوز ببطء وهدوء."],
+  ["W","warn","horseRider","","","Accompanied Horses","خيول وفرسان","تجاوز بسرعة 10 mph ومسافة 2م."],
+  ["W","warn","wildHorse","","","Wild Horses / Ponies","خيول برية / مهر","لا تستخدم البوق."],
+  ["W","warn","deer","","","Wild Animals (Deer)","حيوانات برية (غزلان)","خفف السرعة خاصة ليلاً."],
+  ["W","warn","hedgehog","","","Small Wild Animals","حيوانات برية صغيرة","راقب الطريق ليلاً."],
+  ["W","warn","duck","","","Wild Fowl / Ducks","طيور / بط يعبر","تباطأ لحمايتها."],
+  ["W","warn","toad","","","Migratory Toads","عبور الضفادع","خفف السرعة ليلاً بالمطر."],
+  ["W","warn","sheep","","","Sheep Ahead","أغنام على الطريق","توقف بهدوء حتى تعبر."],
+  ["W","warn","cattle","","","Cattle Ahead","ماشية / أبقار","لا تضغط البوق."],
+  ["W","warn","tractor","","Farm traffic","Farm Traffic / Tractor","آليات زراعية بطيئة","انتبه لخروج الجرارات."],
+  ["W","animalDisease","","","","Animal Disease Infected Area","منطقة مرض حيوانات","تنبيه رسمي بمنطقة محظورة."],
+  ["W","warn","hillSlope","10%","","Steep Hill Upwards 10%","مرتفع شديد 10%","استخدم غياراً منخفضاً."],
+  ["W","warn","hillDownSlope","14%","","Steep Hill Downwards 14%","منحدر شديد 14%","استخدم فرملة المحرك."],
+  ["W","warn","narrowsBoth","","","Road Narrows Both Sides","الطريق يضيق من الجانبين","خفف السرعة وكن حذراً."],
+  ["W","warn","narrowsRight","","","Road Narrows Right","يضيق من اليمين","راقب المرآة اليسرى."],
+  ["W","warn","narrowsLeft","","","Road Narrows Left","يضيق من اليسار","راقب المرآة اليمنى."],
+  ["W","warn","twoWay","","","Two-Way Traffic","طريق ذو اتجاهين","الزم اليسار."],
+  ["W","warn","dualEnds","","","Dual Carriageway Ends","نهاية الطريق المزدوج","يتحول لطريق مفرد."],
+  ["W","warn","humpBridge","","","Hump Bridge","جسر محدّب","لا تتجاوز أمامه."],
+  ["W","warn","doubleHump","","","Uneven Road / Humps","مطبات / طريق غير مستوٍ","خفف السرعة للسيطرة."],
+  ["W","warn","carSkid","","","Slippery Road","طريق زلق","زد مسافة الأمان."],
+  ["W","warn","quayside","","","Quayside / River Bank","رصيف ميناء أو نهر","انتبه ليلاً وبالضباب."],
+  ["W","warn","tunnel","","","Tunnel Ahead","نفق أمامك","أشعل المصابيح."],
+  ["W","warn","levelCrossBarrier","","","Level Crossing (Barrier)","سكة حديد بحاجز","توقف عند وميض الأحمر."],
+  ["W","warn","train","","","Level Crossing (Open)","سكة حديد بدون حاجز","انظر جيداً قبل العبور."],
+  ["W","warn","tram","","","Tramway Ahead","تقاطع مع الترام","راقب قدوم الترام."],
+  ["W","warn","overheadCable","","","Overhead Electric Cable","كابلات كهرباء علوية","انتبه لارتفاع المركبة."],
+  ["W","warn","crosswind","","","Crosswinds","رياح جانبية قوية","امسك المقود بكلتا يديك."],
+  // INFORMATION (42)
+  ["I","infoB","","P","","Parking (P)","موقف سيارات","مكان مخصص للوقوف."],
+  ["I","infoB","","P+R","","Park & Ride","اركن واركب","متصل بحافلات المدينة."],
+  ["I","infoB","","H","","Hospital (H)","مستشفى","أفسح المجال للإسعاف."],
+  ["I","infoG","","+","","First Aid","إسعافات أولية","مركز إسعافات قريب."],
+  ["I","infoB","deadEnd","","","No Through Road","طريق غير نافذ","مسدود من نهايته للمركبات."],
+  ["I","infoB","disabled","","","Disabled Parking","موقف ذوي الاحتياجات","لحاملي الشارة الزرقاء."],
+  ["I","infoW","camera","","","Speed Camera Zone","منطقة كاميرا سرعة","التزم بالحد الأقصى."],
+  ["I","infoY","camera","","","Average Speed Camera","كاميرا متوسط السرعة","تقيس سرعتك بين نقطتين."],
+  ["I","infoB","fuel","","","Fuel Station","محطة وقود","استخدم إشارة الخروج مبكراً."],
+  ["I","infoG","","EV","","EV Charging Point","شحن سيارات كهربائية","نقطة شحن متاحة."],
+  ["I","tourist","castle","","","Historic Castle","قلعة تاريخية","معلم سياحي (لوحة بنية)."],
+  ["I","tourist","","i","","Tourist Info (i)","معلومات سياحية","مركز استعلامات الزوار."],
+  ["I","infoB","phone","","","Public Telephone","هاتف عام","متوفر للطوارئ."],
+  ["I","infoB","","WC","","Public Toilets","دورات مياه عامة","استراحة مسافرين."],
+  ["I","infoB","","CAFE","","Cafe / Refreshments","مقهى / استراحة","خدمات طعام قريبة."],
+  ["I","infoB","","HTL","","Hotel / Stay","فندق / إقامة","أماكن مبيت قريبة."],
+  ["I","infoW","","PASS","","Passing Place","مكان تجاوز جانبي","لتبادل المرور بطريق ضيق."],
+  ["I","infoW","bus","","","Bus Stop","موقف حافلات","لا تقف داخل الموقف."],
+  ["I","infoW","pedestrian","","","Pedestrian Zone","منطقة مشاة","ممنوع دخول السيارات بأوقاتها."],
+  ["I","infoW","","C","","Congestion Charge","رسوم الازدحام","وسط لندن."],
+  ["I","infoG","","ULEZ","","ULEZ Zone","الانبعاثات المنخفضة","معايير بيئية للمركبات."],
+  ["I","infoB","","HOME","","Home Zone","منطقة سكنية آمنة","الأولوية للمشاة والأطفال."],
+  ["I","infoB","","PAY","","Pay & Display","الدفع والعرض","ادفع واعرض التذكرة."],
+  ["I","infoW","","PRMT","","Residents Permit","تصريح السكان","ممنوع الوقوف بدون تصريح."],
+  ["I","infoW","","LOAD","","Loading Bay","منطقة تحميل وتنزيل","مخصصة للتحميل فقط."],
+  ["I","infoB","motorbike","","","Motorcycle Parking","موقف دراجات نارية","اركن بأمان دون إعاقة."],
+  ["I","infoB","cycle","","","Cycle Parking","موقف دراجات هوائية","استخدم قفلاً قوياً."],
+  ["I","tourist","","MUS","","Museum","متحف","معلم ثقافي."],
+  ["I","tourist","","PIC","","Picnic Area","منطقة نزهة","موقف مع استراحة."],
+  ["I","tourist","","CMP","","Camping Site","موقع تخييم","انتبه للمشاة والأطفال."],
+  ["I","tourist","","CRV","","Caravan Site","موقع كرفانات","خفف السرعة قرب المدخل."],
+  ["I","infoW","plane","","","Airport","مطار","اتبع إشارات الصالات."],
+  ["I","infoG","train","","","Railway Station","محطة قطار","انتبه لعبور الركاب."],
+  ["I","infoB","","TUBE","","Underground / Tube","مترو الأنفاق","منطقة مشاة نشطة."],
+  ["I","infoW","","FRY","","Ferry Port","ميناء عبارات","اتبع مسار الانتظار."],
+  ["I","infoB","","TAXI","","Taxi Rank","موقف سيارات أجرة","لا تقف بسيارتك."],
+  ["I","infoW","","POL","","Police Enforcement","مراقبة شرطة","التزم التام بالقانون."],
+  ["I","infoG","","TOWN","","Town Centre","وسط المدينة","استعد للازدحام."],
+  ["I","infoG","","CAZ","","Clean Air Zone","منطقة الهواء النظيف","تحقق من رسوم مركبتك."],
+  ["I","infoW","","IND","","Industrial Estate","منطقة صناعية","انتبه لحركة الشاحنات."],
+  ["I","infoB","","P-M","","Multi-Storey Parking","موقف متعدد الطوابق","انتبه لحد الارتفاع."],
+  ["I","tourist","","VIEW","","Viewpoint","مطل بانورامي","توقف للمشاهدة بأمان."],
+  // MOTORWAY & ROADWORKS (28)
+  ["X","infoMW","motorwayChopstick","","","Start of Motorway","بداية طريق سريع","70 mph للسيارات."],
+  ["X","infoMW","","END","","End of Motorway","نهاية الطريق السريع","راجع الحد الجديد."],
+  ["X","infoMW","phone","","","Emergency Phone (SOS)","هاتف طوارئ","متصل بغرفة التحكم."],
+  ["X","infoMW","","SVC","","Motorway Services","استراحة طريق سريع","استرح كل ساعتين."],
+  ["X","infoMW","","///","","Countdown 300 yds","300 ياردة للمخرج","استعد للانتقال لليسار."],
+  ["X","infoMW","","//","","Countdown 200 yds","200 ياردة للمخرج","شغّل إشارة الخروج."],
+  ["X","infoMW","","/","","Countdown 100 yds","100 ياردة للمخرج","ادخل مسار الخروج."],
+  ["X","redX","","X","","Smart Red X Closed","المسار مغلق (X حمراء)","انتقل لمسار مفتوح فوراً."],
+  ["X","redX","","50","","Variable Speed 50","سرعة متغيرة 50 mph","التزم بالحد الرقمي."],
+  ["X","redX","","40","","Variable Speed 40","سرعة متغيرة 40 mph","ازدحام أو خطر أمامك."],
+  ["X","infoMW","","M1","","Motorway M1","الطريق السريع M1","تابع لوحات وجهتك."],
+  ["X","infoMW","","M25","","Motorway M25","الطريق الدائري M25","انتبه للمخارج المتكررة."],
+  ["X","infoMW","","HARD","","Hard Shoulder","كتف الطريق للطوارئ","للأعطال فقط."],
+  ["X","infoY","","ERA","","Emergency Refuge","ملجأ طوارئ ERA","استخدم SOS قبل العودة."],
+  ["X","warn","roadworksMan","","","Road Works Ahead","أعمال طريق أمامك","خفف السرعة والتزم بالتحويلة."],
+  ["X","infoY","","DIV→","","Diversion Arrow","سهم تحويلة مؤقتة","اتبع الرمز الأصفر."],
+  ["X","infoY","","←DIV","","Diversion Left","تحويلة إلى اليسار","اتبع السهم الأصفر."],
+  ["X","infoY","","CLSD","","Lane Closed Ahead","إغلاق مسار أمامك","غيّر المسار مبكراً."],
+  ["X","infoY","","CNTR","","Contraflow Ahead","تحويلة عكسية","الزم مسارك."],
+  ["X","infoY","","SLOW","","Slow Traffic Works","حركة بطيئة بالأشغال","اترك مسافة أمان أكبر."],
+  ["X","infoW","chevronRight","","","Sharp Bend Chevron","علامة منعطف حاد","توضح اتجاه المنعطف ليلاً."],
+  ["X","warn","trafficLights","","","Temp Traffic Lights","إشارات مرور مؤقتة","توقف عند الأحمر."],
+  ["X","warn","carSkid","","Loose","Loose Chippings","حصى متطاير","ابتعد عن السيارة أمامك."],
+  ["X","infoW","","ENDW","","End of Road Works","نهاية أعمال الطريق","عد للسرعة العادية."],
+  ["X","infoMW","","JCT","","Junction Ahead","تقاطع سريع أمامك","اقرأ اللوحات مبكراً."],
+  ["X","infoMW","","DRP-L","","Lane Drop Left","انتهاء المسار الأيسر","اندمج نحو اليمين."],
+  ["X","infoMW","","GN-R","","Lane Gain Right","مسار إضافي يميناً","حافظ على انضباط مسارك."],
+  ["X","infoW","","R-CL","","Road Closed","الطريق مغلق","اتبع التحويلة."]
+];
+
+var SIGNS_DATA = SIGNS_RAW.map(function(t, i) {
+  var s = { id: "s" + (i + 1), cat: t[0], shape: t[1], icon: t[2], txt: t[3], plate: t[4], en: t[5], ar: t[6], descAr: t[7] };
+  s.svg = renderSignSVG(s);
+  return s;
+});
+
+function refreshSignSvg(id) {
+  for (var i = 0; i < SIGNS_DATA.length; i++) {
+    if (SIGNS_DATA[i].id === id) {
+      SIGNS_DATA[i].svg = renderSignSVG(SIGNS_DATA[i]);
+      return SIGNS_DATA[i];
+    }
+  }
+  return null;
+}
+
+/* 6. GLOSSARY_DATA — EXACTLY 200 UNIQUE UK TERMS */
+var GLOSSARY_RAW = [
+  ["Box Junction","تقاطع المربع الأصفر","junctions","ممنوع التوقف داخله إلا عند الانعطاف يميناً."],
+  ["Carriageway","نهر الطريق","markings","الجزء المخصص لحركة المركبات."],
+  ["Cat's Eyes","عواكس الطريق الأرضية","markings","عواكس مضيئة لتحديد المسارات ليلاً."],
+  ["Central Reservation","الجزيرة الوسطى","markings","الفاصل بين اتجاهي السير بالطريق المزدوج."],
+  ["Clearway","طريق ممنوع التوقف","law","يُمنع التوقف نهائياً على المسار الرئيسي."],
+  ["Cul-de-sac","طريق مسدود النهاية","junctions","شارع سكني يغلق في نهايته بدائرة التفاف."],
+  ["Double White Lines","الخطوط البيضاء المزدوجة","markings","تمنع التجاوز إذا كان الخط الأقرب لك متصلاً."],
+  ["Dual Carriageway","طريق مزدوج","motorway","مساران أو أكثر مفصولان بجزيرة وسطى (70 mph)."],
+  ["Give Way","أعطِ الأفضلية","junctions","التنازل عن الأولوية للمركبات على الطريق الرئيسي."],
+  ["Ghost Island","جزيرة مرسومة","markings","منطقة مظللة بخطوط تفصل الاتجاهات."],
+  ["Hatched Markings","خطوط التظليل المائلة","markings","تفصل المسارات ويجب تجنب دخولها."],
+  ["Highway Code","قانون المرور البريطاني","law","الدليل الرسمي لقواعد وإشارات القيادة."],
+  ["Keep-Clear Markings","علامات اترك المساحة خالية","markings","ممنوع الوقوف فوقها لتسهيل التقاطعات."],
+  ["Kerb","حافة الرصيف","markings","الحد الفاصل بين الطريق وممر المشاة."],
+  ["Level Crossing","معبر سكة حديد","junctions","تقاطع الطريق مع خط القطار."],
+  ["Mini-Roundabout","دوار صغير","junctions","دائرة بيضاء والأولوية فيها لليمين."],
+  ["One-Way Street","شارع باتجاه واحد","law","تسير جميع المركبات باتجاه واحد فقط."],
+  ["Passing Place","مكان تجاوز جانبي","manoeuvres","فسحة في الطرق الضيقة لتبادل المرور."],
+  ["Pelican Crossing","معبر بيليكان","markings","معبر مشاة يعرض ضوءاً أصفر وامضاً."],
+  ["Pegasus Crossing","معبر بيغاسوس","markings","معبر مخصص لركاب الخيول والمشاة."],
+  ["Puffin Crossing","معبر بافين","markings","معبر ذكي بحساسات بدون ضوء أصفر وامض."],
+  ["Roundabout","الدوار","junctions","السير مع عقارب الساعة والأولوية لليمين."],
+  ["Rumble Strips","الخطوط المهتزة","markings","شرائط بارزة تنبه السائق لتخفيف السرعة."],
+  ["Single Carriageway","طريق مفرد","markings","طريق بدون جزيرة وسطى (60 mph للسيارات)."],
+  ["Zebra Crossing","معبر زيبرا المخطط","markings","خطوط بيضاء وسوداء ومنارات صفراء."],
+  ["Accelerator","دواسة الوقود","controls","التحكم بسرعة السيارة وتزويد المحرك بالوقود."],
+  ["Alternator","الدينامو","controls","يشحن البطارية أثناء دوران المحرك."],
+  ["Antifreeze","مانع التجمد","weather","يمنع تجمد سائل التبريد في الشتاء."],
+  ["Battery","البطارية","controls","تمد السيارة بالكهرباء لتشغيل المحرك."],
+  ["Clutch","القابض (الدبرياج)","controls","يفصل ويوصل حركة المحرك بناقل الحركة."],
+  ["Coolant","سائل التبريد","controls","يحافظ على حرارة المحرك الآمنة."],
+  ["Cruise Control","مثبت السرعة","controls","يحافظ على سرعة ثابتة بالطرق السريعة."],
+  ["Cylinder","الأسطوانة","controls","حجرة احتراق الوقود داخل المحرك."],
+  ["Dashboard","لوحة العدادات","controls","تعرض السرعة والوقود ومؤشرات التحذير."],
+  ["Defroster","مزيل الصقيع","weather","يذيب الجليد عن الزجاج."],
+  ["Demister","مزيل الضباب الداخلي","weather","يجفف بخار الماء عن الزجاج."],
+  ["Differential","الترس التفاضلي","controls","يسمح للعجلات بالدوران بسرعات مختلفة."],
+  ["Dipstick","مقياس الزيت","controls","عصا معدنية لفحص مستوى زيت المحرك."],
+  ["Engine Oil","زيت المحرك","controls","يُقلل الاحتكاك ويفحص والمحرك بارد."],
+  ["Fuse","المنصهر الكهربائي","controls","يحمي الدوائر الكهربائية من التلف."],
+  ["Gear Lever","عصا ناقل الحركة","controls","لاختيار الغيار المناسب للسرعة."],
+  ["Ignition","مفتاح التشغيل","controls","يشغل المحرك والأنظمة الكهربائية."],
+  ["Immobiliser","مانع التشغيل","safety","يمنع التشغيل بدون المفتاح المشفر."],
+  ["Jack","الرافعة (العفريتة)","controls","تُستخدم لرفع السيارة لتغيير الإطار."],
+  ["Oil Filter","فلتر الزيت","controls","ينقي زيت المحرك من الشوائب."],
+  ["Power Steering","التوجيه المعزز","controls","يسهل تدوير المقود."],
+  ["Radiator","المبرد (الرادياتير)","controls","يبرد سائل تبريد المحرك."],
+  ["Spark Plug","شمعة الاحتراق","controls","تشعل خليط الوقود والهواء."],
+  ["Speedometer","عداد السرعة","controls","يعرض السرعة بالميل/ساعة (mph)."],
+  ["Suspension","نظام التعليق","controls","يمتص صدمات الطريق ويثبت العجلات."],
+  ["ABS","نظام منع انغلاق المكابح","safety","يمنع قفل العجلات أثناء الفرملة القوية."],
+  ["Airbags","الوسائد الهوائية","safety","تنتفخ عند الاصطدام لحماية الركاب."],
+  ["Blind Spot","النقطة العمياء","safety","منطقة لا تظهر في المرايا وتستلزم الالتفات."],
+  ["Brake Fluid","زيت الفرامل","safety","السائل الناقل لقوة الضغط للفرامل."],
+  ["Brake Pads","تيل / فحمات الفرامل","safety","تحتك بالقرص لإبطاء السيارة."],
+  ["Braking Distance","مسافة الكبح","safety","المسافة من ضغط الفرامل حتى التوقف."],
+  ["Braking Gently","الفرملة التدريجية","safety","تخفيف السرعة بسلاسة لتجنب الانزلاق."],
+  ["Defensive Driving","القيادة الدفاعية","safety","توقع أخطاء الآخرين وتفادي المخاطر."],
+  ["Dipped Headlights","الضوء المنخفض","weather","المصابيح القياسية ليلاً لمنع الإبهار."],
+  ["ESC","برنامج الثبات الإلكتروني","safety","يمنع انزلاق السيارة بالمنعطفات."],
+  ["Emergency Stop","التوقف الطارئ","safety","إيقاف المركبة بأسرع وأأمن شكل."],
+  ["Engine Braking","فرملة المحرك","safety","استخدام غيار أقل في المنحدرات."],
+  ["Fog Lights","مصابيح الضباب","weather","تُستخدم عند رؤية أقل من 100 متر."],
+  ["Full Beam","الضوء العالي","weather","للطرق المظلمة الخالية فقط."],
+  ["Handbrake","فرامل اليد","controls","تثبيت السيارة أثناء التوقف."],
+  ["Hazard Lights","أضواء التحذير الرباعي","safety","تُنبه الآخرين عند التعطل أو الخطر."],
+  ["Head Restraint","مسند الرأس","safety","يحمي الرقبة عند الاصطدام الخلفي."],
+  ["Horn","بوق السيارة","safety","للتنبيه من خطر وشيك فقط."],
+  ["Puncture","ثقب الإطار","safety","تسرب الهواء المؤثر على التوجيه."],
+  ["Reaction Time","زمن رد الفعل","safety","الوقت بين رؤية الخطر وضغط الفرامل."],
+  ["Safe Distance","المسافة الآمنة","safety","فراغ يتيح لك التوقف دون اصطدام."],
+  ["Spare Wheel","الإطار الاحتياطي","safety","إطار طوارئ (بعضها بحد 50 mph)."],
+  ["Stopping Distance","مسافة التوقف الكلية","safety","مجموع التفكير والكبح."],
+  ["Thinking Distance","مسافة التفكير","safety","المسافة المقطوعة خلال رد الفعل."],
+  ["Tread Depth","عمق نقشة الإطار","safety","الحد القانوني الأدنى 1.6 ملم."],
+  ["Anticipation","الاستباق والتوقع","manoeuvres","قراءة الطريق مبكراً لتوقع الأخطاء."],
+  ["Bay Parking","الركن داخل الموقف","manoeuvres","إدخال السيارة في مساحة محددة."],
+  ["Coasting","السير دون تعشيق","manoeuvres","فصل الدبرياج مما يقلل السيطرة."],
+  ["Dooring","الفتح المفاجئ للباب","safety","فتح الباب دون مراقبة الدراجين."],
+  ["Eye Contact","التواصل البصري","manoeuvres","التأكد من رؤية المشاة والسائقين لك."],
+  ["Hill Start","الانطلاق على مرتفع","manoeuvres","منع رجوع السيارة للخلف عند البدء."],
+  ["Indicator","مؤشر الانعطاف","controls","تنبيه الآخرين قبل الانعطاف."],
+  ["Lane Changing","تغيير المسار","manoeuvres","يتطلب المرايا والإشارة والنقطة العمياء."],
+  ["Lane Discipline","الالتزام بالمسار","manoeuvres","البقاء بالمسار الصحيح."],
+  ["Mirror Check","فحص المرايا","manoeuvres","مراقبة الحركة خلفك باستمرار."],
+  ["MSM Routine","مرايا - إشارة - مناورة","manoeuvres","التسلسل الذهبي قبل أي مناورة."],
+  ["MSPSL","مرايا-إشارة-تموضع-سرعة-نظرة","manoeuvres","نظام متقدم للتقاطعات."],
+  ["Overtaking","التجاوز","manoeuvres","تخطي مركبة أبطأ من جهة اليمين."],
+  ["Parallel Parking","الركن الموازي","manoeuvres","الصف بمحاذاة الرصيف بين سيارتين."],
+  ["Priority","الأولوية","junctions","الحق القانوني بالمرور أولاً."],
+  ["Pulling Up Left","التوقف على اليسار","manoeuvres","الركن بجانب الرصيف الأيسر."],
+  ["Reverse Parking","الركن بالرجوع","manoeuvres","إدخال السيارة للخلف لخروج أسهل."],
+  ["Right of Way","حق المرور","law","أحقية التقدم وفق القواعد."],
+  ["Scanning","المسح البصري","manoeuvres","تحريك النظر بين القريب والبعيد."],
+  ["Shoulder Check","الالتفات بالكتف","manoeuvres","فحص النقطة العمياء مباشرة."],
+  ["Two-Second Rule","قاعدة الثانيتين","safety","أقل مسافة زمنية بالجو الجاف."],
+  ["Filter Lane","مسار الانعطاف الفرعي","junctions","للانتظار قبل الانعطاف."],
+  ["Junction","تقاطع طرق","junctions","مكان التقاء طريقين أو أكثر."],
+  ["T-Junction","تقاطع حرف T","junctions","التقاء عمودي بطريق رئيسي."],
+  ["Staggered Junction","تقاطع متدرج","junctions","طريقان فرعيان غير متوازيين."],
+  ["Acceleration Lane","مسار التسارع","motorway","للدخول السلس للطريق السريع."],
+  ["Average Speed Cam","كاميرا متوسط السرعة","motorway","تحسب سرعتك بين نقطتين."],
+  ["Contraflow","تحويلة عكسية مؤقتة","motorway","عند أعمال الطرق."],
+  ["Crawler Lane","مسار المركبات البطيئة","motorway","إضافي صاعد للشاحنات."],
+  ["Deceleration Lane","مسار التباطؤ","motorway","لخفض السرعة عند الخروج."],
+  ["Diversion","تحويلة مرورية","motorway","مسار بديل مؤقت."],
+  ["ERA Refuge","منطقة لجوء الطوارئ","motorway","مكان آمن بالطرق السريعة الذكية."],
+  ["Gantry","جسر الإشارات العلوي","motorway","يحمل الإشارات الرقمية فوق المسارات."],
+  ["Hard Shoulder","كتف الطريق","motorway","للطوارئ والأعطال فقط."],
+  ["Lane Closure","إغلاق المسار","motorway","بسبب حادث أو صيانة."],
+  ["Live Lane","مسار حي نشط","motorway","كتف طريق يفتح وقت الزحام."],
+  ["Matrix Sign","اللوحة الإلكترونية","motorway","تحذيرات فورية وسرعات مؤقتة."],
+  ["Merge in Turn","الاندماج بالتناوب","manoeuvres","سيارة من كل مسار عند الزحام."],
+  ["Motorway","الطريق السريع","motorway","متعدد المسارات (70 mph للسيارات)."],
+  ["National Speed","السرعة الوطنية","law","60 مفرد / 70 مزدوج وسريع."],
+  ["Overhead Sign","لافتة علوية","motorway","مثبتة فوق المسارات."],
+  ["Red X Sign","إشارة X الحمراء","motorway","المسار مغلق قانونياً."],
+  ["Slip Road","مسار الدخول أو الخروج","motorway","يربط الطريق الرئيسي بالسريع."],
+  ["Smart Motorway","الطريق السريع الذكي","motorway","تنظيم إلكتروني بالكاميرات."],
+  ["Tailgating","الملاصقة الخطرة","safety","الاقتراب الشديد خلف سيارة أخرى."],
+  ["Tidal Flow","التدفق المتغير","motorway","تغيير اتجاه المسارات حسب الذروة."],
+  ["Traffic Officer","مسؤول مرور السريع","motorway","ينظم الحوادث ويعيد فتح الطرق."],
+  ["Undertake","التجاوز من اليسار","motorway","خطر وممنوع عادةً ببريطانيا."],
+  ["Variable Speed","السرعة المتغيرة","motorway","حد سرعة إلكتروني مؤقت."],
+  ["Verge","حافة الطريق الترابية","markings","المساحة خارج الإسفلت."],
+  ["Aquaplaning","الانزلاق المائي","weather","فقدان تماس الإطارات بسبب الماء."],
+  ["Black Ice","الجليد الأسود","weather","طبقة جليد شفافة وخطرة جداً."],
+  ["Crosswind","الرياح الجانبية","weather","قد تدفع المركبة عن مسارها."],
+  ["Cyclist","الدراج","safety","اترك له 1.5 م عند التجاوز."],
+  ["Dazzle","الإبهار الضوئي","weather","ضعف الرؤية بسبب أضواء قوية."],
+  ["Dusk","الغسق (الغروب)","weather","وقت تشغيل المصابيح."],
+  ["Fatigue","الإرهاق والنعاس","safety","يبطئ رد الفعل بشدة."],
+  ["Fog","الضباب","weather","استخدم الضوء المنخفض وزد المسافة."],
+  ["Glare","الوهج الشمسي","weather","انعكاس الشمس المنخفضة."],
+  ["Gravel","الحصى","weather","سطح غير ثابت يسبب الانزلاق."],
+  ["Horse Rider","راكب الخيل","safety","تجاوزه بسرعة 10 mph ومسافة 2 م."],
+  ["Icy Surface","سطح جليدي","weather","يضاعف مسافة التوقف ×10."],
+  ["Mobility Scooter","سكوتر ذوي الإعاقة","safety","مركبة بطيئة تتطلب صبراً."],
+  ["Motorcycle","الدراجة النارية","safety","افحص النقطة العمياء دائماً."],
+  ["Pedestrian","المشاة","safety","الأكثر عرضة للخطر وأولوية بالمعابر."],
+  ["Puddle","بركة ماء","weather","قد تخفي حفر الطريق."],
+  ["Rain","المطر","weather","يضاعف مسافة الكبح."],
+  ["School Patrol","مراقب عبور المدارس","law","توقف فوراً عند إشارته."],
+  ["Skidding","الانزلاق","weather","فقدان الإطارات تماسكها."],
+  ["Snow Chains","سلاسل الثلج","weather","لتحسين التماسك بالثلوج."],
+  ["Spray","رذاذ الماء","weather","يحجب الرؤية خلف الشاحنات."],
+  ["Standing Water","مياه راكدة","weather","قد توقف المحرك."],
+  ["Visibility","مدى الرؤية","weather","المسافة التي ترى فيها بوضوح."],
+  ["Wet Road","طريق مبلل","weather","استخدم قاعدة 4 ثوانٍ."],
+  ["Hazard","خطر مروري","safety","أي شيء يغير سرعتك أو اتجاهك."],
+  ["Breathalyser","جهاز فحص الكحول","law","تقيس به الشرطة الكحول في النفس."],
+  ["Congestion Charge","رسوم الازدحام","law","دخول وسط لندن."],
+  ["Disqualification","سحب الرخصة","law","منع قانوني من القيادة."],
+  ["Driving Licence","رخصة القيادة","law","وثيقة القيادة الرسمية."],
+  ["Duty of Care","واجب العناية","law","مسؤوليتك القانونية عن السلامة."],
+  ["Fixed Penalty","مخالفة مالية ثابتة","law","غرامة فورية مع أو بدون نقاط."],
+  ["Insurance","التأمين","law","إلزامي قانونياً لتغطية الأضرار."],
+  ["L-Plate","لوحة المتعلم الحمراء","law","تُعرض أثناء التدريب."],
+  ["Learner Driver","سائق متدرب","law","يحتاج مشرفاً مؤهلاً."],
+  ["MOT Certificate","شهادة الفحص الفني","law","إلزامية سنوياً بعد 3 سنوات."],
+  ["P-Plate","لوحة السائق الجديد","law","خضراء اختيارية بعد النجاح."],
+  ["Parking Permit","تصريح وقوف","law","إذن خاص بمناطق السكان."],
+  ["Penalty Points","نقاط المخالفات","law","12 نقطة قد تسحب الرخصة."],
+  ["Provisional Licence","رخصة مؤقتة","law","تسمح بالتدريب فقط."],
+  ["Red Route","المسار الأحمر","law","ممنوع التوقف نهائياً."],
+  ["Road Tax (VED)","ضريبة الطريق","law","رسوم سنوية قانونية."],
+  ["SORN","إعلان عدم الاستخدام","law","إيقاف السيارة خارج الطريق العام."],
+  ["Speed Camera","كاميرا السرعة","law","تراقب الالتزام بالسرعة."],
+  ["Third-Party","تأمين ضد الغير","law","الحد الأدنى القانوني للتأمين."],
+  ["Theory Test","الاختبار النظري","law","50 سؤالاً والنجاح 43/50."],
+  ["Hazard Test","اختبار إدراك المخاطر","law","مقاطع فيديو بنظام 5 إلى 1."],
+  ["DVSA","هيئة السائقين والمركبات","law","الجهة المنظمة للاختبار ببريطانيا."],
+  ["V5C Logbook","دفتر ملكية المركبة","law","يثبت اسم المالك المسجل."],
+  ["Eye Test","فحص النظر","law","قراءة لوحة على بعد 20 متراً."],
+  ["Zero Tolerance","عدم التسامح المطلق","law","تشدد ضد المخالفات الخطرة."],
+  ["Eco-Driving","القيادة الاقتصادية","manoeuvres","توفير الوقود والانبعاثات."],
+  ["Catalytic Converter","المحوّل الحفّاز","controls","يقلل غازات العادم الضارة."],
+  ["Clean Air Zone","منطقة الهواء النظيف","law","رسوم على المركبات الملوثة."],
+  ["ULEZ","الانبعاثات فائقة الانخفاض","law","معايير بيئية صارمة بلندن."],
+  ["LEZ","منطقة الانبعاثات المنخفضة","law","تفرض رسوماً بيئية."],
+  ["EV Charging","شحن السيارات الكهربائية","controls","نقطة تزود بالكهرباء."],
+  ["Regenerative Braking","الكبح المتجدد","controls","يشحن البطارية أثناء التباطؤ."],
+  ["Stop-Start System","نظام الإيقاف والتشغيل","controls","يطفئ المحرك عند التوقف."],
+  ["Tyre Pressure","ضغط الإطارات","safety","ضغط سليم يقلل استهلاك الوقود."],
+  ["Roof Rack","حامل الأمتعة العلوي","controls","يزيد مقاومة الهواء واستهلاك الوقود."],
+  ["Hybrid Vehicle","مركبة هجينة","controls","تجمع بين المحرك الكهربائي والوقود."],
+  ["Exhaust System","نظام العادم","controls","يصرف الغازات ويقلل الضوضاء."],
+  ["Carbon Emissions","انبعاثات الكربون","weather","غازات ضارة بالبيئة."],
+  ["Fuel Economy","اقتصاد الوقود","manoeuvres","تقليل الاستهلاك بالقيادة السلسة."],
+  ["Early Upshift","النقل المبكر لغيار أعلى","manoeuvres","يوفر الوقود ويخفض صوت المحرك."],
+  ["Idling","تشغيل المحرك أثناء التوقف","manoeuvres","أطفئ المحرك عند الانتظار الطويل."],
+  ["Aero Drag","مقاومة الهواء","motorway","تزداد بالسرعات العالية."],
+  ["Park & Ride","اركن واركب","law","موقف متصل بحافلات لتقليل الزحام."],
+  ["Car Sharing","مشاركة السيارة","law","يقلل عدد السيارات والتلوث."],
+  ["Low Rolling Res","إطارات منخفضة الاحتكاك","controls","تقلل استهلاك الوقود."],
+  ["Smooth Acceleration","التسارع السلس","manoeuvres","تجنب الضغط المفاجئ على الوقود."],
+  ["Air Conditioning","التكييف","controls","استخدامه المستمر يزيد الاستهلاك."],
+  ["Weight Reduction","تقليل الوزن","controls","أخرج الأمتعة غير الضرورية."],
+  ["Regular Servicing","الصيانة الدورية","safety","تحافظ على كفاءة المحرك."],
+  ["Green Badge","الشارة البيئية","law","للسيارات عديمة الانبعاثات."]
+];
+var GLOSSARY_DATA = GLOSSARY_RAW.map(function(g, i) {
+  return { id: "g" + (i + 1), en: g[0], ar: g[1], cat: g[2], defAr: g[3] };
+});
+
+/* 7. QUESTION BANK COMPILER (530+ UNIQUE Qs) */
+function buildQuestionBank() {
+  var raw = [];
+  function pushQ(topic, qEn, qAr, optsEn, optsAr, correctIdx, expAr, tipAr, signId) {
+    raw.push({ topic: topic, qEn: qEn, qAr: qAr, optsEn: optsEn, optsAr: optsAr, correctIndex: correctIdx, expAr: expAr, tipAr: tipAr, signId: signId || null });
+  }
+
+  var CORE = [
+    ["alertness","What does the term blind spot mean for a driver?","ماذا يعني مصطلح النقطة العمياء للسائق؟",["An area not visible in the mirrors","A junction with poor lighting","A driver with poor eyesight","The area behind the bumper"],["منطقة لا تظهر عبر المرايا","تقاطع مظلم","ضعف البصر","خلف الصدام مباشرة"],0,"النقطة العمياء منطقة حول السيارة لا تغطيها المرايا ويجب الالتفات بالرأس لفحصها.","افحص النقطة العمياء قبل تغيير المسار."],
+    ["alertness","When may you use your horn in a built-up area?","متى يُسمح باستخدام بوق السيارة في منطقة سكنية؟",["To alert others when there is danger","To greet a friend","When annoyed by traffic","Between 11.30 pm and 7.00 am"],["لتنبيه الآخرين عند وجود خطر","لتحية صديق","عند الغضب من الزحام","بين 11:30 ليلاً و7 صباحاً"],0,"البوق للتحذير من الخطر فقط ويُمنع استخدامه ليلاً في المناطق السكنية.","البوق = تحذير فقط."],
+    ["alertness","What should you do if you feel tired on a motorway?","ماذا تفعل إذا شعرت بالنعاس على الطريق السريع؟",["Leave at the next exit and rest","Open a window and speed up","Turn the radio up loud","Sleep on the hard shoulder"],["غادر عند المخرج التالي واسترح","افتح النافذة وزد السرعة","ارفع صوت الراديو","نم على كتف الطريق"],0,"غادر عند أقرب استراحة أو مخرج للراحة. النوم على كتف الطريق خطر وممنوع.","خذ استراحة كل ساعتين."],
+    ["attitude","Another driver flashes their headlights at you. What does this mean?","أومض سائق آخر بمصابيحه نحوك. ماذا يعني ذلك؟",["They are warning you of their presence","They give you definite priority","It is always safe to go","Their lights are broken"],["يحذرك من وجوده فقط","يعطيك الأولوية حتماً","الخروج آمن دائماً","مصابيحه معطلة"],0,"وميض المصابيح يعني أنا هنا فقط ولا يُعدّ إذناً مضموناً بالخروج.","لا تعتمد على الوميض وحده."],
+    ["attitude","If a driver behind is tailgating you, what should you do?","إذا كان سائق خلفك يلاصق سيارتك، ماذا تفعل؟",["Increase the gap in front gradually","Brake sharply to warn them","Speed up to escape","Use rear fog lights"],["زد المسافة أمامك تدريجياً","اضغط الفرامل بقوة","زد سرعتك للهروب","شغل ضوء الضباب الخلفي"],0,"زيادة المسافة أمامك تسمح بالفرملة التدريجية وتمنع الاصطدام الخلفي.","لا تفرمل فجأة."],
+    ["safety_vehicle","What is the legal minimum tyre tread depth for cars in the UK?","ما الحد الأدنى القانوني لعمق نقشة إطارات السيارات؟",["1.6 mm","1.0 mm","2.5 mm","3.0 mm"],["1.6 ملم","1.0 ملم","2.5 ملم","3.0 ملم"],0,"الحد الأدنى القانوني هو 1.6 ملم حول محيط الإطار.","رقم ثابت: 1.6 mm."],
+    ["safety_margins","What is the minimum time gap on a dry road?","ما أقل مسافة زمنية آمنة على طريق جاف؟",["At least two seconds","Half a second","Ten seconds","Five metres fixed"],["ثانيتان على الأقل","نصف ثانية","عشر ثوانٍ","خمسة أمتار ثابتة"],0,"قاعدة الثانيتين بالجو الجاف وتضاعف إلى 4 ثوانٍ عند المطر.","جاف=2ث | مبلل=4ث."],
+    ["hazard_awareness","A ball rolls into the road ahead. What should you do?","تدحرجت كرة إلى الطريق أمامك. ماذا تفعل؟",["Slow down and expect a child","Sound horn and speed up","Swerve onto pavement","Flash headlights"],["خفف السرعة واستعد لخروج طفل","اضغط البوق وزد السرعة","انحرف فوق الرصيف","أومض بالمصابيح"],0,"غالباً ما يتبع الكرة طفل يركض دون انتباه.","كرة = طفل قريب."],
+    ["vulnerable_users","When overtaking a cyclist below 30 mph, leave at least:","عند تجاوز دراج بسرعة أقل من 30 mph، اترك مسافة لا تقل عن:",["1.5 metres","0.5 metres","0.8 metres","4.0 metres"],["1.5 متر","0.5 متر","0.8 متر","4.0 أمتار"],0,"ينص القانون على ترك 1.5 متر على الأقل لتجاوز الدراج بأمان.","1.5م للدراج | 2م للخيول."],
+    ["vulnerable_users","How should you pass a horse and rider on a narrow road?","كيف تتجاوز حصاناً وراكبه على طريق ضيق؟",["Slowly at about 10 mph and wide","Rev engine to warn","Sound horn clearly","Pass fast and close"],["ببطء (~10 mph) وبمسافة واسعة","ارفع صوت المحرك","اضغط البوق","تجاوز بسرعة وقرب"],0,"تجنب إخافة الخيول بالبوق أو السرعة واترك مسافة لا تقل عن مترين.","لا تستخدم البوق قرب الخيول."],
+    ["other_vehicles","Why should you stay back behind a long lorry turning left?","لماذا تبقى خلف شاحنة طويلة تنعطف يساراً؟",["It may swing wide to the right","It stops permanently","It always reverses","It speeds up suddenly"],["قد تأخذ مدى واسعاً لليمين","تتوقف دائماً","ترجع للخلف دائماً","تسرع فجأة"],0,"الشاحنات الطويلة تحتاج مدى واسعاً قبل الانعطاف لتجنب الرصيف.","لا تدخل بجانبها."],
+    ["vehicle_handling","What should you do if your car aquaplanes in heavy rain?","ماذا تفعل عند الانزلاق المائي بالمطر الغزير؟",["Ease off the accelerator gently","Brake hard immediately","Turn wheel sharply","Pull the handbrake"],["ارفع قدمك عن الوقود بهدوء","اضغط الفرامل بقوة","أدر المقود بحدة","اسحب فرامل اليد"],0,"تخفيف الوقود تدريجياً يعيد تماس الإطارات مع الإسفلت.","لا تفرمل فجأة بالماء."],
+    ["motorway_rules","Which lane should you normally use on a motorway?","أي مسار يجب استخدامه عادةً على الطريق السريع؟",["The left-hand lane","The middle lane","The right-hand lane","The hard shoulder"],["المسار الأيسر","المسار الأوسط","المسار الأيمن","كتف الطريق"],0,"القاعدة البريطانية: الزم اليسار ما لم تكن تتجاوز.","Keep left unless overtaking."],
+    ["motorway_rules","What does a red X above a motorway lane mean?","ماذا تعني علامة X الحمراء فوق مسار؟",["Lane is closed - do not drive in it","Overtake only here","Speed limit is 50 mph","EVs only"],["المسار مغلق - يُمنع القيادة فيه","تجاوز هنا فقط","السرعة 50 mph","للسيارات الكهربائية فقط"],0,"القيادة تحت علامة X الحمراء مخالفة قانونية خطيرة.","Red X = مسار مغلق."],
+    ["rules_road","When may you enter a yellow box junction?","متى يُسمح بدخول تقاطع المربع الأصفر؟",["Only when your exit is clear","Whenever lights are green","During rush hour only","At any low speed"],["فقط عندما يكون مخرجك خالياً","كلما كانت الإشارة خضراء","وقت الذروة فقط","بأي سرعة منخفضة"],0,"لا تدخل المربع الأصفر إذا كنت ستضطر للتوقف داخله.","مخرج خالٍ = ادخل."],
+    ["documents","How often is an MOT test required after a car is 3 years old?","كل كم يُطلب فحص MOT بعد مرور 3 سنوات على السيارة؟",["Every year (12 months)","Every 3 years","Every 5 years","Only when sold"],["كل سنة (12 شهراً)","كل 3 سنوات","كل 5 سنوات","عند البيع فقط"],0,"شهادة MOT إلزامية سنوياً للمركبات بعمر 3 سنوات فأكثر.","MOT = سنوياً."],
+    ["documents","What is the penalty points limit for a new driver in the first 2 years?","ما حد نقاط المخالفات الذي يسحب الرخصة للسائق الجديد بأول سنتين؟",["6 penalty points","12 penalty points","15 penalty points","3 penalty points"],["6 نقاط مخالفات","12 نقطة مخالفات","15 نقطة مخالفات","3 نقاط مخالفات"],0,"يُفقد السائق الجديد رخصته إذا جمع 6 نقاط أو أكثر خلال سنتين.","6 نقاط للسائق الجديد."],
+    ["emergencies","In DRABC first aid, what does the letter D stand for?","في خطوات الإسعاف DRABC، ماذا يمثل الحرف D؟",["Danger - check area is safe","Drive away quickly","Drink water","Dial family"],["Danger - افحص أمان المكان","القيادة بعيداً","شرب الماء","الاتصال بالعائلة"],0,"أول خطوة هي التأكد من عدم وجود خطر يهددك أو المصاب.","الخطر أولاً قبل الاقتراب."],
+    ["loading","Where should heavy luggage be placed in a car?","أين يجب وضع الأمتعة الثقيلة في السيارة؟",["Low down and centrally","On the roof rack only","On the parcel shelf","Behind the front seat loose"],["في مكان منخفض وبمنتصف السيارة","فوق السقف فقط","على الرف الخلفي","حرة خلف المقعد"],0,"الوضع المنخفض والمركزي يحافظ على توازن السيارة.","توزيع الوزن يحفظ الثبات."],
+    ["markings","What colour are Cat's Eyes on the left-hand edge of a motorway?","ما لون عواكس الطريق (Cat's Eyes) على الحافة اليسرى؟",["Red","White","Amber","Green"],["أحمر","أبيض","كهرماني","أخضر"],0,"العواكس الحمراء تحدد الحافة اليسرى للطريق أو كتف الطريق.","أبيض=وسط | أحمر=يسار | أخضر=مخرج."],
+    ["markings","What colour are Cat's Eyes between lanes in the centre?","ما لون عواكس الطريق بين المسارات في المنتصف؟",["White","Red","Blue","Green"],["أبيض","أحمر","أزرق","أخضر"],0,"الأبيض يفصل بين المسارات المتجاورة أو منتصف الطريق.","أبيض = خطوط وسطى."],
+    ["markings","What colour are Cat's Eyes next to the central reservation?","ما لون عواكس الطريق قرب الجزيرة الوسطى (اليمين)؟",["Amber","Red","Green","White"],["كهرماني","أحمر","أخضر","أبيض"],0,"الكهرماني يحدد الحافة اليمنى الملاصقة للجزيرة الوسطى.","كهرماني = يمين."],
+    ["markings","What colour are Cat's Eyes at motorway slip roads?","ما لون عواكس الطريق عند مسارات الدخول والخروج؟",["Green","Red","Amber","Blue"],["أخضر","أحمر","كهرماني","أزرق"],0,"الأخضر يشير إلى مسارات الانضمام والخروج أو الاستراحات.","أخضر = مخارج."],
+    ["markings","When should you use fog lights?","متى يجب استخدام مصابيح الضباب؟",["When visibility drops below 100 metres","In light rain only","At night always","When parked"],["عندما تقل الرؤية عن 100 متر","في المطر الخفيف","ليلاً دائماً","عند الوقوف"],0,"استخدمها فقط عند رؤية أقل من 100م وأطفئها عند تحسن الجو.","ضباب < 100م."]
+  ];
+  for (var ci = 0; ci < CORE.length; ci++) { var c = CORE[ci]; pushQ(c[0], c[1], c[2], c[3], c[4], c[5], c[6], c[7]); }
+
+  var SD = [{ m: 20, t: 6, b: 6 }, { m: 30, t: 9, b: 14 }, { m: 40, t: 12, b: 24 }, { m: 50, t: 15, b: 38 }, { m: 60, t: 18, b: 55 }, { m: 70, t: 21, b: 75 }];
+  for (var si = 0; si < SD.length; si++) {
+    var d = SD[si], dry = d.t + d.b, wet = d.t + d.b * 2, icy = d.t + d.b * 10, ft = Math.round(dry * 3.28084), cl = Math.round(dry / 4);
+    pushQ("safety_margins","At " + d.m + " mph (dry), what is the thinking distance?","عند " + d.m + " mph (جاف)، ما مسافة التفكير؟",[d.t+" m",(d.t+6)+" m",(d.t+12)+" m",Math.max(3,d.t-3)+" m"],[d.t+" م",(d.t+6)+" م",(d.t+12)+" م",Math.max(3,d.t-3)+" م"],0,"مسافة التفكير هي " + d.t + " متراً.","تزداد طردياً مع السرعة.");
+    pushQ("safety_margins","At " + d.m + " mph (dry), what is the braking distance?","عند " + d.m + " mph (جاف)، ما مسافة الكبح؟",[d.b+" m",(d.b+10)+" m",d.t+" m",(d.b*2)+" m"],[d.b+" م",(d.b+10)+" م",d.t+" م",(d.b*2)+" م"],0,"مسافة الكبح هي " + d.b + " متراً.","تبدأ عند ضغط الفرامل.");
+    pushQ("safety_margins","At " + d.m + " mph (dry), what is the total stopping distance?","عند " + d.m + " mph (جاف)، ما مسافة التوقف الكلية؟",[dry+" m",(dry+15)+" m",d.b+" m",wet+" m"],[dry+" م",(dry+15)+" م",d.b+" م",wet+" m"],0,"الإجمالي = " + d.t + " + " + d.b + " = " + dry + " م.",d.m + " mph = " + dry + " m.");
+    pushQ("safety_margins","At " + d.m + " mph (wet), what is the total stopping distance?","عند " + d.m + " mph (مطر)، كم تصبح المسافة الكلية؟",[wet+" m",dry+" m",(d.t+d.b*3)+" m",Math.round(wet*0.7)+" m"],[wet+" م",dry+" م",(d.t+d.b*3)+" م",Math.round(wet*0.7)+" م"],0,"في المطر يتضاعف الكبح ليصبح الإجمالي " + wet + " م.","مطر = ×2.");
+    pushQ("safety_margins","At " + d.m + " mph (ice), what could total stopping distance reach?","عند " + d.m + " mph (جليد)، كم قد تصل المسافة الكلية؟",[icy+" m",wet+" m",(dry*2)+" m",(d.t+d.b*4)+" m"],[icy+" م",wet+" م",(dry*2)+" م",(d.t+d.b*4)+" m"],0,"على الجليد قد تصل إلى " + icy + " م.","جليد = ×10.");
+    pushQ("safety_margins","Roughly how many feet is the dry stopping distance at " + d.m + " mph?","كم قدماً تقريباً مسافة التوقف عند " + d.m + " mph؟",[ft+" ft",(ft+40)+" ft",Math.max(20,ft-30)+" ft",(ft*2)+" ft"],[ft+" قدم",(ft+40)+" قدم",Math.max(20,ft-30)+" قدم",(ft*2)+" قدم"],0,dry + " م ≈ " + ft + " قدماً.","1م ≈ 3.28 قدم.");
+    pushQ("vehicle_handling","About how many car lengths is the dry stopping distance at " + d.m + " mph?","كم طول سيارة تعادل مسافة التوقف عند " + d.m + " mph؟",["About "+cl,"About "+(cl+8),"About "+Math.max(1,Math.floor(cl/2)),"About "+(cl*2)],["حوالي "+cl,"حوالي "+(cl+8),"حوالي "+Math.max(1,Math.floor(cl/2)),"حوالي "+(cl*2)],0,dry + " م ≈ " + cl + " طول سيارة.","متوسط السيارة 4م.");
+  }
+
+  var SV = [
+    { e: "Car", a: "السيارة العادية", l: { b: 30, s: 60, d: 70, m: 70 } },
+    { e: "Car towing a trailer", a: "سيارة تجر مقطورة", l: { b: 30, s: 50, d: 60, m: 60 } },
+    { e: "Goods van (<7.5t)", a: "شاحنة خفيفة", l: { b: 30, s: 50, d: 60, m: 70 } },
+    { e: "Bus or coach (>12m)", a: "حافلة ركاب", l: { b: 30, s: 50, d: 60, m: 70 } },
+    { e: "HGV (>7.5t)", a: "شاحنة ثقيلة", l: { b: 30, s: 50, d: 60, m: 60 } }
+  ];
+  var RT = [{ k: "b", e: "built-up area", a: "منطقة سكنية مضاءة" }, { k: "s", e: "single carriageway", a: "طريق مفرد" }, { k: "d", e: "dual carriageway", a: "طريق مزدوج" }, { k: "m", e: "motorway", a: "طريق سريع" }];
+  for (var vi = 0; vi < SV.length; vi++) {
+    for (var ri = 0; ri < RT.length; ri++) {
+      var v = SV[vi], r = RT[ri], lim = v.l[r.k];
+      var opts = [lim, lim === 30 ? 40 : 30, lim === 60 ? 50 : 60, lim === 70 ? 80 : 70];
+      pushQ("rules_road","National speed limit for a " + v.e + " on a " + r.e + "?","الحد الوطني للسرعة لـ (" + v.a + ") على (" + r.a + ")؟",opts.map(function(x){return x+" mph";}),opts.map(function(x){return x+" ميل/س";}),0,"الحد القانوني هو " + lim + " mph.",v.a + " / " + r.a + " = " + lim + " mph.");
+      if (ri > 0) pushQ("other_vehicles","Unless signed otherwise, a " + v.e + " on a " + r.e + " must NOT exceed:","ما لم يُشر لغير ذلك، لا تتجاوز (" + v.a + ") على (" + r.a + "):",opts.map(function(x){return x+" mph";}),opts.map(function(x){return x+" ميل/س";}),0,"الحد الأقصى " + lim + " mph.","التزم بأقل من الحد بسوء الطقس.");
+    }
+  }
+
+  for (var gi = 0; gi < SIGNS_DATA.length; gi++) {
+    var sg = SIGNS_DATA[gi], h = hashStr(sg.id), uEn = [sg.en], uAr = [sg.ar], step = 1;
+    while (uEn.length < 4) {
+      var ex = SIGNS_DATA[(h + step * 13) % SIGNS_DATA.length];
+      if (ex.id !== sg.id && uEn.indexOf(ex.en) === -1) { uEn.push(ex.en); uAr.push(ex.ar); }
+      step++;
+    }
+    pushQ("road_signs","What does this UK road sign mean? (" + sg.id.toUpperCase() + ")","ماذا تعني إشارة الطريق البريطانية الظاهرة أمامك؟",uEn,uAr,0,sg.descAr,"الإشارة: " + sg.ar,sg.id);
+  }
+
+  for (var qi = 0; qi < GLOSSARY_DATA.length; qi++) {
+    var g = GLOSSARY_DATA[qi], hg = hashStr(g.id), gEn = [g.en], gAr = [g.ar], k = 1;
+    while (gEn.length < 4) {
+      var ox = GLOSSARY_DATA[(hg + k * 19) % GLOSSARY_DATA.length];
+      if (ox.id !== g.id && gEn.indexOf(ox.en) === -1) { gEn.push(ox.en); gAr.push(ox.ar); }
+      k++;
+    }
+    pushQ("vocab","In UK driving, which term means: " + g.defAr + "?","في قيادة المملكة المتحدة، أي مصطلح يقابل: " + g.ar + "؟",gEn,gAr,0,g.ar + " (" + g.en + "): " + g.defAr,"مصطلح مهم في الاختبار النظري.");
+  }
+
+  var EXTRA = [
+    ["alertness","Mirrors before signalling","فحص المرايا قبل الإشارة","Check mirrors and blind spot first","افحص المرايا والنقطة العمياء أولاً"],
+    ["attitude","Courtesy to learner drivers","الصبر مع المتعلمين","Keep distance and stay calm","اترك مسافة وحافظ على هدوئك"],
+    ["safety_vehicle","Checking engine oil","فحص زيت المحرك","Check when engine is cold and level","افحص والمحرك بارد ومستوٍ"],
+    ["safety_margins","Wet road time gap","المسافة بالمطر","Increase gap to 4 seconds","زد المسافة إلى 4 ثوانٍ"],
+    ["hazard_awareness","Parked cars on your side","السيارات المتوقفة بجهتك","Watch for opening doors","راقب فتح الأبواب المفاجئ"],
+    ["vulnerable_users","Blind or elderly pedestrians","المشاة كبار السن أو المكفوفون","Be patient and give them time","تحلَّ بالصبر وأعطهم الوقت"],
+    ["other_vehicles","Trams in city centres","الترام وسط المدينة","Do not overtake a stopped tram","لا تتجاوز تراماً متوقفاً للركاب"],
+    ["vehicle_handling","Steering in a rear skid","التوجيه عند الانزلاق الخلفي","Steer gently into the skid","وجّه المقود بهدوء باتجاه الانزلاق"],
+    ["motorway_rules","Rejoining from slip road","الدخول من مسار التسارع","Match speed and give way","اكسب سرعة مناسبة وأعطِ الأفضلية"],
+    ["rules_road","Double solid white lines","الخط الأبيض المزدوج المتصل","Do not cross to overtake","ممنوع عبوره للتجاوز"]
+  ];
+  var EC = [["In daylight: ","نهاراً: "],["At night: ","ليلاً: "],["2030 Rule: ","قاعدة 2030: "],["Exam Tip: ","نصيحة امتحان: "]];
+  for (var ei = 0; ei < EXTRA.length; ei++) {
+    for (var eci = 0; eci < EC.length; eci++) {
+      var er = EXTRA[ei], ec = EC[eci];
+      pushQ(er[0], ec[0] + "Regarding " + er[1] + ", what is safest?", ec[1] + "بخصوص (" + er[2] + ")، ما التصرف الأأمن؟", [er[3],"Speed up immediately","Ignore surrounding traffic","Switch off headlights"], [er[4],"زد السرعة فوراً","تجاهل حركة المرور","أطفئ المصابيح"], 0, er[4] + ".", "تذكر: " + er[2]);
+    }
+  }
+
+  var seen = {}, out = [];
+  for (var i = 0; i < raw.length; i++) {
+    var it = raw[i], key = it.qEn.toLowerCase().trim();
+    if (seen[key]) continue;
+    seen[key] = true;
+    var paired = [];
+    for (var oi = 0; oi < it.optsEn.length; oi++) paired.push({ en: it.optsEn[oi], ar: it.optsAr[oi] || "", ok: oi === it.correctIndex });
+    var shuf = seededShuffle(paired, hashStr(key));
+    var top = TOPIC_MAP[it.topic] || TOPICS[0], correctIdx = 0;
+    for (var si2 = 0; si2 < shuf.length; si2++) if (shuf[si2].ok) correctIdx = si2;
+    out.push({ id: "q_" + (out.length + 1), topic: top.id, topicAr: top.ar, topicEn: top.en, qEn: it.qEn, qAr: it.qAr, optsEn: shuf.map(function(p) { return p.en; }), optsAr: shuf.map(function(p) { return p.ar; }), correct: correctIdx, expAr: it.expAr, tipAr: it.tipAr, signId: it.signId });
+  }
+  return out;
+}
+
+var QUESTIONS = buildQuestionBank();
+function getAllQuestions() { return QUESTIONS.concat(state.customQuestions || []); }
+function getSignById(id) {
+  for (var i = 0; i < SIGNS_DATA.length; i++) if (SIGNS_DATA[i].id === id) return SIGNS_DATA[i];
+  return null;
+}
+
+/* 8. HAZARD PERCEPTION — 10 DISTINCT 60FPS DASHCAM SCENES */
+var HAZARD_CLIPS = [
+  { id:"c1", titleAr:"طفل يركض من خلف حافلة لندن", titleEn:"Child Running from Behind Bus", mph:30, dur:12, winS:4.5, winE:8.0, tipAr:"راقب الأرجل والحركة خلف الحافلة الحمراء." },
+  { id:"c2", titleAr:"دراج ينحرف لتجنب حفرة", titleEn:"Cyclist Swerving Around Pothole", mph:30, dur:12, winS:4.2, winE:7.8, tipAr:"توقع انحراف الدراج نحو منتصف المسار." },
+  { id:"c3", titleAr:"سيارة تخرج من تقاطع جانبي", titleEn:"Car Emerging from Side Junction", mph:40, dur:12, winS:4.0, winE:7.5, tipAr:"خفف السرعة فور رؤية مقدمة السيارة." },
+  { id:"c4", titleAr:"مشاة يعبرون معبر زيبرا", titleEn:"Pedestrians at Zebra Crossing", mph:30, dur:12, winS:4.2, winE:7.6, tipAr:"استعد للتوقف عند وميض المنارات الصفراء." },
+  { id:"c5", titleAr:"حافلة تنطلق تحت المطر", titleEn:"Bus Pulling Out in Rain", mph:30, dur:12, winS:4.8, winE:8.2, tipAr:"انتبه لإشارة الخروج بالمطر." },
+  { id:"c6", titleAr:"خيول بعد منعطف ريفي", titleEn:"Horses Around Autumn Bend", mph:40, dur:12, winS:4.5, winE:8.0, tipAr:"خفف السرعة فوراً وتجنب البوق." },
+  { id:"c7", titleAr:"سيارة ترجع للخلف عند الغروب", titleEn:"Car Reversing at Dusk", mph:20, dur:12, winS:4.4, winE:7.8, tipAr:"راقب أضواء الرجوع البيضاء." },
+  { id:"c8", titleAr:"شاحنة تأخذ مدى واسعاً", titleEn:"Lorry Swinging Wide", mph:30, dur:12, winS:4.0, winE:7.6, tipAr:"الشاحنة تحتاج مساحة واسعة للانعطاف." },
+  { id:"c9", titleAr:"غزال يعبر طريقاً ليلاً", titleEn:"Deer Crossing at Night", mph:50, dur:12, winS:4.2, winE:7.5, tipAr:"راقب حواف الطريق بنطاق المصابيح." },
+  { id:"c10", titleAr:"سيارة تقطع مسارك على السريع", titleEn:"SUV Cutting In on Motorway", mph:70, dur:12, winS:4.6, winE:8.0, tipAr:"حافظ على مسافة أمان واضحة." }
+];
+
+function drawHazardScene(ctx, w, h, clipIdx, t, isThumb) {
+  ctx.clearRect(0, 0, w, h);
+  var hz = h * 0.48;
+  var p = Math.min(1, Math.max(0, (t - 3.2) / 5.5));
+  var palettes = [
+    ["#38bdf8","#bae6fd","#475569"],["#60a5fa","#dbeafe","#15803d"],["#93c5fd","#e0f2fe","#65a30d"],
+    ["#38bdf8","#e0f2fe","#64748b"],["#334155","#64748b","#334155"],["#ea580c","#fde68a","#92400e"],
+    ["#312e81","#f97316","#334155"],["#7dd3fc","#f0f9ff","#475569"],["#020617","#0f172a","#052e16"],
+    ["#0284c7","#bae6fd","#334155"]
+  ];
+  var pal = palettes[clipIdx] || palettes[0];
+  var sky = ctx.createLinearGradient(0, 0, 0, hz);
+  sky.addColorStop(0, pal[0]); sky.addColorStop(1, pal[1]);
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, w, hz);
+  ctx.fillStyle = pal[2]; ctx.fillRect(0, hz, w, h - hz);
+
+  if (clipIdx === 8) {
+    ctx.fillStyle = "rgba(254,240,138,0.14)";
+    ctx.beginPath(); ctx.moveTo(w*0.22, h); ctx.lineTo(w*0.36, hz); ctx.lineTo(w*0.64, hz); ctx.lineTo(w*0.78, h); ctx.closePath(); ctx.fill();
+  }
+  ctx.fillStyle = clipIdx === 8 ? "#111827" : "#374151";
+  ctx.beginPath(); ctx.moveTo(w*0.42, hz); ctx.lineTo(w*0.58, hz); ctx.lineTo(w*0.94, h); ctx.lineTo(w*0.06, h); ctx.closePath(); ctx.fill();
+
+  ctx.fillStyle = "#f8fafc";
+  var off = (t * 2.2) % 1;
+  for (var i = 0; i < 6; i++) {
+    var f = (i + off) / 6;
+    var y1 = hz + f * f * (h - hz), f2 = Math.min(1, f + 0.08), y2 = hz + f2 * f2 * (h - hz), dw = 2 + f * 5;
+    if (clipIdx === 9) { ctx.fillRect(w*0.36 - dw/2, y1, dw, Math.max(2, y2-y1)); ctx.fillRect(w*0.64 - dw/2, y1, dw, Math.max(2, y2-y1)); }
+    else ctx.fillRect(w*0.5 - dw/2, y1, dw, Math.max(2, y2-y1));
+  }
+
+  if (clipIdx === 0) {
+    ctx.fillStyle = "#C8102E"; ctx.fillRect(w*0.16, hz-h*0.22, w*0.22, h*0.32);
+    ctx.fillStyle = "#e0f2fe"; ctx.fillRect(w*0.18, hz-h*0.19, w*0.18, h*0.09);
+    var cx = w*0.38 + p * w*0.16; ctx.fillStyle = "#3b82f6"; ctx.fillRect(cx, hz+h*0.01, w*0.035, h*0.11);
+    ctx.fillStyle = "#fde68a"; ctx.beginPath(); ctx.arc(cx+w*0.017, hz-h*0.01, w*0.018, 0, Math.PI*2); ctx.fill();
+  } else if (clipIdx === 1) {
+    ctx.fillStyle = "#1e293b"; ctx.beginPath(); ctx.ellipse(w*0.34, hz+h*0.16, w*0.06, h*0.03, 0, 0, Math.PI*2); ctx.fill();
+    var cyx = w*0.32 + p * w*0.2; ctx.fillStyle = "#facc15"; ctx.beginPath(); ctx.arc(cyx, hz+h*0.03, w*0.025, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = "#ef4444"; ctx.fillRect(cyx-w*0.02, hz+h*0.055, w*0.04, h*0.08);
+  } else if (clipIdx === 2) {
+    var ex = w*0.08 + p * w*0.34; ctx.fillStyle = "#2563eb"; ctx.fillRect(ex, hz-h*0.02, w*0.17, h*0.11);
+    ctx.fillStyle = "#bae6fd"; ctx.fillRect(ex+w*0.03, hz-h*0.05, w*0.11, h*0.04);
+  } else if (clipIdx === 3) {
+    for (var z = 0; z < 6; z++) { ctx.fillStyle = "#f8fafc"; ctx.fillRect(w*0.24 + z*w*0.09, hz+h*0.06, w*0.055, h*0.13); }
+    ctx.fillStyle = (Math.floor(t*3)%2===0) ? "#f59e0b" : "#92400e";
+    ctx.beginPath(); ctx.arc(w*0.22, hz-h*0.09, w*0.02, 0, Math.PI*2); ctx.fill();
+    ctx.beginPath(); ctx.arc(w*0.78, hz-h*0.09, w*0.02, 0, Math.PI*2); ctx.fill();
+    var px = w*0.24 + p * w*0.32; ctx.fillStyle = "#0f172a"; ctx.fillRect(px, hz+h*0.01, w*0.032, h*0.12);
+  } else if (clipIdx === 4) {
+    var bx = w*0.14 + p * w*0.15; ctx.fillStyle = "#C8102E"; ctx.fillRect(bx, hz-h*0.18, w*0.24, h*0.28);
+    ctx.strokeStyle = "rgba(226,232,240,0.45)"; ctx.lineWidth = 1.5;
+    for (var r = 0; r < 22; r++) {
+      var rx = ((r*37 + t*140) % w), ry = ((r*53 + t*220) % h);
+      ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx-6, ry+14); ctx.stroke();
+    }
+    var wi = Math.sin(t * 4.5) * 0.7; ctx.strokeStyle = "#0f172a"; ctx.lineWidth = isThumb ? 2 : 5;
+    ctx.beginPath(); ctx.moveTo(w*0.5, h); ctx.lineTo(w*0.5 + Math.sin(wi)*w*0.32, h - Math.cos(wi)*h*0.42); ctx.stroke();
+  } else if (clipIdx === 5) {
+    var hx = w*0.54 - p * w*0.1; ctx.fillStyle = "#78350f"; ctx.fillRect(hx, hz-h*0.03, w*0.12, h*0.12);
+    ctx.fillStyle = "#facc15"; ctx.beginPath(); ctx.arc(hx+w*0.06, hz-h*0.06, w*0.022, 0, Math.PI*2); ctx.fill();
+  } else if (clipIdx === 6) {
+    var rx2 = w*0.76 - p * w*0.22; ctx.fillStyle = "#cbd5e1"; ctx.fillRect(rx2, hz-h*0.02, w*0.16, h*0.12);
+    ctx.fillStyle = "#fef9c3"; ctx.beginPath(); ctx.arc(rx2+w*0.02, hz+h*0.06, w*0.015, 0, Math.PI*2); ctx.fill();
+  } else if (clipIdx === 7) {
+    var lx = w*0.22 + p * w*0.16; ctx.fillStyle = "#f8fafc"; ctx.fillRect(lx, hz-h*0.26, w*0.28, h*0.36);
+    ctx.fillStyle = "#f97316"; ctx.fillRect(lx, hz+h*0.05, w*0.28, h*0.04);
+  } else if (clipIdx === 8) {
+    var dx = w*0.74 - p * w*0.28; ctx.fillStyle = "#92400e"; ctx.fillRect(dx, hz+h*0.02, w*0.1, h*0.07);
+    ctx.fillStyle = "#fef08a"; ctx.beginPath(); ctx.arc(dx+w*0.018, hz-h*0.01, 3, 0, Math.PI*2); ctx.fill();
+  } else {
+    ctx.fillStyle = "#1e293b"; ctx.fillRect(w*0.12, hz-h*0.28, w*0.76, h*0.06);
+    ctx.fillStyle = "#16a34a"; ctx.fillRect(w*0.28, hz-h*0.26, w*0.06, h*0.025); ctx.fillRect(w*0.66, hz-h*0.26, w*0.06, h*0.025);
+    var sx = w*0.66 - p * w*0.24; ctx.fillStyle = "#111827"; ctx.fillRect(sx, hz+h*0.02, w*0.16, h*0.12);
+  }
+
+  if (!isThumb) {
+    ctx.fillStyle = "rgba(15,23,42,0.88)"; ctx.fillRect(0, h*0.87, w, h*0.13);
+    ctx.fillStyle = "#22c55e"; ctx.font = "bold 14px system-ui,sans-serif";
+    ctx.fillText(HAZARD_CLIPS[clipIdx].mph + " mph", 14, h*0.95);
+    ctx.fillStyle = "#e2e8f0"; ctx.font = "bold 12px system-ui,sans-serif";
+    ctx.fillText(t.toFixed(1) + "s / 12.0s", w - 92, h*0.95);
+  }
+}
+
+/* 9. NAVIGATION, THEME & LANGUAGE */
+var currentView = "home", hazardRaf = null, autoTimer = null, autoRaf = null;
+
+function cancelAuto() {
+  if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; }
+  if (autoRaf) { cancelAnimationFrame(autoRaf); autoRaf = null; }
+  var b = document.getElementById("autoBar"); if (b) b.style.width = "0%";
+}
+function stopHazard() { if (hazardRaf) { cancelAnimationFrame(hazardRaf); hazardRaf = null; } }
+
+function applyTheme() {
+  var isDark = state.theme === "dark";
+  document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+  var tb = document.getElementById("themeBtn"); if (tb) tb.textContent = isDark ? "☀️" : "🌙";
+}
+function toggleTheme() { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); saveState(); }
+
+function setLangMode(mode) {
+  state.langMode = mode; saveState();
+  document.body.classList.remove("mode-dual","mode-en","mode-ar");
+  document.body.classList.add(mode === "en" ? "mode-en" : mode === "ar" ? "mode-ar" : "mode-dual");
+  var d = document.getElementById("mDual"), e = document.getElementById("mEn"), a = document.getElementById("mAr");
+  if (d) d.className = mode === "dual" ? "active-dual" : "";
+  if (e) e.className = mode === "en" ? "active-en" : "";
+  if (a) a.className = mode === "ar" ? "active-ar" : "";
+}
+
+function navigate(view, opts) {
+  cancelAuto(); stopHazard();
+  currentView = view;
+  var dn = document.querySelectorAll("#deskNav button");
+  for (var i = 0; i < dn.length; i++) dn[i].classList.toggle("active", dn[i].getAttribute("data-nav") === view);
+  var mn = document.querySelectorAll("#mobNav button");
+  for (var j = 0; j < mn.length; j++) mn[j].classList.toggle("active", mn[j].getAttribute("data-mnav") === view);
+  var app = document.getElementById("app"); if (!app) return;
+  try {
+    if (view === "home") renderHome(app);
+    else if (view === "theory") renderTheory(app, opts || {});
+    else if (view === "hazard") renderHazard(app);
+    else if (view === "code") renderCode(app);
+    else if (view === "signs") renderSigns(app);
+    else if (view === "glossary") renderGlossary(app);
+    else renderHome(app);
+    window.scrollTo(0, 0);
+  } catch (err) { window.__showAppError(err); }
+}
+
+/* 10. VIEW: HOME */
+function renderHome(el) {
+  var allQ = getAllQuestions();
+  var ansKeys = Object.keys(state.answered || {}), ansCnt = ansKeys.length, okCnt = 0;
+  for (var i = 0; i < ansKeys.length; i++) if (state.answered[ansKeys[i]].correct) okCnt++;
+  var acc = ansCnt ? Math.round((okCnt / ansCnt) * 100) : 0;
+  var hKeys = Object.keys(state.hazardScores || {});
+  var readiness = Math.min(100, Math.round((Math.min(ansCnt, allQ.length) / Math.max(1, allQ.length)) * 45 + acc * 0.35 + (Math.min(hKeys.length, 10) / 10) * 20));
+  var r = 48, circ = 2 * Math.PI * r, off = circ - (readiness / 100) * circ;
+
+  el.innerHTML = "<div class=\"space-y\">" +
+    "<section class=\"hero\">" +
+      "<div class=\"hero-top\">" +
+        "<div class=\"hero-pill\"><span>🇬🇧</span><span>إصدار 2030 • 16 موضوعاً • " + allQ.length + " سؤالاً • " + SIGNS_DATA.length + " إشارة حقيقية • " + GLOSSARY_DATA.length + " مصطلح</span></div>" +
+        "<div class=\"hero-credit-pill\">تم تطوير البرنامج في مركز لاباركوه التشادي للغات</div>" +
+      "</div>" +
+      "<div class=\"hero-grid\">" +
+        "<div>" +
+          "<h1>استعد للنجاح في اختبار القيادة البريطاني 2030</h1>" +
+          "<div class=\"hero-sub-en en\">UK Theory Test (" + allQ.length + "+ Qs) &amp; Hazard Perception 2030</div>" +
+          "<p>تطبيق شامل يضم أكثر من 500 سؤال بانتقال فوري ذكي (0ث)، 10 مشاهد محاكاة مختلفة لإدراك المخاطر مع مشغل فيديو حقيقي، " + SIGNS_DATA.length + " إشارة مرور بريطانية مرسومة وفق معايير GOV.UK الرسمية، و" + GLOSSARY_DATA.length + " مصطلح في القاموس.</p>" +
+          "<div class=\"hero-actions\">" +
+            "<button class=\"btn btn-green\" onclick=\"navigate('theory',{mode:'mock'})\">🎯 اختبار تجريبي رسمي (50 سؤالاً)</button>" +
+            "<button class=\"btn btn-red\" onclick=\"navigate('hazard')\">🎬 محاكي المخاطر (10 مشاهد)</button>" +
+            "<button class=\"btn btn-orange\" onclick=\"navigate('signs')\">🚦 " + SIGNS_DATA.length + " إشارة رسمية</button>" +
+            "<button class=\"btn btn-slate\" onclick=\"navigate('glossary')\">📖 " + GLOSSARY_DATA.length + " مصطلح</button>" +
+          "</div>" +
+        "</div>" +
+        "<div class=\"ring-card\">" +
+          "<div class=\"ring-wrap\">" +
+            "<svg viewBox=\"0 0 120 120\" width=\"126\" height=\"126\">" +
+              "<circle cx=\"60\" cy=\"60\" r=\"" + r + "\" fill=\"none\" stroke=\"rgba(255,255,255,0.14)\" stroke-width=\"10\"/>" +
+              "<circle cx=\"60\" cy=\"60\" r=\"" + r + "\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"" + circ + "\" stroke-dashoffset=\"" + off + "\" transform=\"rotate(-90 60 60)\"/>" +
+            "</svg>" +
+            "<div class=\"ring-center\"><div style=\"font-size:28px;font-weight:900;\" class=\"en\">" + readiness + "%</div><div style=\"font-size:11px;color:#cbd5e1;\">الجاهزية</div></div>" +
+          "</div>" +
+          "<div style=\"font-size:12px;color:#cbd5e1;margin-top:8px;\">" + ansCnt + " من " + allQ.length + " سؤال • الدقة " + acc + "%</div>" +
+        "</div>" +
+      "</div>" +
+    "</section>" +
+    "<section class=\"grid-4\">" +
+      "<div class=\"card kpi-card\"><div class=\"kpi-val\" style=\"color:#16a34a;\">" + ansCnt + " / " + allQ.length + "</div><div class=\"kpi-lbl\">الأسئلة المجابة</div></div>" +
+      "<div class=\"card kpi-card\"><div class=\"kpi-val\" style=\"color:#0891b2;\">" + acc + "%</div><div class=\"kpi-lbl\">نسبة الدقة</div></div>" +
+      "<div class=\"card kpi-card\"><div class=\"kpi-val\" style=\"color:#C8102E;\">" + (state.streak || 0) + "</div><div class=\"kpi-lbl\">سلسلة الإجابات الصحيحة</div></div>" +
+      "<div class=\"card kpi-card\"><div class=\"kpi-val\" style=\"color:#ea580c;\">" + (state.mockPassed || 0) + "</div><div class=\"kpi-lbl\">اختبارات تجريبية ناجحة</div></div>" +
+    "</section>" +
+    "<section class=\"grid-modules\">" +
+      "<button class=\"mod-card mod-theory\" onclick=\"navigate('theory',{mode:'practice'})\"><div style=\"font-size:26px;\">✅</div><div style=\"font-size:18px;font-weight:800;\">الاختبار النظري</div><div class=\"en\" style=\"font-size:12px;opacity:.9;\">" + allQ.length + " Questions • 16 Topics</div></button>" +
+      "<button class=\"mod-card mod-hazard\" onclick=\"navigate('hazard')\"><div style=\"font-size:26px;\">⚠️</div><div style=\"font-size:18px;font-weight:800;\">إدراك المخاطر</div><div class=\"en\" style=\"font-size:12px;opacity:.9;\">10 Scenes + Real Video</div></button>" +
+      "<button class=\"mod-card mod-code\" onclick=\"navigate('code')\"><div style=\"font-size:26px;\">📘</div><div style=\"font-size:18px;font-weight:800;\">قوانين السير</div><div class=\"en\" style=\"font-size:12px;opacity:.9;\">Stopping Distances &amp; Speed</div></button>" +
+      "<button class=\"mod-card mod-signs\" onclick=\"navigate('signs')\"><div style=\"font-size:26px;\">🚦</div><div style=\"font-size:18px;font-weight:800;\">إشارات المرور</div><div class=\"en\" style=\"font-size:12px;opacity:.9;\">" + SIGNS_DATA.length + " Real UK Silhouettes</div></button>" +
+    "</section>" +
+  "</div>";
+}
+
+/* 11. VIEW: THEORY TEST */
+var thState = { mode: "practice", topic: "ALL", search: "", idx: 0, showExp: false, revealAr: false, mockPool: [] };
+
+function getTheoryPool() {
+  var all = getAllQuestions();
+  if (thState.mode === "mock") return thState.mockPool;
+  if (thState.mode === "mistakes") return all.filter(function(q) { return (state.mistakes || []).indexOf(q.id) !== -1; });
+  if (thState.mode === "bookmarks") return all.filter(function(q) { return (state.bookmarks || []).indexOf(q.id) !== -1; });
+  var q = (thState.search || "").trim().toLowerCase();
+  return all.filter(function(item) {
+    if (thState.topic !== "ALL" && item.topic !== thState.topic) return false;
+    if (q && item.qEn.toLowerCase().indexOf(q) === -1 && item.qAr.indexOf(q) === -1) return false;
+    return true;
+  });
+}
+
+function startMockExam() {
+  thState.mockPool = seededShuffle(getAllQuestions(), Date.now()).slice(0, 50);
+  thState.mode = "mock"; thState.idx = 0; thState.showExp = false;
+  navigate("theory", { mode: "mock", keepPool: true });
+}
+
+function jumpToQuestion(qId) {
+  var pool = getTheoryPool();
+  for (var i = 0; i < pool.length; i++) {
+    if (pool[i].id === qId) {
+      thState.idx = i; thState.showExp = true;
+      var fb = document.getElementById("feedbackToast"); if (fb) fb.className = "";
+      renderTheory(document.getElementById("app"));
+      scrollToQuestionTop();
+      return;
+    }
+  }
+}
+
+function setAutoSpeed(on, delay) {
+  cancelAuto();
+  state.autoAdvance = !!on;
+  if (on) state.autoAdvanceDelay = Number(delay) || 0;
+  saveState();
+  renderTheory(document.getElementById("app"));
+}
+
+function renderTheory(el, opts) {
+  if (opts && opts.mode && !opts.keepPool) {
+    if (opts.mode === "mock") { startMockExam(); return; }
+    thState.mode = opts.mode; thState.idx = 0; thState.showExp = false;
+  }
+  if (opts && opts.topic) { thState.topic = opts.topic; thState.idx = 0; }
+  var all = getAllQuestions(), pool = getTheoryPool();
+  if (thState.idx >= pool.length) thState.idx = 0;
+  var q = pool[thState.idx] || null, ans = q ? state.answered[q.id] : null;
+  var isBm = q ? (state.bookmarks || []).indexOf(q.id) !== -1 : false;
+
+  var pills = "<button class=\"pill " + (thState.topic==="ALL"?"active":"") + "\" onclick=\"thState.topic='ALL';thState.idx=0;renderTheory(document.getElementById('app'))\">الكل (" + all.length + ")</button>";
+  for (var i = 0; i < TOPICS.length; i++) {
+    var t = TOPICS[i], cnt = 0;
+    for (var j = 0; j < all.length; j++) if (all[j].topic === t.id) cnt++;
+    pills += "<button class=\"pill " + (thState.topic===t.id?"active":"") + "\" onclick=\"thState.topic='" + t.id + "';thState.idx=0;renderTheory(document.getElementById('app'))\">" + t.ar + " (" + cnt + ")</button>";
+  }
+
+  var speedOpts = [
+    { label: "فوري (0ث)", on: true, delay: 0 }, { label: "1.5ث", on: true, delay: 1500 },
+    { label: "2.5ث", on: true, delay: 2500 }, { label: "4ث", on: true, delay: 4000 }, { label: "إيقاف", on: false, delay: 0 }
+  ];
+  var speedStrip = "<div class=\"speed-strip\"><strong style=\"color:var(--text);\">⚡ الانتقال التلقائي:</strong>";
+  for (var si = 0; si < speedOpts.length; si++) {
+    var so = speedOpts[si], act = so.on ? (state.autoAdvance && state.autoAdvanceDelay === so.delay) : !state.autoAdvance;
+    speedStrip += "<button class=\"speed-pill " + (act ? "active" : "") + "\" onclick=\"setAutoSpeed(" + so.on + "," + so.delay + ")\">" + so.label + "</button>";
+  }
+  speedStrip += "</div>";
+
+  var bodyHtml = "";
+  if (!q) {
+    bodyHtml = "<div class=\"card\" style=\"text-align:center;padding:32px;\"><div style=\"font-size:18px;font-weight:800;\">لا توجد أسئلة مطابقة حالياً.</div><button class=\"btn btn-green\" style=\"margin-top:12px;\" onclick=\"thState.mode='practice';thState.topic='ALL';thState.search='';renderTheory(document.getElementById('app'))\">عرض جميع الأسئلة</button></div>";
+  } else {
+    var signObj = q.signId ? getSignById(q.signId) : null;
+    var letters = ["A","B","C","D"], optsHtml = "";
+    for (var oi = 0; oi < q.optsEn.length; oi++) {
+      var cls = "opt-btn";
+      if (ans) { if (oi === q.correct) cls += " correct"; else if (oi === ans.choice) cls += " wrong"; }
+      optsHtml += "<button class=\"" + cls + "\" onclick=\"answerQ('" + q.id + "'," + oi + ")\"><span class=\"opt-letter en\">" + letters[oi] + "</span><span style=\"flex:1;\"><div class=\"en en-auto " + (thState.revealAr?"force-show":"") + "\" style=\"font-weight:700;font-size:14.5px;\">" + esc(q.optsEn[oi]) + "</div><div class=\"ar-auto " + (thState.revealAr?"force-show":"") + "\" style=\"font-size:13.5px;color:var(--muted);margin-top:2px;\">" + esc(q.optsAr[oi] || "") + "</div></span></button>";
+    }
+    var expBlock = (thState.showExp || ans) ? "<div class=\"subtle\" style=\"padding:14px;margin-top:12px;border-right:4px solid #16a34a;\"><strong>الشرح بالعربية:</strong> " + esc(q.expAr) + (state.showHints && q.tipAr ? "<div style=\"margin-top:6px;font-size:12.5px;color:#0891b2;font-weight:700;\">💡 نصيحة: " + esc(q.tipAr) + "</div>" : "") + "</div>" : "";
+
+    bodyHtml = "<div id=\"question-card\" class=\"card space-y\">" +
+      "<div class=\"row-between\"><div style=\"display:flex;align-items:center;gap:8px;\"><span style=\"background:rgba(22,163,74,0.14);color:#16a34a;padding:4px 10px;border-radius:99px;font-size:12px;font-weight:800;\">" + (thState.idx+1) + " / " + pool.length + "</span><span class=\"muted\" style=\"font-size:13px;font-weight:700;\">" + esc(q.topicAr) + "</span></div><button class=\"btn btn-outline\" style=\"padding:6px 10px;font-size:12px;\" onclick=\"toggleBm('" + q.id + "')\">" + (isBm?"★ محفوظ":"☆ حفظ") + "</button></div>" +
+      (signObj ? "<div style=\"display:flex;justify-content:center;padding:14px;\" class=\"subtle\"><div style=\"width:130px;height:130px;display:flex;align-items:center;justify-content:center;\">" + signObj.svg + "</div></div>" : "") +
+      "<div class=\"row-between\" style=\"align-items:flex-start;\"><div style=\"flex:1;min-width:220px;\"><div class=\"en en-auto " + (thState.revealAr?"force-show":"") + "\" style=\"font-size:18px;font-weight:800;text-align:left;\">" + esc(q.qEn) + "</div><div class=\"ar-auto " + (thState.revealAr?"force-show":"") + "\" style=\"font-size:17px;font-weight:700;color:#0891b2;margin-top:6px;\">" + esc(q.qAr) + "</div></div><div style=\"display:flex;gap:6px;\"><button class=\"btn btn-outline en\" style=\"padding:6px 10px;font-size:12px;\" onclick=\"speakEn('" + esc(q.qEn).replace(/'/g,"\\'") + "')\">🔊 en-GB</button><button class=\"btn btn-outline\" style=\"padding:6px 10px;font-size:12px;\" onclick=\"thState.revealAr=!thState.revealAr;renderTheory(document.getElementById('app'))\">⇄ ترجم</button></div></div>" +
+      "<div class=\"space-y\">" + optsHtml + "</div>" + expBlock +
+      "<div class=\"row-between\" style=\"padding-top:6px;\"><button class=\"btn btn-outline\" onclick=\"moveQ(-1)\">← السابق</button><div style=\"display:flex;gap:8px;\"><button class=\"btn btn-outline\" onclick=\"cancelAuto();thState.showExp=!thState.showExp;renderTheory(document.getElementById('app'))\">عرض الشرح</button><button class=\"btn btn-green auto-btn\" onclick=\"moveQ(1)\"><span class=\"auto-bar\" id=\"autoBar\"></span><span style=\"position:relative;z-index:2;\">التالي →</span></button></div></div>" +
+    "</div>";
+  }
+
+  el.innerHTML = "<div class=\"space-y\">" +
+    "<div class=\"row-between\"><h1 class=\"sec-title\"><span class=\"sec-bar\" style=\"background:#16a34a;\"></span><span>الاختبار النظري</span> <span class=\"en muted\" style=\"font-size:14px;font-weight:600;\">(" + all.length + ")</span></h1>" +
+      "<div style=\"display:flex;gap:6px;flex-wrap:wrap;\"><button class=\"btn btn-outline " + (thState.mode==="practice"?"active":"") + "\" onclick=\"cancelAuto();thState.mode='practice';thState.idx=0;renderTheory(document.getElementById('app'))\">تدريب</button><button class=\"btn btn-outline " + (thState.mode==="mock"?"active":"") + "\" onclick=\"startMockExam()\">تجريبي (50)</button><button class=\"btn btn-outline " + (thState.mode==="mistakes"?"active":"") + "\" onclick=\"cancelAuto();thState.mode='mistakes';thState.idx=0;renderTheory(document.getElementById('app'))\">الأخطاء (" + (state.mistakes||[]).length + ")</button><button class=\"btn btn-outline " + (thState.mode==="bookmarks"?"active":"") + "\" onclick=\"cancelAuto();thState.mode='bookmarks';thState.idx=0;renderTheory(document.getElementById('app'))\">المحفوظات (" + (state.bookmarks||[]).length + ")</button></div></div>" +
+    "<input style=\"width:100%;\" value=\"" + esc(thState.search) + "\" oninput=\"thState.search=this.value;thState.idx=0;renderTheory(document.getElementById('app'))\" placeholder=\"ابحث في " + all.length + " سؤالاً...\" />" +
+    "<div class=\"pills-row\">" + pills + "</div>" + speedStrip + bodyHtml +
+  "</div>";
+}
+
+function answerQ(qId, choiceIdx) {
+  cancelAuto();
+  var pool = getTheoryPool(), q = null;
+  for (var i = 0; i < pool.length; i++) if (pool[i].id === qId) q = pool[i];
+  if (!q) return;
+  var ok = choiceIdx === q.correct, letters = ["A","B","C","D"];
+  state.answered[qId] = { choice: choiceIdx, correct: ok };
+  if (!ok) {
+    state.streak = 0;
+    if (state.mistakes.indexOf(qId) === -1) state.mistakes.push(qId);
+    playBeep(260, 160);
+    showFeedbackToast(false, "✗ خطأ — الصحيح: " + letters[q.correct], qId);
+  } else {
+    state.streak = (state.streak || 0) + 1;
+    state.mistakes = state.mistakes.filter(function(id) { return id !== qId; });
+    playBeep(720, 110);
+    showFeedbackToast(true, "✓ إجابة صحيحة!", qId);
+  }
+  saveState();
+
+  if (state.autoAdvance && state.autoAdvanceDelay === 0 && thState.idx < pool.length - 1) {
+    thState.idx += 1; thState.showExp = false; thState.revealAr = false;
+    renderTheory(document.getElementById("app"));
+    scrollToQuestionTop();
+    return;
+  }
+
+  thState.showExp = true;
+  renderTheory(document.getElementById("app"));
+
+  if (state.autoAdvance && state.autoAdvanceDelay > 0 && thState.idx < pool.length - 1) {
+    var delay = state.autoAdvanceDelay, start = performance.now();
+    function tick(now) {
+      var pct = Math.min(100, ((now - start) / delay) * 100);
+      var bar = document.getElementById("autoBar"); if (bar) bar.style.width = pct + "%";
+      if (pct < 100) autoRaf = requestAnimationFrame(tick);
+    }
+    autoRaf = requestAnimationFrame(tick);
+    autoTimer = setTimeout(function() { moveQ(1); }, delay);
+  }
+}
+
+function moveQ(delta) {
+  cancelAuto();
+  var pool = getTheoryPool(); if (!pool.length) return;
+  thState.idx = (thState.idx + delta + pool.length) % pool.length;
+  thState.showExp = false; thState.revealAr = false;
+  renderTheory(document.getElementById("app"));
+  scrollToQuestionTop();
+}
+
+function toggleBm(qId) {
+  var i = state.bookmarks.indexOf(qId);
+  if (i === -1) { state.bookmarks.push(qId); toast("تم الحفظ"); }
+  else { state.bookmarks.splice(i, 1); toast("تمت الإزالة"); }
+  saveState(); renderTheory(document.getElementById("app"));
+}
+
+/* 12. VIEW: HAZARD PERCEPTION */
+var hzMode = "sim", hzIdx = 0, hzRunning = false, hzTime = 0, hzClicks = [], hzVideoUrl = "";
+function renderHazard(el) {
+  stopHazard();
+  var clip = HAZARD_CLIPS[hzIdx], cardsHtml = "";
+  for (var i = 0; i < HAZARD_CLIPS.length; i++) {
+    var c = HAZARD_CLIPS[i], sc = state.hazardScores[c.id];
+    cardsHtml += "<button class=\"clip-card " + (i===hzIdx?"active":"") + "\" onclick=\"selectHazard(" + i + ")\"><canvas class=\"clip-thumb\" id=\"thumb_" + i + "\" width=\"240\" height=\"135\"></canvas><div style=\"padding:8px;\"><div class=\"row-between\" style=\"font-size:11px;font-weight:800;\"><span class=\"en\">Clip " + (i+1) + "</span><span style=\"color:#16a34a;\">" + (sc!==undefined?sc+"/5":"--") + "</span></div><div style=\"font-size:12px;font-weight:700;margin-top:2px;\">" + esc(c.titleAr) + "</div></div></button>";
+  }
+  if (hzMode === "video") {
+    el.innerHTML = "<div class=\"space-y\"><div class=\"row-between\"><h1 class=\"sec-title\"><span class=\"sec-bar\" style=\"background:#C8102E;\"></span><span>محاكي إدراك المخاطر 2030</span></h1><div style=\"display:flex;gap:6px;\"><button class=\"btn btn-outline\" onclick=\"hzMode='sim';renderHazard(document.getElementById('app'))\">محاكاة تفاعلية (10 مشاهد)</button><button class=\"btn btn-red\" onclick=\"hzMode='video';renderHazard(document.getElementById('app'))\">فيديو حقيقي (MP4/WebM)</button></div></div><div class=\"card space-y\"><div style=\"display:flex;flex-wrap:wrap;gap:10px;\"><input type=\"file\" accept=\"video/*\" onchange=\"loadLocalVideo(this)\" /><input id=\"vidUrlInp\" style=\"flex:1;min-width:200px;\" placeholder=\"أو الصق رابط MP4/WebM...\" value=\"" + esc(hzVideoUrl) + "\" /><button class=\"btn btn-red\" onclick=\"hzVideoUrl=document.getElementById('vidUrlInp').value;renderHazard(document.getElementById('app'))\">تشغيل</button></div>" + (hzVideoUrl ? "<video id=\"realVid\" src=\"" + esc(hzVideoUrl) + "\" controls style=\"width:100%;max-height:420px;border-radius:14px;background:#000;\"></video>" : "<div class=\"subtle\" style=\"padding:40px;text-align:center;color:var(--muted);\">اختر ملف فيديو من جهازك للبدء.</div>") + "</div></div>";
+    return;
+  }
+  var flagsHtml = ""; for (var f = 0; f < hzClicks.length; f++) flagsHtml += "<span class=\"timeline-flag\" style=\"left:" + ((hzClicks[f]/clip.dur)*100) + "%;\"></span>";
+  el.innerHTML = "<div class=\"space-y\"><div class=\"row-between\"><h1 class=\"sec-title\"><span class=\"sec-bar\" style=\"background:#C8102E;\"></span><span>محاكي إدراك المخاطر 2030</span></h1><div style=\"display:flex;gap:6px;flex-wrap:wrap;\"><button class=\"btn btn-red\" onclick=\"hzMode='sim';renderHazard(document.getElementById('app'))\">محاكاة تفاعلية (10 مشاهد)</button><button class=\"btn btn-outline\" onclick=\"hzMode='video';renderHazard(document.getElementById('app'))\">فيديو حقيقي (MP4/WebM)</button></div></div><div class=\"grid-clips\">" + cardsHtml + "</div><div class=\"card space-y\"><div class=\"row-between\"><div><strong style=\"font-size:17px;\">" + esc(clip.titleAr) + "</strong><div class=\"en muted\" style=\"font-size:12.5px;\">" + esc(clip.titleEn) + " • " + clip.mph + " mph</div></div><div style=\"display:flex;gap:6px;\"><button class=\"btn btn-outline\" onclick=\"state.sfxMuted=!state.sfxMuted;saveState();renderHazard(document.getElementById('app'))\">" + (state.sfxMuted?"🔇 مكتوم":"🔊 مفعل") + "</button><button class=\"btn btn-red\" onclick=\"startHazardClip()\">" + (hzRunning?"↺ إعادة":"▶ تشغيل") + "</button></div></div><canvas id=\"hazardCanvas\" width=\"800\" height=\"450\" onclick=\"flagHazard()\"></canvas><div class=\"timeline-track\"><div class=\"timeline-win\" style=\"left:" + ((clip.winS/clip.dur)*100) + "%;width:" + (((clip.winE-clip.winS)/clip.dur)*100) + "%;\"></div>" + flagsHtml + "</div><div class=\"row-between\"><button class=\"btn btn-green\" onclick=\"flagHazard()\">🚩 رصد خطر (Space)</button><div class=\"muted\" style=\"font-size:13px;\">💡 " + esc(clip.tipAr) + "</div></div></div></div>";
+  for (var ti2 = 0; ti2 < HAZARD_CLIPS.length; ti2++) { var tc = document.getElementById("thumb_" + ti2); if (tc) drawHazardScene(tc.getContext("2d"), tc.width, tc.height, ti2, 5.2, true); }
+  var mc = document.getElementById("hazardCanvas"); if (mc) drawHazardScene(mc.getContext("2d"), mc.width, mc.height, hzIdx, hzTime, false);
+}
+function selectHazard(i) { stopHazard(); hzIdx = i; hzTime = 0; hzClicks = []; hzRunning = false; renderHazard(document.getElementById("app")); }
+function loadLocalVideo(inp) { try { if (inp.files && inp.files[0]) { hzVideoUrl = URL.createObjectURL(inp.files[0]); renderHazard(document.getElementById("app")); } } catch (e) {} }
+function startHazardClip() {
+  stopHazard(); hzTime = 0; hzClicks = []; hzRunning = true;
+  var clip = HAZARD_CLIPS[hzIdx], mc = document.getElementById("hazardCanvas"); if (!mc) return;
+  var ctx = mc.getContext("2d"), last = performance.now();
+  function loop(now) {
+    if (!hzRunning) return;
+    hzTime += (now - last) / 1000; last = now;
+    drawHazardScene(ctx, mc.width, mc.height, hzIdx, Math.min(clip.dur, hzTime), false);
+    if (hzTime >= clip.dur) { hzRunning = false; finishHazard(); return; }
+    hazardRaf = requestAnimationFrame(loop);
+  }
+  hazardRaf = requestAnimationFrame(loop);
+}
+function flagHazard() {
+  if (!hzRunning) { toast("اضغط تشغيل المقطع أولاً"); return; }
+  if (hzClicks.length >= 14) { toast("⚠️ كثرة النقرات قد تلغي النتيجة"); return; }
+  hzClicks.push(hzTime); playBeep(520, 90); toast("🚩 تم الرصد عند " + hzTime.toFixed(1) + "ث");
+}
+function finishHazard() {
+  var clip = HAZARD_CLIPS[hzIdx], best = 0;
+  for (var i = 0; i < hzClicks.length; i++) {
+    var t = hzClicks[i];
+    if (t >= clip.winS && t <= clip.winE) { var ratio = (t - clip.winS) / (clip.winE - clip.winS); best = Math.max(best, Math.max(1, 5 - Math.floor(ratio * 5))); }
+  }
+  if (best >= (state.hazardScores[clip.id] || 0)) state.hazardScores[clip.id] = best;
+  saveState(); toast("انتهى المقطع! نتيجتك: " + best + " / 5"); renderHazard(document.getElementById("app"));
+}
+
+/* 13. VIEW: HIGHWAY CODE */
+var codeMph = 40, codeRoad = "dry";
+function renderCode(el) {
+  var tbl = { 20:[6,6], 30:[9,14], 40:[12,24], 50:[15,38], 60:[18,55], 70:[21,75] };
+  var row = tbl[codeMph], mult = codeRoad === "dry" ? 1 : codeRoad === "wet" ? 2 : 10;
+  var thinkM = row[0], brakeM = row[1] * mult, totalM = thinkM + brakeM, totalFt = Math.round(totalM * 3.28084), thinkPct = Math.round((thinkM / totalM) * 100);
+  el.innerHTML = "<div class=\"space-y\"><h1 class=\"sec-title\"><span class=\"sec-bar\" style=\"background:#005EB8;\"></span><span>قوانين السير البريطانية (Highway Code)</span></h1>" +
+    "<div class=\"card space-y\"><h2 style=\"font-size:18px;font-weight:800;\">🧮 حاسبة مسافات التوقف</h2><div style=\"display:flex;flex-wrap:wrap;gap:8px;\">" +
+      [20,30,40,50,60,70].map(function(m) { return "<button class=\"pill " + (codeMph===m?"active":"") + "\" onclick=\"codeMph=" + m + ";renderCode(document.getElementById('app'))\">" + m + " mph</button>"; }).join("") +
+      [["dry","جاف (×1)"],["wet","مبلل (×2)"],["icy","جليد (×10)"]].map(function(r) { return "<button class=\"pill " + (codeRoad===r[0]?"active-indigo":"") + "\" onclick=\"codeRoad='" + r[0] + "';renderCode(document.getElementById('app'))\">" + r[1] + "</button>"; }).join("") +
+    "</div><div class=\"grid-4\" style=\"grid-template-columns:repeat(3,1fr);\"><div class=\"subtle\" style=\"padding:12px;text-align:center;\"><div style=\"font-size:22px;font-weight:900;color:#f59e0b;\">" + thinkM + " م</div><div class=\"muted\" style=\"font-size:12px;\">مسافة التفكير</div></div><div class=\"subtle\" style=\"padding:12px;text-align:center;\"><div style=\"font-size:22px;font-weight:900;color:#C8102E;\">" + brakeM + " م</div><div class=\"muted\" style=\"font-size:12px;\">مسافة الكبح</div></div><div class=\"subtle\" style=\"padding:12px;text-align:center;\"><div style=\"font-size:22px;font-weight:900;color:#005EB8;\">" + totalM + " م</div><div class=\"muted\" style=\"font-size:12px;\">الإجمالي (" + totalFt + " قدم)</div></div></div><div style=\"display:flex;height:20px;border-radius:99px;overflow:hidden;\"><div style=\"width:" + thinkPct + "%;background:#f59e0b;\"></div><div style=\"width:" + (100-thinkPct) + "%;background:#C8102E;\"></div></div></div>" +
+    "<div class=\"card space-y\"><h2 style=\"font-size:18px;font-weight:800;\">🚦 جدول السرعات الوطنية (mph)</h2><div class=\"table-wrap\"><table><thead><tr><th>نوع المركبة</th><th>سكنية</th><th>مفرد</th><th>مزدوج</th><th>سريع</th></tr></thead><tbody><tr><td>سيارات ودراجات نارية</td><td>30</td><td>60</td><td>70</td><td>70</td></tr><tr><td>سيارة تجر مقطورة</td><td>30</td><td>50</td><td>60</td><td>60</td></tr><tr><td>شاحنات خفيفة</td><td>30</td><td>50</td><td>60</td><td>70</td></tr><tr><td>حافلات (&gt;12م)</td><td>30</td><td>50</td><td>60</td><td>70</td></tr></tbody></table></div></div></div>";
+}
+
+/* 14. VIEW: ROAD SIGNS (200 AUTHENTIC UK SILHOUETTES + GOV.UK SOURCES + CUSTOM OVERRIDE) */
+var sCat = "ALL", sQ = "";
+var SCAT_LBL = { R: "تنظيمية", M: "إلزامية", W: "تحذيرية", I: "معلومات", X: "سريعة وأشغال" };
+
+function renderSigns(el) {
+  var q = (sQ || "").trim().toLowerCase();
+  var list = SIGNS_DATA.filter(function(s) {
+    if (sCat !== "ALL" && s.cat !== sCat) return false;
+    if (q && s.en.toLowerCase().indexOf(q) === -1 && s.ar.indexOf(q) === -1 && (s.plate || "").toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+  var cnt = function(c) { return SIGNS_DATA.filter(function(s) { return s.cat === c; }).length; };
+  el.innerHTML = "<div class=\"space-y\">" +
+    "<div class=\"row-between\">" +
+      "<h1 class=\"sec-title\"><span class=\"sec-bar\" style=\"background:#ea580c;\"></span><span>مكتبة إشارات الطرق الرسمية (" + SIGNS_DATA.length + " إشارة)</span></h1>" +
+      "<button class=\"btn btn-orange\" onclick=\"navigate('theory',{mode:'practice',topic:'road_signs'})\">🎯 تدرب على أسئلة الإشارات</button>" +
+    "</div>" +
+    "<div class=\"gov-banner\">" +
+      "<strong>🏛 المصادر الحكومية الرسمية للإشارات (GOV.UK):</strong> جميع الإشارات الـ " + SIGNS_DATA.length + " مرسومة بدقة متجهية عالية (SVG) مطابقة لمعايير وزارة النقل البريطانية وتعمل 100% دون إنترنت. يمكنك أيضاً استبدال أي إشارة بصورة رسمية مخصصة من جهازك عند النقر عليها." +
+      "<div class=\"gov-links en\">" +
+        "<a href=\"https://www.gov.uk/guidance/the-highway-code/traffic-signs\" target=\"_blank\" rel=\"noopener\">↗ gov.uk/guidance/the-highway-code/traffic-signs</a>" +
+        "<a href=\"https://www.gov.uk/government/publications/know-your-traffic-signs\" target=\"_blank\" rel=\"noopener\">↗ Know Your Traffic Signs (DfT PDF)</a>" +
+      "</div>" +
+    "</div>" +
+    "<input style=\"width:100%;\" value=\"" + esc(sQ) + "\" oninput=\"sQ=this.value;renderSigns(document.getElementById('app'))\" placeholder=\"ابحث في " + SIGNS_DATA.length + " إشارة (مثال: bus, stop, ice, school, deer)...\" />" +
+    "<div class=\"pills-row\">" +
+      [["ALL","الكل ("+SIGNS_DATA.length+")"],["R","تنظيمية ("+cnt("R")+")"],["M","إلزامية ("+cnt("M")+")"],["W","تحذيرية ("+cnt("W")+")"],["I","معلومات ("+cnt("I")+")"],["X","سريعة وأشغال ("+cnt("X")+")"]].map(function(p) {
+        return "<button class=\"pill " + (sCat===p[0]?"active-orange":"") + "\" onclick=\"sCat='" + p[0] + "';renderSigns(document.getElementById('app'))\">" + p[1] + "</button>";
+      }).join("") +
+    "</div>" +
+    "<div class=\"grid-signs\">" +
+      list.map(function(s) {
+        return "<button class=\"sign-card\" onclick=\"openSignModal('" + s.id + "')\">" +
+          "<div class=\"sign-svg-box\">" + s.svg + "</div>" +
+          "<div style=\"font-weight:800;font-size:12.5px;line-height:1.3;\">" + esc(s.ar) + "</div>" +
+          "<div class=\"en muted\" style=\"font-size:11px;line-height:1.25;\">" + esc(s.en) + "</div>" +
+          "<span class=\"sign-tag\">" + (SCAT_LBL[s.cat] || "") + "</span>" +
+        "</button>";
+      }).join("") +
+    "</div>" +
+  "</div>";
+}
+
+function openSignModal(id) {
+  var s = getSignById(id); if (!s) return;
+  var hasCustom = !!customSignImgs[id];
+  openModal("<div class=\"space-y\">" +
+    "<div class=\"row-between\"><div><h2 style=\"font-size:22px;font-weight:800;\">" + esc(s.ar) + "</h2><div class=\"en muted\">" + esc(s.en) + " • " + (SCAT_LBL[s.cat] || "") + "</div></div><button class=\"btn btn-outline\" onclick=\"closeModal()\">✕</button></div>" +
+    "<div class=\"subtle\" style=\"display:flex;justify-content:center;padding:24px;\"><div style=\"width:170px;height:170px;display:flex;align-items:center;justify-content:center;\">" + s.svg + "</div></div>" +
+    "<p style=\"font-size:15px;\"><strong>الشرح:</strong> " + esc(s.descAr) + "</p>" +
+    "<div class=\"subtle\" style=\"padding:12px;space-y:8px;\">" +
+      "<div style=\"font-size:13px;font-weight:800;margin-bottom:8px;\">🖼 استبدال بصورة رسمية مخصصة (اختياري):</div>" +
+      "<div style=\"display:flex;flex-wrap:wrap;gap:8px;\">" +
+        "<input type=\"file\" accept=\"image/*\" onchange=\"uploadSignImg('" + s.id + "', this)\" style=\"font-size:12px;padding:6px 10px;\" />" +
+        "<input id=\"signUrlInp\" placeholder=\"أو رابط https:// لصورة الإشارة...\" style=\"flex:1;min-width:160px;font-size:12.5px;padding:7px 10px;\" />" +
+        "<button class=\"btn btn-teal\" style=\"padding:7px 12px;font-size:12px;\" onclick=\"saveSignUrl('" + s.id + "')\">حفظ الرابط</button>" +
+        (hasCustom ? "<button class=\"btn btn-red\" style=\"padding:7px 12px;font-size:12px;\" onclick=\"resetSignImg('" + s.id + "')\">إعادة للرسم المتجه</button>" : "") +
+      "</div>" +
+    "</div>" +
+    "<div style=\"display:flex;justify-content:flex-end;gap:8px;\"><button class=\"btn btn-outline en\" onclick=\"speakEn('" + esc(s.en).replace(/'/g,"\\'") + "')\">🔊 en-GB</button><button class=\"btn btn-orange\" onclick=\"closeModal()\">إغلاق</button></div>" +
+  "</div>");
+}
+
+function uploadSignImg(id, inp) {
+  try {
+    if (!inp.files || !inp.files[0]) return;
+    var f = inp.files[0];
+    if (f.size > 400000) { toast("حجم الصورة كبير (يفضل أقل من 400KB)"); return; }
+    var rd = new FileReader();
+    rd.onload = function(ev) {
+      customSignImgs[id] = ev.target.result;
+      saveCustomSignImgs();
+      refreshSignSvg(id);
+      toast("تم تحديث صورة الإشارة");
+      openSignModal(id);
+      if (currentView === "signs") renderSigns(document.getElementById("app"));
+    };
+    rd.readAsDataURL(f);
+  } catch (e) { toast("تعذر تحميل الصورة"); }
+}
+
+function saveSignUrl(id) {
+  var inp = document.getElementById("signUrlInp");
+  var url = inp ? inp.value.trim() : "";
+  if (!url) return;
+  customSignImgs[id] = url;
+  saveCustomSignImgs();
+  refreshSignSvg(id);
+  toast("تم حفظ رابط الصورة الرسمية");
+  openSignModal(id);
+  if (currentView === "signs") renderSigns(document.getElementById("app"));
+}
+
+function resetSignImg(id) {
+  delete customSignImgs[id];
+  saveCustomSignImgs();
+  refreshSignSvg(id);
+  toast("تمت إعادة الرسم المتجه الرسمي");
+  openSignModal(id);
+  if (currentView === "signs") renderSigns(document.getElementById("app"));
+}
+
+/* 15. VIEW: GLOSSARY (200) */
+var gCat = "ALL", gQ = "";
+var GCATS = [["ALL","الكل"],["controls","التحكم والمركبة"],["markings","خطوط ومعابر"],["junctions","تقاطعات ودوارات"],["motorway","طرق سريعة"],["safety","السلامة والمكابح"],["law","قوانين ووثائق"],["manoeuvres","مناورات"],["weather","طقس وظروف"]];
+function renderGlossary(el) {
+  var q = (gQ || "").trim().toLowerCase();
+  var list = GLOSSARY_DATA.filter(function(g) {
+    if (gCat !== "ALL" && g.cat !== gCat) return false;
+    if (q && g.en.toLowerCase().indexOf(q) === -1 && g.ar.indexOf(q) === -1 && g.defAr.indexOf(q) === -1) return false;
+    return true;
+  });
+  el.innerHTML = "<div class=\"space-y\"><h1 class=\"sec-title\"><span class=\"sec-bar\" style=\"background:#4f46e5;\"></span><span>قاموس القيادة البريطاني (" + GLOSSARY_DATA.length + " مصطلح)</span></h1><input style=\"width:100%;\" value=\"" + esc(gQ) + "\" oninput=\"gQ=this.value;renderGlossary(document.getElementById('app'))\" placeholder=\"ابحث في " + GLOSSARY_DATA.length + " مصطلح...\" /><div class=\"pills-row\">" +
+    GCATS.map(function(c) { var cnt = c[0] === "ALL" ? GLOSSARY_DATA.length : GLOSSARY_DATA.filter(function(x) { return x.cat === c[0]; }).length; return "<button class=\"pill " + (gCat===c[0]?"active-indigo":"") + "\" onclick=\"gCat='" + c[0] + "';renderGlossary(document.getElementById('app'))\">" + c[1] + " (" + cnt + ")</button>"; }).join("") +
+  "</div><div class=\"grid-glossary\">" +
+    list.map(function(g) { return "<div class=\"card\"><div class=\"row-between\"><span class=\"en\" style=\"font-weight:800;font-size:14px;color:#4f46e5;\">" + esc(g.en) + "</span><button onclick=\"speakEn('" + esc(g.en).replace(/'/g,"\\'") + "')\">🔊</button></div><div style=\"font-weight:800;font-size:15.5px;margin-top:4px;\">" + esc(g.ar) + "</div><div class=\"muted\" style=\"font-size:12.5px;margin-top:2px;\">" + esc(g.defAr) + "</div></div>"; }).join("") +
+  "</div></div>";
+}
+
+/* 16. MODALS & SETTINGS */
+function openModal(html) { document.getElementById("modalBox").innerHTML = html; document.getElementById("modalBg").classList.remove("hidden"); }
+function closeModal() { document.getElementById("modalBg").classList.add("hidden"); }
+
+function openSettings() {
+  var all = getAllQuestions();
+  openModal("<div class=\"space-y\">" +
+    "<div class=\"row-between\"><h2 style=\"font-size:20px;font-weight:800;\">⚙️ الإعدادات والتشخيص (2030)</h2><button class=\"btn btn-outline\" onclick=\"closeModal()\">✕</button></div>" +
+    "<div class=\"subtle\" style=\"padding:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;\"><span>الأسئلة: " + all.length + "</span><span>الإشارات: " + SIGNS_DATA.length + "</span><span>القاموس: " + GLOSSARY_DATA.length + "</span><span>المواضيع: " + TOPICS.length + "</span><span>الحالة: OK</span></div>" +
+    "<div style=\"display:grid;grid-template-columns:repeat(2,1fr);gap:8px;\">" +
+      "<button class=\"btn btn-outline\" onclick=\"toggleTheme();openSettings();\">🌓 المظهر: " + (state.theme==="dark"?"ليلي":"نهاري") + "</button>" +
+      "<button class=\"btn btn-outline\" onclick=\"state.autoAdvance=!state.autoAdvance;saveState();openSettings();\">⏭ انتقال تلقائي: " + (state.autoAdvance?"مفعل":"متوقف") + "</button>" +
+      "<button class=\"btn btn-outline\" onclick=\"state.autoAdvance=true;state.autoAdvanceDelay=state.autoAdvanceDelay===0?1500:state.autoAdvanceDelay===1500?2500:state.autoAdvanceDelay===2500?4000:0;saveState();openSettings();\">⏱ التأخير: " + (state.autoAdvanceDelay===0?"فوري (0ث)":(state.autoAdvanceDelay/1000)+" ثانية") + "</button>" +
+      "<button class=\"btn btn-outline\" onclick=\"exportJSON()\">⬇ تصدير JSON</button>" +
+    "</div>" +
+    "<div class=\"row-between\" style=\"padding-top:10px;border-top:1px solid var(--border);\"><span style=\"color:#dc2626;font-weight:800;font-size:13px;\">تم تطوير البرنامج في مركز لاباركوه للغات</span><button class=\"btn btn-red\" onclick=\"resetProgress()\">🗑 إعادة تعيين</button></div>" +
+  "</div>");
+}
+
+function exportJSON() {
+  try {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }));
+    a.download = "dts2030-labarkoh-progress.json";
+    a.click(); toast("تم تصدير البيانات بنجاح");
+  } catch (e) { toast("تعذر التصدير"); }
+}
+
+function resetProgress() {
+  state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+  saveState(); closeModal(); applyTheme(); setLangMode("dual"); navigate("home"); toast("تمت إعادة تعيين التقدم");
+}
+
+document.addEventListener("keydown", function(e) {
+  if (currentView === "hazard" && e.code === "Space") { e.preventDefault(); flagHazard(); }
+  else if (currentView === "theory" && e.key === "Enter") { moveQ(1); }
+});
+
+/* 17. BOOTSTRAP */
+function initApp() {
+  applyTheme();
+  setLangMode(state.langMode || "dual");
+  var fc = document.getElementById("footerCounts");
+  if (fc) fc.textContent = QUESTIONS.length + " Qs • " + SIGNS_DATA.length + " Real UK Signs • " + GLOSSARY_DATA.length + " Terms";
+  navigate("home");
+}
+
+try { initApp(); } catch (err) { if (window.__showAppError) window.__showAppError(err); }
+</script>
+</body>
+</html>
+```
